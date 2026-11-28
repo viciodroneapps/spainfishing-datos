@@ -1,19 +1,7 @@
 {
- "generado": "2026-11-28T13:18:27.565612+00:00",
- "total": 12,
+ "generado": "2026-11-28T13:48:47.637241+00:00",
+ "total": 11,
  "alertas": [
-  {
-   "id": "caudal-170656-005-2026112813",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU FLUVIÀ",
-   "detalle": "De 0.79 a 1.64 m³/s (+107 %) en la estación Esponellà (Fluvià).",
-   "zona": "Catalunya",
-   "lat": 42.17758,
-   "lon": 2.79865,
-   "desde": "2026-11-28T13:18:26.927450+00:00",
-   "hasta": "2026-11-29T01:18:26.927506+00:00"
-  },
   {
    "id": "meteo-Este de La Palma-lluvia-2026-11-28",
    "tipo": "meteo",
