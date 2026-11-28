@@ -1,19 +1,7 @@
 {
- "generado": "2026-11-28T14:49:27.556064+00:00",
- "total": 11,
+ "generado": "2026-11-28T15:19:47.589295+00:00",
+ "total": 10,
  "alertas": [
-  {
-   "id": "meteo-Este de La Palma-lluvia-2026-11-28",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Este de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Este de La Palma",
-   "desde": "2026-11-28T00:00:00+00:00",
-   "hasta": "2026-11-28T14:59:59+00:00",
-   "lat": 37.3823747,
-   "lon": -5.9115413
-  },
   {
    "id": "meteo-Barros y Serena-niebla-2026-11-28",
    "tipo": "meteo",
