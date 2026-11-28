@@ -1,19 +1,7 @@
 {
- "generado": "2026-11-28T16:50:47.632937+00:00",
- "total": 11,
+ "generado": "2026-11-28T17:21:07.565217+00:00",
+ "total": 10,
  "alertas": [
-  {
-   "id": "caudal-170656-005-2026112816",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU FLUVIÀ",
-   "detalle": "De 1.26 a 1.93 m³/s (+53 %) en la estación Esponellà (Fluvià).",
-   "zona": "Catalunya",
-   "lat": 42.17758,
-   "lon": 2.79865,
-   "desde": "2026-11-28T16:50:46.927226+00:00",
-   "hasta": "2026-11-29T04:50:46.927288+00:00"
-  },
   {
    "id": "meteo-Barros y Serena-niebla-2026-11-28",
    "tipo": "meteo",
