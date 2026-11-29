@@ -1,7 +1,55 @@
 {
- "generado": "2026-11-29T10:01:27.591242+00:00",
- "total": 3,
+ "generado": "2026-11-29T10:31:48.107834+00:00",
+ "total": 8,
  "alertas": [
+  {
+   "id": "meteo-Barros y Serena-niebla-2026-11-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Barros y Serena",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Barros y Serena",
+   "desde": "2026-11-29T23:00:00+00:00",
+   "hasta": "2026-11-30T08:59:59+00:00",
+   "lat": 38.7039607,
+   "lon": -5.8774867
+  },
+  {
+   "id": "meteo-Centro de Lugo-niebla-2026-11-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Lugo",
+   "desde": "2026-11-29T23:00:00+00:00",
+   "hasta": "2026-11-30T08:59:59+00:00",
+   "lat": 43.012483,
+   "lon": -7.5693139
+  },
+  {
+   "id": "meteo-La Mancha albaceteña-niebla-2026-11-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha albaceteña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha albaceteña",
+   "desde": "2026-11-29T23:00:00+00:00",
+   "hasta": "2026-11-30T08:59:59+00:00",
+   "lat": 39.0291334,
+   "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-11-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha de Ciudad Real",
+   "desde": "2026-11-29T23:00:00+00:00",
+   "hasta": "2026-11-30T08:59:59+00:00",
+   "lat": 38.9848679,
+   "lon": -3.9131406
+  },
   {
    "id": "meteo-Meseta cacereña-niebla-2026-11-29",
    "tipo": "meteo",
@@ -13,6 +61,18 @@
    "hasta": "2026-11-30T08:59:59+00:00",
    "lat": 42.4040585,
    "lon": -4.3877632
+  },
+  {
+   "id": "meteo-Sur de Badajoz-niebla-2026-11-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Badajoz",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Badajoz",
+   "desde": "2026-11-29T23:00:00+00:00",
+   "hasta": "2026-11-30T08:59:59+00:00",
+   "lat": 38.8451845,
+   "lon": -7.0200108
   },
   {
    "id": "meteo-Valle del Guadiana-niebla-2026-11-29",
