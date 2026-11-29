@@ -1,7 +1,19 @@
 {
- "generado": "2026-11-29T23:09:47.538110+00:00",
- "total": 8,
+ "generado": "2026-11-29T23:40:11.822802+00:00",
+ "total": 9,
  "alertas": [
+  {
+   "id": "caudal-AN434-2026112923",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en LARRAUN",
+   "detalle": "De 1.23 a 1.87 m³/s (+52 %) en la estación LARRAUN EN IRIBAS.",
+   "zona": "Navarra",
+   "lat": 42.9896,
+   "lon": -1.90196,
+   "desde": "2026-11-29T23:40:07.187568+00:00",
+   "hasta": "2026-11-30T11:40:07.187633+00:00"
+  },
   {
    "id": "meteo-Barros y Serena-niebla-2026-11-29",
    "tipo": "meteo",
