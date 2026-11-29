@@ -1,7 +1,19 @@
 {
- "generado": "2026-11-29T05:58:57.696490+00:00",
- "total": 12,
+ "generado": "2026-11-29T06:29:07.942909+00:00",
+ "total": 13,
  "alertas": [
+  {
+   "id": "meteo-Litoral cántabro-lluvia-2026-11-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Litoral cántabro",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral cántabro",
+   "desde": "2026-11-29T06:00:00+00:00",
+   "hasta": "2026-11-29T08:59:59+00:00",
+   "lat": 42.8873491,
+   "lon": -4.158401
+  },
   {
    "id": "meteo-Barros y Serena-niebla-2026-11-28",
    "tipo": "meteo",
