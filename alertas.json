@@ -1,7 +1,19 @@
 {
- "generado": "2026-11-30T13:18:47.630636+00:00",
- "total": 20,
+ "generado": "2026-11-30T13:49:07.943947+00:00",
+ "total": 21,
  "alertas": [
+  {
+   "id": "caudal-170656-005-2026113013",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU FLUVIÀ",
+   "detalle": "De 0.65 a 1.09 m³/s (+67 %) en la estación Esponellà (Fluvià).",
+   "zona": "Catalunya",
+   "lat": 42.17758,
+   "lon": 2.79865,
+   "desde": "2026-11-30T13:49:07.084087+00:00",
+   "hasta": "2026-12-01T01:49:07.084153+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-11-30",
    "tipo": "meteo",
