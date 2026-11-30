@@ -1,7 +1,19 @@
 {
- "generado": "2026-11-30T10:16:49.006412+00:00",
- "total": 10,
+ "generado": "2026-11-30T10:47:10.932175+00:00",
+ "total": 20,
  "alertas": [
+  {
+   "id": "meteo-Bierzo de León-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Bierzo de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bierzo de León",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 42.5102886,
+   "lon": -6.6723942
+  },
   {
    "id": "meteo-Hellín y Almansa-niebla-2026-11-30",
    "tipo": "meteo",
@@ -85,6 +97,114 @@
    "hasta": "2026-12-01T08:59:59+00:00",
    "lat": 42.4040585,
    "lon": -4.3877632
+  },
+  {
+   "id": "meteo-Meseta de Burgos-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Burgos",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Burgos",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Meseta de León-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de León",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
+  },
+  {
+   "id": "meteo-Meseta de Palencia-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Palencia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Palencia",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
+  },
+  {
+   "id": "meteo-Meseta de Salamanca-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Salamanca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Salamanca",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Meseta de Segovia-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Segovia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Segovia",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 41.011302,
+   "lon": -4.2906577
+  },
+  {
+   "id": "meteo-Meseta de Valladolid-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Valladolid",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Valladolid",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 41.6511304,
+   "lon": -4.725082
+  },
+  {
+   "id": "meteo-Meseta de Zamora-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Zamora",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Zamora",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 41.4991169,
+   "lon": -5.7546723
+  },
+  {
+   "id": "meteo-Meseta de Ávila-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Ávila",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Ávila",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 40.5307637,
+   "lon": -5.6401978
+  },
+  {
+   "id": "meteo-Norte de Burgos-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Norte de Burgos",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Norte de Burgos",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T10:59:59+00:00",
+   "lat": 42.3407344,
+   "lon": -3.7045635
   },
   {
    "id": "meteo-Sur, Vegas y Oeste-niebla-2026-11-30",
