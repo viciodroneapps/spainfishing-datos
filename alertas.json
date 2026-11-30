@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T22:54:35.663786+00:00",
+ "generado": "2026-11-30T23:24:57.612024+00:00",
  "total": 21,
  "alertas": [
   {
@@ -51,14 +51,14 @@
    "lon": -0.3696245
   },
   {
-   "id": "meteo-La Mancha albaceteña-niebla-2026-11-30",
+   "id": "meteo-La Mancha albaceteña-niebla-2026-12-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha albaceteña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha albaceteña",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T08:59:59+00:00",
+   "desde": "2026-12-01T23:00:00+00:00",
+   "hasta": "2026-12-02T08:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
   },
@@ -75,26 +75,26 @@
    "lon": -2.5072441
   },
   {
-   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-11-30",
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T08:59:59+00:00",
+   "desde": "2026-12-01T23:00:00+00:00",
+   "hasta": "2026-12-02T08:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
   },
   {
-   "id": "meteo-La Mancha toledana-niebla-2026-11-30",
+   "id": "meteo-La Mancha toledana-niebla-2026-12-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha toledana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha toledana",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T08:59:59+00:00",
+   "desde": "2026-12-01T23:00:00+00:00",
+   "hasta": "2026-12-02T08:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
   },
@@ -231,14 +231,14 @@
    "lon": -5.6192277
   },
   {
-   "id": "meteo-Valle del Guadiana-niebla-2026-11-30",
+   "id": "meteo-Valle del Guadiana-niebla-2026-12-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T08:59:59+00:00",
+   "desde": "2026-12-01T23:00:00+00:00",
+   "hasta": "2026-12-02T08:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
   },
