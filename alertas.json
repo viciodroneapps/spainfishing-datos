@@ -1,7 +1,19 @@
 {
- "generado": "2026-11-30T07:45:09.231220+00:00",
- "total": 8,
+ "generado": "2026-11-30T08:15:37.542015+00:00",
+ "total": 9,
  "alertas": [
+  {
+   "id": "caudal-083036-001_1-2026113008",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 40.70 a 69.96 m³/s (+71 %) en la estación Q sortida - Embassament de Sau (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.96662,
+   "lon": 2.41355,
+   "desde": "2026-11-30T08:15:36.929997+00:00",
+   "hasta": "2026-11-30T20:15:36.930058+00:00"
+  },
   {
    "id": "meteo-Barros y Serena-niebla-2026-11-29",
    "tipo": "meteo",
