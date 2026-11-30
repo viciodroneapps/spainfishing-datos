@@ -1,19 +1,7 @@
 {
- "generado": "2026-11-30T17:51:37.745957+00:00",
+ "generado": "2026-11-30T18:21:57.716276+00:00",
  "total": 21,
  "alertas": [
-  {
-   "id": "caudal-170656-005-2026113017",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU FLUVIÀ",
-   "detalle": "De 0.99 a 1.83 m³/s (+84 %) en la estación Esponellà (Fluvià).",
-   "zona": "Catalunya",
-   "lat": 42.17758,
-   "lon": 2.79865,
-   "desde": "2026-11-30T17:51:37.014866+00:00",
-   "hasta": "2026-12-01T05:51:37.014931+00:00"
-  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-11-30",
    "tipo": "meteo",
@@ -73,6 +61,18 @@
    "hasta": "2026-12-01T08:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha conquense-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha conquense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha conquense",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
+   "lat": 39.6517815,
+   "lon": -2.5072441
   },
   {
    "id": "meteo-La Mancha de Ciudad Real-niebla-2026-11-30",
