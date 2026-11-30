@@ -1,19 +1,7 @@
 {
- "generado": "2026-11-30T08:15:37.542015+00:00",
- "total": 9,
+ "generado": "2026-11-30T08:45:47.930306+00:00",
+ "total": 11,
  "alertas": [
-  {
-   "id": "caudal-083036-001_1-2026113008",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 40.70 a 69.96 m³/s (+71 %) en la estación Q sortida - Embassament de Sau (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.96662,
-   "lon": 2.41355,
-   "desde": "2026-11-30T08:15:36.929997+00:00",
-   "hasta": "2026-11-30T20:15:36.930058+00:00"
-  },
   {
    "id": "meteo-Barros y Serena-niebla-2026-11-29",
    "tipo": "meteo",
@@ -39,28 +27,52 @@
    "lon": -7.5693139
   },
   {
-   "id": "meteo-La Mancha albaceteña-niebla-2026-11-29",
+   "id": "meteo-Hellín y Almansa-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Hellín y Almansa",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Hellín y Almansa",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
+   "lat": 38.5623855,
+   "lon": -1.5980952
+  },
+  {
+   "id": "meteo-La Mancha albaceteña-niebla-2026-11-30",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha albaceteña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha albaceteña",
-   "desde": "2026-11-29T23:00:00+00:00",
-   "hasta": "2026-11-30T08:59:59+00:00",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
   },
   {
-   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-11-29",
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-11-30",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-11-29T23:00:00+00:00",
-   "hasta": "2026-11-30T08:59:59+00:00",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
+  },
+  {
+   "id": "meteo-La Mancha toledana-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha toledana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha toledana",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
+   "lat": 39.2830316,
+   "lon": -4.2564635
   },
   {
    "id": "meteo-Meseta cacereña-niebla-2026-11-29",
@@ -87,14 +99,26 @@
    "lon": -7.0200108
   },
   {
-   "id": "meteo-Valle del Guadiana-niebla-2026-11-29",
+   "id": "meteo-Sur, Vegas y Oeste-niebla-2026-11-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur, Vegas y Oeste",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
+   "lat": 42.535426,
+   "lon": -5.6192277
+  },
+  {
+   "id": "meteo-Valle del Guadiana-niebla-2026-11-30",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-11-29T23:00:00+00:00",
-   "hasta": "2026-11-30T08:59:59+00:00",
+   "desde": "2026-11-30T23:00:00+00:00",
+   "hasta": "2026-12-01T08:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
   },
