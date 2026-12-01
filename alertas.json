@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-01T22:39:47.620677+00:00",
- "total": 18,
+ "generado": "2026-12-01T23:10:08.971627+00:00",
+ "total": 19,
  "alertas": [
+  {
+   "id": "caudal-171352-003-2026120123",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.47 a 0.87 m³/s (+85 %) en la estación Pont de Molins (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.31552,
+   "lon": 2.91797,
+   "desde": "2026-12-01T23:10:06.926721+00:00",
+   "hasta": "2026-12-02T11:10:06.926790+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-02",
    "tipo": "meteo",
@@ -51,26 +63,26 @@
    "lon": -2.5072441
   },
   {
-   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-01",
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-01T21:00:00+00:00",
-   "hasta": "2026-12-02T10:59:59+00:00",
+   "desde": "2026-12-02T23:00:00+00:00",
+   "hasta": "2026-12-03T10:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
   },
   {
-   "id": "meteo-La Mancha toledana-niebla-2026-12-01",
+   "id": "meteo-La Mancha toledana-niebla-2026-12-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha toledana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha toledana",
-   "desde": "2026-12-01T21:00:00+00:00",
-   "hasta": "2026-12-02T10:59:59+00:00",
+   "desde": "2026-12-02T23:00:00+00:00",
+   "hasta": "2026-12-03T10:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
   },
@@ -201,8 +213,8 @@
    "titulo": "🌫️ Niebla en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-12-02T21:00:00+00:00",
-   "hasta": "2026-12-02T22:59:59+00:00",
+   "desde": "2026-12-02T23:00:00+00:00",
+   "hasta": "2026-12-03T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
   },
@@ -213,8 +225,8 @@
    "titulo": "🌫️ Niebla en Valle del Tajo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Tajo",
-   "desde": "2026-12-02T21:00:00+00:00",
-   "hasta": "2026-12-02T22:59:59+00:00",
+   "desde": "2026-12-02T23:00:00+00:00",
+   "hasta": "2026-12-03T10:59:59+00:00",
    "lat": 39.9524955,
    "lon": -4.5969556
   }
