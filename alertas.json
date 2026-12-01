@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-01T23:10:08.971627+00:00",
- "total": 19,
+ "generado": "2026-12-01T23:40:27.752073+00:00",
+ "total": 18,
  "alertas": [
-  {
-   "id": "caudal-171352-003-2026120123",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.47 a 0.87 m³/s (+85 %) en la estación Pont de Molins (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.31552,
-   "lon": 2.91797,
-   "desde": "2026-12-01T23:10:06.926721+00:00",
-   "hasta": "2026-12-02T11:10:06.926790+00:00"
-  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-02",
    "tipo": "meteo",
