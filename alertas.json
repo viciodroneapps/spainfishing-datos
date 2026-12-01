@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-01T10:32:07.748742+00:00",
- "total": 19,
+ "generado": "2026-12-01T11:02:27.695455+00:00",
+ "total": 17,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-01",
@@ -73,18 +73,6 @@
    "hasta": "2026-12-02T08:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
-  },
-  {
-   "id": "meteo-Meseta de Burgos-niebla-2026-11-30",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Burgos",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T10:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Meseta de León-niebla-2026-12-01",
@@ -169,18 +157,6 @@
    "hasta": "2026-12-02T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
-  },
-  {
-   "id": "meteo-Norte de Burgos-niebla-2026-11-30",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Norte de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte de Burgos",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T10:59:59+00:00",
-   "lat": 42.3407344,
-   "lon": -3.7045635
   },
   {
    "id": "meteo-Sur, Vegas y Oeste-niebla-2026-12-01",
