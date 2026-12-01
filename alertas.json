@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-01T07:30:10.926106+00:00",
- "total": 21,
+ "generado": "2026-12-01T08:00:09.511912+00:00",
+ "total": 19,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-11-30",
@@ -25,30 +25,6 @@
    "hasta": "2026-12-01T08:59:59+00:00",
    "lat": 38.5623855,
    "lon": -1.5980952
-  },
-  {
-   "id": "meteo-Interior norte de Valencia-niebla-2026-11-30",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Interior norte de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior norte de Valencia",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T08:59:59+00:00",
-   "lat": 39.4719265,
-   "lon": -0.3696245
-  },
-  {
-   "id": "meteo-Interior sur de Valencia-niebla-2026-11-30",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Interior sur de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior sur de Valencia",
-   "desde": "2026-11-30T23:00:00+00:00",
-   "hasta": "2026-12-01T08:59:59+00:00",
-   "lat": 39.4719265,
-   "lon": -0.3696245
   },
   {
    "id": "meteo-La Mancha albaceteña-niebla-2026-12-01",
