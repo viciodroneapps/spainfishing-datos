@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-01T20:38:27.805087+00:00",
- "total": 17,
+ "generado": "2026-12-01T21:08:47.636262+00:00",
+ "total": 18,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-02",
@@ -73,6 +73,18 @@
    "hasta": "2026-12-02T10:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
+  },
+  {
+   "id": "meteo-Meseta de Burgos-niebla-2026-12-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Burgos",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Burgos",
+   "desde": "2026-12-01T21:00:00+00:00",
+   "hasta": "2026-12-02T10:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Meseta de León-niebla-2026-12-02",
