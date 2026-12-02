@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-01T23:40:27.752073+00:00",
- "total": 18,
+ "generado": "2026-12-02T00:10:38.812622+00:00",
+ "total": 19,
  "alertas": [
+  {
+   "id": "caudal-AN540-2026120200",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en CIDACOS",
+   "detalle": "De 0.04 a 0.55 m³/s (+1275 %) en la estación CIDACOS EN OLITE.",
+   "zona": "Navarra",
+   "lat": 42.48331,
+   "lon": -1.64074,
+   "desde": "2026-12-02T00:10:37.211037+00:00",
+   "hasta": "2026-12-02T12:10:37.211103+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-02",
    "tipo": "meteo",
