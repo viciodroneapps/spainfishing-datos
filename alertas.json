@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T17:21:27.806972+00:00",
+ "generado": "2026-12-02T17:51:47.686396+00:00",
  "total": 26,
  "alertas": [
   {
@@ -286,7 +286,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Tajo y Alagón",
    "desde": "2026-12-02T21:00:00+00:00",
-   "hasta": "2026-12-03T06:59:59+00:00",
+   "hasta": "2026-12-03T10:59:59+00:00",
    "lat": 40.0712047,
    "lon": -3.5034049
   },
