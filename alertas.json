@@ -1,18 +1,18 @@
 {
- "generado": "2026-12-02T10:47:07.947285+00:00",
+ "generado": "2026-12-02T11:17:37.767496+00:00",
  "total": 27,
  "alertas": [
   {
-   "id": "caudal-080615-009-2026120210",
+   "id": "caudal-080615-009-2026120211",
    "tipo": "caudal",
    "severidad": "media",
    "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 0.93 a 1.67 m³/s (+79 %) en la estación Castellgalí.",
+   "detalle": "De 1.67 a 3.27 m³/s (+95 %) en la estación Castellgalí.",
    "zona": "Catalunya",
    "lat": 41.68452,
    "lon": 1.83724,
-   "desde": "2026-12-02T10:47:06.928440+00:00",
-   "hasta": "2026-12-02T22:47:06.928525+00:00"
+   "desde": "2026-12-02T11:17:36.929700+00:00",
+   "hasta": "2026-12-02T23:17:36.929766+00:00"
   },
   {
    "id": "meteo-Alcarria conquense-niebla-2026-12-02",
@@ -285,8 +285,8 @@
    "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur, Vegas y Oeste",
-   "desde": "2026-12-02T09:00:00+00:00",
-   "hasta": "2026-12-02T10:59:59+00:00",
+   "desde": "2026-12-02T23:00:00+00:00",
+   "hasta": "2026-12-03T06:59:59+00:00",
    "lat": 42.535426,
    "lon": -5.6192277
   },
