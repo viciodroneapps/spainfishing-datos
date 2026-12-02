@@ -1,7 +1,31 @@
 {
- "generado": "2026-12-02T16:20:57.756592+00:00",
- "total": 26,
+ "generado": "2026-12-02T16:51:08.018232+00:00",
+ "total": 28,
  "alertas": [
+  {
+   "id": "caudal-080522-006-2026120216",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU LLOBREGAT",
+   "detalle": "De 0.29 a 0.59 m³/s (+103 %) en la estación Castellar de n'Hug (Llobregat).",
+   "zona": "Catalunya",
+   "lat": 42.25978,
+   "lon": 1.97748,
+   "desde": "2026-12-02T16:51:06.941851+00:00",
+   "hasta": "2026-12-03T04:51:06.941921+00:00"
+  },
+  {
+   "id": "caudal-083036-001_1-2026120216",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 4.65 a 69.29 m³/s (+1390 %) en la estación Q sortida - Embassament de Sau (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.96662,
+   "lon": 2.41355,
+   "desde": "2026-12-02T16:51:06.942087+00:00",
+   "hasta": "2026-12-03T04:51:06.942105+00:00"
+  },
   {
    "id": "meteo-Alcarria conquense-niebla-2026-12-02",
    "tipo": "meteo",
