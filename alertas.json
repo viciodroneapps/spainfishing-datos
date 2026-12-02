@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-02T10:17:03.534199+00:00",
- "total": 25,
+ "generado": "2026-12-02T10:47:07.947285+00:00",
+ "total": 27,
  "alertas": [
+  {
+   "id": "caudal-080615-009-2026120210",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 0.93 a 1.67 m³/s (+79 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-02T10:47:06.928440+00:00",
+   "hasta": "2026-12-02T22:47:06.928525+00:00"
+  },
   {
    "id": "meteo-Alcarria conquense-niebla-2026-12-02",
    "tipo": "meteo",
@@ -37,6 +49,18 @@
    "hasta": "2026-12-03T22:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
+  },
+  {
+   "id": "meteo-Cantabria del Ebro-niebla-2026-12-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Cantabria del Ebro",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cantabria del Ebro",
+   "desde": "2026-12-02T23:00:00+00:00",
+   "hasta": "2026-12-03T07:59:59+00:00",
+   "lat": 42.9700972,
+   "lon": -4.0521807
   },
   {
    "id": "meteo-Depresión central de Barcelona-niebla-2026-12-02",
