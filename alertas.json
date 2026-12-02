@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-02T11:17:37.767496+00:00",
- "total": 27,
+ "generado": "2026-12-02T11:48:07.757402+00:00",
+ "total": 26,
  "alertas": [
-  {
-   "id": "caudal-080615-009-2026120211",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 1.67 a 3.27 m³/s (+95 %) en la estación Castellgalí.",
-   "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2026-12-02T11:17:36.929700+00:00",
-   "hasta": "2026-12-02T23:17:36.929766+00:00"
-  },
   {
    "id": "meteo-Alcarria conquense-niebla-2026-12-02",
    "tipo": "meteo",
