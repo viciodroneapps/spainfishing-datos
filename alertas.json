@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T21:54:27.750533+00:00",
+ "generado": "2026-12-02T22:24:47.761210+00:00",
  "total": 26,
  "alertas": [
   {
@@ -273,7 +273,7 @@
    "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur, Vegas y Oeste",
-   "desde": "2026-12-02T23:00:00+00:00",
+   "desde": "2026-12-02T22:00:00+00:00",
    "hasta": "2026-12-03T06:59:59+00:00",
    "lat": 42.535426,
    "lon": -5.6192277
