@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-03T07:30:27.789261+00:00",
- "total": 20,
+ "generado": "2026-12-03T08:00:47.667512+00:00",
+ "total": 15,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-03",
@@ -13,42 +13,6 @@
    "hasta": "2026-12-04T10:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
-  },
-  {
-   "id": "meteo-Cantabria del Ebro-niebla-2026-12-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Cantabria del Ebro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cantabria del Ebro",
-   "desde": "2026-12-02T23:00:00+00:00",
-   "hasta": "2026-12-03T07:59:59+00:00",
-   "lat": 42.9700972,
-   "lon": -4.0521807
-  },
-  {
-   "id": "meteo-Depresión central de Barcelona-niebla-2026-12-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Depresión central de Barcelona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Depresión central de Barcelona",
-   "desde": "2026-12-02T23:00:00+00:00",
-   "hasta": "2026-12-03T10:59:59+00:00",
-   "lat": 41.3366559,
-   "lon": 2.1591809
-  },
-  {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Depresión central de Lleida",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Depresión central de Lleida",
-   "desde": "2026-12-02T23:00:00+00:00",
-   "hasta": "2026-12-03T10:59:59+00:00",
-   "lat": 42.5793188,
-   "lon": 1.0835264
   },
   {
    "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-03",
@@ -181,30 +145,6 @@
    "hasta": "2026-12-04T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
-  },
-  {
-   "id": "meteo-Ribera del Ebro de Zaragoza-niebla-2026-12-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Ribera del Ebro de Zaragoza",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ribera del Ebro de Zaragoza",
-   "desde": "2026-12-02T23:00:00+00:00",
-   "hasta": "2026-12-03T10:59:59+00:00",
-   "lat": 41.8012866,
-   "lon": -1.221153
-  },
-  {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Huesca",
-   "desde": "2026-12-02T23:00:00+00:00",
-   "hasta": "2026-12-03T10:59:59+00:00",
-   "lat": 42.6307304,
-   "lon": 0.4266166
   },
   {
    "id": "meteo-Tajo y Alagón-niebla-2026-12-02",
