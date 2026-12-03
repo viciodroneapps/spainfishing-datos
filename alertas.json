@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-03T08:31:07.680399+00:00",
- "total": 16,
+ "generado": "2026-12-03T09:01:27.727921+00:00",
+ "total": 17,
  "alertas": [
+  {
+   "id": "caudal-170600-002-2026120309",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.35 a 1.59 m³/s (+354 %) en la estación Boadella d'Empordà (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.33474,
+   "lon": 2.85969,
+   "desde": "2026-12-03T09:01:26.935130+00:00",
+   "hasta": "2026-12-03T21:01:26.935192+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-03",
    "tipo": "meteo",
