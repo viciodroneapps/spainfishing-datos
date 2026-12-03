@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-03T08:00:47.667512+00:00",
- "total": 15,
+ "generado": "2026-12-03T08:31:07.680399+00:00",
+ "total": 16,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-03",
@@ -147,14 +147,26 @@
    "lon": -5.6401978
   },
   {
-   "id": "meteo-Tajo y Alagón-niebla-2026-12-02",
+   "id": "meteo-Sur, Vegas y Oeste-niebla-2026-12-03",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur, Vegas y Oeste",
+   "desde": "2026-12-03T21:00:00+00:00",
+   "hasta": "2026-12-03T22:59:59+00:00",
+   "lat": 42.535426,
+   "lon": -5.6192277
+  },
+  {
+   "id": "meteo-Tajo y Alagón-niebla-2026-12-03",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Tajo y Alagón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Tajo y Alagón",
-   "desde": "2026-12-02T21:00:00+00:00",
-   "hasta": "2026-12-03T10:59:59+00:00",
+   "desde": "2026-12-03T21:00:00+00:00",
+   "hasta": "2026-12-03T22:59:59+00:00",
    "lat": 40.0712047,
    "lon": -3.5034049
   },
