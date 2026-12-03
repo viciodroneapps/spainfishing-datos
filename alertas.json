@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-03T12:33:37.756054+00:00",
- "total": 24,
+ "generado": "2026-12-03T13:03:58.272372+00:00",
+ "total": 23,
  "alertas": [
-  {
-   "id": "caudal-080478-006-2026120312",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 2.62 a 4.95 m³/s (+88 %) en la estación Cardona (Cardener).",
-   "zona": "Catalunya",
-   "lat": 41.92067,
-   "lon": 1.69608,
-   "desde": "2026-12-03T12:33:36.968538+00:00",
-   "hasta": "2026-12-04T00:33:36.968604+00:00"
-  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-04",
    "tipo": "meteo",
