@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-03T05:59:27.752847+00:00",
- "total": 26,
+ "generado": "2026-12-03T06:29:47.748525+00:00",
+ "total": 27,
  "alertas": [
+  {
+   "id": "caudal-170600-001_1-2026120306",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.23 a 1.77 m³/s (+669 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.34059,
+   "lon": 2.83523,
+   "desde": "2026-12-03T06:29:46.961488+00:00",
+   "hasta": "2026-12-03T18:29:46.961556+00:00"
+  },
   {
    "id": "meteo-Alcarria conquense-niebla-2026-12-02",
    "tipo": "meteo",
