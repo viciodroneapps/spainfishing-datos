@@ -1,31 +1,7 @@
 {
- "generado": "2026-12-03T11:02:47.867772+00:00",
- "total": 25,
+ "generado": "2026-12-03T11:32:57.797513+00:00",
+ "total": 23,
  "alertas": [
-  {
-   "id": "caudal-082401-002-2026120311",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU ANOIA",
-   "detalle": "De 1.30 a 11.50 m³/s (+784 %) en la estación Sant Sadurní d'Anoia (Anoia).",
-   "zona": "Catalunya",
-   "lat": 41.4435,
-   "lon": 1.78819,
-   "desde": "2026-12-03T11:02:47.029712+00:00",
-   "hasta": "2026-12-03T23:02:47.029781+00:00"
-  },
-  {
-   "id": "caudal-080522-006-2026120311",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU LLOBREGAT",
-   "detalle": "De 0.56 a 1.13 m³/s (+101 %) en la estación Castellar de n'Hug (Llobregat).",
-   "zona": "Catalunya",
-   "lat": 42.25978,
-   "lon": 1.97748,
-   "desde": "2026-12-03T11:02:47.030185+00:00",
-   "hasta": "2026-12-03T23:02:47.030204+00:00"
-  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-04",
    "tipo": "meteo",
