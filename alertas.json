@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-04T10:47:37.999598+00:00",
- "total": 28,
+ "generado": "2026-12-04T11:17:57.902423+00:00",
+ "total": 22,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-04",
@@ -25,18 +25,6 @@
    "hasta": "2026-12-05T08:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
-  },
-  {
-   "id": "meteo-Condado de Treviño-niebla-2026-12-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Condado de Treviño",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Condado de Treviño",
-   "desde": "2026-12-03T23:00:00+00:00",
-   "hasta": "2026-12-04T10:59:59+00:00",
-   "lat": 42.7163048,
-   "lon": -2.7053317
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-04",
@@ -109,18 +97,6 @@
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
-  },
-  {
-   "id": "meteo-Llanada alavesa-niebla-2026-12-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Llanada alavesa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Llanada alavesa",
-   "desde": "2026-12-03T23:00:00+00:00",
-   "hasta": "2026-12-04T10:59:59+00:00",
-   "lat": 40.5149665,
-   "lon": -4.4581724
   },
   {
    "id": "meteo-Meseta cacereña-niebla-2026-12-04",
@@ -241,54 +217,6 @@
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
-  },
-  {
-   "id": "meteo-Ribera del Ebro de La Rioja-niebla-2026-12-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Ribera del Ebro de La Rioja",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ribera del Ebro de La Rioja",
-   "desde": "2026-12-03T23:00:00+00:00",
-   "hasta": "2026-12-04T10:59:59+00:00",
-   "lat": 41.8012866,
-   "lon": -1.221153
-  },
-  {
-   "id": "meteo-Ribera del Ebro de Navarra-niebla-2026-12-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Ribera del Ebro de Navarra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ribera del Ebro de Navarra",
-   "desde": "2026-12-03T23:00:00+00:00",
-   "hasta": "2026-12-04T10:59:59+00:00",
-   "lat": 42.0662154,
-   "lon": -1.6018298
-  },
-  {
-   "id": "meteo-Rioja alavesa-niebla-2026-12-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Rioja alavesa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Rioja alavesa",
-   "desde": "2026-12-03T23:00:00+00:00",
-   "hasta": "2026-12-04T10:59:59+00:00",
-   "lat": 42.604788,
-   "lon": -2.8377416
-  },
-  {
-   "id": "meteo-Sur, Vegas y Oeste-niebla-2026-12-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur, Vegas y Oeste",
-   "desde": "2026-12-03T21:00:00+00:00",
-   "hasta": "2026-12-04T10:59:59+00:00",
-   "lat": 42.535426,
-   "lon": -5.6192277
   },
   {
    "id": "meteo-Tajo y Alagón-niebla-2026-12-04",
