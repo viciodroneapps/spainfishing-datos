@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-04T17:52:07.791213+00:00",
- "total": 23,
+ "generado": "2026-12-04T18:22:27.734797+00:00",
+ "total": 24,
  "alertas": [
+  {
+   "id": "caudal-083036-001_1-2026120418",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 35.34 a 68.92 m³/s (+95 %) en la estación Q sortida - Embassament de Sau (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.96662,
+   "lon": 2.41355,
+   "desde": "2026-12-04T18:22:26.964208+00:00",
+   "hasta": "2026-12-05T06:22:26.964273+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-04",
    "tipo": "meteo",
