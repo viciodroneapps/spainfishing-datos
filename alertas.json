@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-04T10:17:17.996897+00:00",
- "total": 24,
+ "generado": "2026-12-04T10:47:37.999598+00:00",
+ "total": 28,
  "alertas": [
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-04",
@@ -9,7 +9,7 @@
    "titulo": "🌫️ Niebla en Bierzo de León",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bierzo de León",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
@@ -51,13 +51,49 @@
    "lon": 1.0835264
   },
   {
+   "id": "meteo-Hellín y Almansa-niebla-2026-12-04",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Hellín y Almansa",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Hellín y Almansa",
+   "desde": "2026-12-04T21:00:00+00:00",
+   "hasta": "2026-12-05T10:59:59+00:00",
+   "lat": 38.5623855,
+   "lon": -1.5980952
+  },
+  {
+   "id": "meteo-La Mancha albaceteña-niebla-2026-12-04",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha albaceteña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha albaceteña",
+   "desde": "2026-12-04T21:00:00+00:00",
+   "hasta": "2026-12-05T10:59:59+00:00",
+   "lat": 39.0291334,
+   "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha conquense-niebla-2026-12-04",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha conquense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha conquense",
+   "desde": "2026-12-04T21:00:00+00:00",
+   "hasta": "2026-12-05T10:59:59+00:00",
+   "lat": 39.6517815,
+   "lon": -2.5072441
+  },
+  {
    "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-04",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
@@ -69,7 +105,7 @@
    "titulo": "🌫️ Niebla en La Mancha toledana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha toledana",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
@@ -105,7 +141,7 @@
    "titulo": "🌫️ Niebla en Meseta de Burgos",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Burgos",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": null,
    "lon": null
@@ -117,7 +153,7 @@
    "titulo": "🌫️ Niebla en Meseta de León",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de León",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
@@ -129,7 +165,7 @@
    "titulo": "🌫️ Niebla en Meseta de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
@@ -141,7 +177,7 @@
    "titulo": "🌫️ Niebla en Meseta de Salamanca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Salamanca",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": null,
    "lon": null
@@ -153,7 +189,7 @@
    "titulo": "🌫️ Niebla en Meseta de Segovia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Segovia",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 41.011302,
    "lon": -4.2906577
@@ -165,7 +201,7 @@
    "titulo": "🌫️ Niebla en Meseta de Soria",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Soria",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 41.1553053,
    "lon": -2.3308056
@@ -177,7 +213,7 @@
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
@@ -189,7 +225,7 @@
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
@@ -201,7 +237,7 @@
    "titulo": "🌫️ Niebla en Meseta de Ávila",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Ávila",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
@@ -273,7 +309,7 @@
    "titulo": "🌫️ Niebla en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
@@ -285,10 +321,22 @@
    "titulo": "🌫️ Niebla en Valle del Tajo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Tajo",
-   "desde": "2026-12-04T23:00:00+00:00",
+   "desde": "2026-12-04T21:00:00+00:00",
    "hasta": "2026-12-05T10:59:59+00:00",
    "lat": 39.9524955,
    "lon": -4.5969556
+  },
+  {
+   "id": "meteo-Vegas del Guadiana-niebla-2026-12-04",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Vegas del Guadiana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Vegas del Guadiana",
+   "desde": "2026-12-04T23:00:00+00:00",
+   "hasta": "2026-12-05T08:59:59+00:00",
+   "lat": 38.9729216,
+   "lon": -5.8063303
   }
  ]
 }
