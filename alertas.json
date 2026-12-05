@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T09:31:57.655850+00:00",
- "total": 23,
+ "generado": "2026-12-05T10:02:08.460880+00:00",
+ "total": 24,
  "alertas": [
   {
    "id": "meteo-Litoral norte de Alicante-lluvia-2026-12-06",
@@ -13,6 +13,18 @@
    "hasta": "2026-12-06T22:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
+  },
+  {
+   "id": "meteo-Litoral norte de Valencia-lluvia-2026-12-06",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Litoral norte de Valencia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral norte de Valencia",
+   "desde": "2026-12-06T03:00:00+00:00",
+   "hasta": "2026-12-06T19:59:59+00:00",
+   "lat": 39.1654539,
+   "lon": -0.2591314
   },
   {
    "id": "meteo-Litoral sur de Valencia-lluvia-2026-12-06",
