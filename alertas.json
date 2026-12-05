@@ -1,7 +1,31 @@
 {
- "generado": "2026-12-05T10:02:08.460880+00:00",
- "total": 24,
+ "generado": "2026-12-05T10:32:38.397823+00:00",
+ "total": 28,
  "alertas": [
+  {
+   "id": "meteo-Ceuta-lluvia-2026-12-06",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Ceuta",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ceuta",
+   "desde": "2026-12-06T19:00:00+00:00",
+   "hasta": "2026-12-06T22:59:59+00:00",
+   "lat": 35.888361,
+   "lon": -5.304138
+  },
+  {
+   "id": "meteo-Estrecho-lluvia-2026-12-06",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Estrecho",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Estrecho",
+   "desde": "2026-12-06T19:00:00+00:00",
+   "hasta": "2026-12-06T22:59:59+00:00",
+   "lat": 35.9496629,
+   "lon": -5.6366664
+  },
   {
    "id": "meteo-Litoral norte de Alicante-lluvia-2026-12-06",
    "tipo": "meteo",
@@ -37,6 +61,18 @@
    "hasta": "2026-12-06T22:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
+  },
+  {
+   "id": "meteo-Sol y Guadalhorce-lluvia-2026-12-06",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Sol y Guadalhorce",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sol y Guadalhorce",
+   "desde": "2026-12-06T19:00:00+00:00",
+   "hasta": "2026-12-06T22:59:59+00:00",
+   "lat": 36.7074823,
+   "lon": -4.4928844
   },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-04",
@@ -99,26 +135,26 @@
    "lon": -2.5072441
   },
   {
-   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-04",
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-04T21:00:00+00:00",
-   "hasta": "2026-12-05T10:59:59+00:00",
+   "desde": "2026-12-05T23:00:00+00:00",
+   "hasta": "2026-12-06T10:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
   },
   {
-   "id": "meteo-La Mancha toledana-niebla-2026-12-04",
+   "id": "meteo-La Mancha toledana-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha toledana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha toledana",
-   "desde": "2026-12-04T21:00:00+00:00",
-   "hasta": "2026-12-05T10:59:59+00:00",
+   "desde": "2026-12-05T23:00:00+00:00",
+   "hasta": "2026-12-06T10:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
   },
@@ -243,6 +279,18 @@
    "lon": -5.6401978
   },
   {
+   "id": "meteo-Sur, Vegas y Oeste-niebla-2026-12-05",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur, Vegas y Oeste",
+   "desde": "2026-12-05T23:00:00+00:00",
+   "hasta": "2026-12-06T08:59:59+00:00",
+   "lat": 42.535426,
+   "lon": -5.6192277
+  },
+  {
    "id": "meteo-Tajo y Alagón-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
@@ -255,26 +303,26 @@
    "lon": -3.5034049
   },
   {
-   "id": "meteo-Valle del Guadiana-niebla-2026-12-04",
+   "id": "meteo-Valle del Guadiana-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-12-04T21:00:00+00:00",
-   "hasta": "2026-12-05T10:59:59+00:00",
+   "desde": "2026-12-05T23:00:00+00:00",
+   "hasta": "2026-12-06T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
   },
   {
-   "id": "meteo-Valle del Tajo-niebla-2026-12-04",
+   "id": "meteo-Valle del Tajo-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Valle del Tajo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Tajo",
-   "desde": "2026-12-04T21:00:00+00:00",
-   "hasta": "2026-12-05T10:59:59+00:00",
+   "desde": "2026-12-05T23:00:00+00:00",
+   "hasta": "2026-12-06T10:59:59+00:00",
    "lat": 39.9524955,
    "lon": -4.5969556
   },
