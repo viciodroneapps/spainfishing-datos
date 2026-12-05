@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-05T22:01:19.648300+00:00",
- "total": 17,
+ "generado": "2026-12-05T22:31:39.676092+00:00",
+ "total": 18,
  "alertas": [
+  {
+   "id": "caudal-081167-001-2026120522",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 2.26 a 4.42 m³/s (+95 %) en la estación Masies de Roda (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.98436,
+   "lon": 2.28952,
+   "desde": "2026-12-05T22:31:38.899531+00:00",
+   "hasta": "2026-12-06T10:31:38.899596+00:00"
+  },
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
    "tipo": "meteo",
