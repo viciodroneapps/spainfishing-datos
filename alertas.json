@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T07:37:19.570083+00:00",
+ "generado": "2026-12-06T08:07:39.688923+00:00",
  "total": 17,
  "alertas": [
   {
@@ -45,8 +45,8 @@
    "titulo": "🌧️ Lluvia en Litoral norte de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Valencia",
-   "desde": "2026-12-06T03:00:00+00:00",
-   "hasta": "2026-12-06T19:59:59+00:00",
+   "desde": "2026-12-06T08:00:00+00:00",
+   "hasta": "2026-12-06T22:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
   },
