@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-06T08:37:59.589617+00:00",
- "total": 18,
+ "generado": "2026-12-06T09:08:19.697701+00:00",
+ "total": 11,
  "alertas": [
-  {
-   "id": "caudal-170600-001_1-2026120608",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.22 a 1.29 m³/s (+486 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-06T08:37:58.864206+00:00",
-   "hasta": "2026-12-06T20:37:58.864261+00:00"
-  },
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
    "tipo": "meteo",
@@ -21,8 +9,8 @@
    "titulo": "🌧️ Lluvia en Ceuta",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ceuta",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T10:59:59+00:00",
+   "desde": "2026-12-06T19:00:00+00:00",
+   "hasta": "2026-12-07T19:59:59+00:00",
    "lat": 35.888361,
    "lon": -5.304138
   },
@@ -33,8 +21,8 @@
    "titulo": "🌧️ Lluvia en Estrecho",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Estrecho",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T10:59:59+00:00",
+   "desde": "2026-12-06T19:00:00+00:00",
+   "hasta": "2026-12-07T19:59:59+00:00",
    "lat": 35.9496629,
    "lon": -5.6366664
   },
@@ -87,18 +75,6 @@
    "lon": -4.4928844
   },
   {
-   "id": "meteo-Centro de Lugo-niebla-2026-12-05",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Centro de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Lugo",
-   "desde": "2026-12-05T23:00:00+00:00",
-   "hasta": "2026-12-06T08:59:59+00:00",
-   "lat": 43.012483,
-   "lon": -7.5693139
-  },
-  {
    "id": "meteo-La Mancha albaceteña-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
@@ -135,54 +111,6 @@
    "lon": -4.2564635
   },
   {
-   "id": "meteo-Meseta cacereña-niebla-2026-12-05",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta cacereña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta cacereña",
-   "desde": "2026-12-05T23:00:00+00:00",
-   "hasta": "2026-12-06T08:59:59+00:00",
-   "lat": 42.4040585,
-   "lon": -4.3877632
-  },
-  {
-   "id": "meteo-Sur de Lugo-niebla-2026-12-05",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Lugo",
-   "desde": "2026-12-05T23:00:00+00:00",
-   "hasta": "2026-12-06T08:59:59+00:00",
-   "lat": 42.9955574,
-   "lon": -7.5510178
-  },
-  {
-   "id": "meteo-Sur, Vegas y Oeste-niebla-2026-12-05",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur, Vegas y Oeste",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur, Vegas y Oeste",
-   "desde": "2026-12-05T21:00:00+00:00",
-   "hasta": "2026-12-06T08:59:59+00:00",
-   "lat": 42.535426,
-   "lon": -5.6192277
-  },
-  {
-   "id": "meteo-Tajo y Alagón-niebla-2026-12-05",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Tajo y Alagón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Tajo y Alagón",
-   "desde": "2026-12-05T23:00:00+00:00",
-   "hasta": "2026-12-06T08:59:59+00:00",
-   "lat": 40.0712047,
-   "lon": -3.5034049
-  },
-  {
    "id": "meteo-Valle del Guadiana-niebla-2026-12-05",
    "tipo": "meteo",
    "severidad": "media",
@@ -205,18 +133,6 @@
    "hasta": "2026-12-06T10:59:59+00:00",
    "lat": 39.9524955,
    "lon": -4.5969556
-  },
-  {
-   "id": "meteo-Vegas del Guadiana-niebla-2026-12-05",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Vegas del Guadiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vegas del Guadiana",
-   "desde": "2026-12-05T23:00:00+00:00",
-   "hasta": "2026-12-06T08:59:59+00:00",
-   "lat": 38.9729216,
-   "lon": -5.8063303
   }
  ]
 }
