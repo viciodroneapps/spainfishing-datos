@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-06T09:38:39.594764+00:00",
- "total": 11,
+ "generado": "2026-12-06T10:08:49.662539+00:00",
+ "total": 12,
  "alertas": [
+  {
+   "id": "caudal-170600-002-2026120610",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.30 a 1.01 m³/s (+236 %) en la estación Boadella d'Empordà (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.33474,
+   "lon": 2.85969,
+   "desde": "2026-12-06T10:08:48.891017+00:00",
+   "hasta": "2026-12-06T22:08:48.891083+00:00"
+  },
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
    "tipo": "meteo",
