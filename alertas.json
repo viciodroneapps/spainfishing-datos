@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-06T22:46:49.625953+00:00",
- "total": 11,
+ "generado": "2026-12-06T23:17:09.622685+00:00",
+ "total": 14,
  "alertas": [
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
@@ -99,16 +99,40 @@
    "lon": -7.5693139
   },
   {
-   "id": "meteo-La Mancha albaceteña-niebla-2026-12-06",
+   "id": "meteo-La Mancha albaceteña-niebla-2026-12-07",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha albaceteña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha albaceteña",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T08:59:59+00:00",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha de Ciudad Real",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 38.9848679,
+   "lon": -3.9131406
+  },
+  {
+   "id": "meteo-La Mancha toledana-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha toledana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha toledana",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 39.2830316,
+   "lon": -4.2564635
   },
   {
    "id": "meteo-Noroeste de Murcia-niebla-2026-12-06",
@@ -133,6 +157,18 @@
    "hasta": "2026-12-07T08:59:59+00:00",
    "lat": 40.9933071,
    "lon": -1.8457126
+  },
+  {
+   "id": "meteo-Valle del Guadiana-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Valle del Guadiana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valle del Guadiana",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 40.7444349,
+   "lon": -4.0589293
   }
  ]
 }
