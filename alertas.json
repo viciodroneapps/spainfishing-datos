@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-06T10:08:49.662539+00:00",
- "total": 12,
+ "generado": "2026-12-06T10:39:09.918581+00:00",
+ "total": 13,
  "alertas": [
-  {
-   "id": "caudal-170600-002-2026120610",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.30 a 1.01 m³/s (+236 %) en la estación Boadella d'Empordà (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.33474,
-   "lon": 2.85969,
-   "desde": "2026-12-06T10:08:48.891017+00:00",
-   "hasta": "2026-12-06T22:08:48.891083+00:00"
-  },
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
    "tipo": "meteo",
@@ -87,14 +75,26 @@
    "lon": -4.4928844
   },
   {
-   "id": "meteo-La Mancha albaceteña-niebla-2026-12-05",
+   "id": "meteo-Centro de Lugo-niebla-2026-12-06",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Lugo",
+   "desde": "2026-12-06T23:00:00+00:00",
+   "hasta": "2026-12-07T08:59:59+00:00",
+   "lat": 43.012483,
+   "lon": -7.5693139
+  },
+  {
+   "id": "meteo-La Mancha albaceteña-niebla-2026-12-06",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en La Mancha albaceteña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha albaceteña",
-   "desde": "2026-12-05T23:00:00+00:00",
-   "hasta": "2026-12-06T10:59:59+00:00",
+   "desde": "2026-12-06T23:00:00+00:00",
+   "hasta": "2026-12-07T08:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
   },
@@ -121,6 +121,18 @@
    "hasta": "2026-12-06T10:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
+  },
+  {
+   "id": "meteo-Parameras de Molina-niebla-2026-12-06",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Parameras de Molina",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Parameras de Molina",
+   "desde": "2026-12-06T23:00:00+00:00",
+   "hasta": "2026-12-07T08:59:59+00:00",
+   "lat": 40.9933071,
+   "lon": -1.8457126
   },
   {
    "id": "meteo-Valle del Guadiana-niebla-2026-12-05",
