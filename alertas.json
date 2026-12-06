@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T11:09:19.642139+00:00",
+ "generado": "2026-12-06T11:39:49.678772+00:00",
  "total": 9,
  "alertas": [
   {
@@ -69,7 +69,7 @@
    "titulo": "🌧️ Lluvia en Sol y Guadalhorce",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sol y Guadalhorce",
-   "desde": "2026-12-06T23:00:00+00:00",
+   "desde": "2026-12-06T19:00:00+00:00",
    "hasta": "2026-12-07T02:59:59+00:00",
    "lat": 36.7074823,
    "lon": -4.4928844
