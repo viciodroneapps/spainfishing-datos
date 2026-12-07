@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T09:53:39.564054+00:00",
- "total": 10,
+ "generado": "2026-12-07T10:23:59.572141+00:00",
+ "total": 12,
  "alertas": [
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
@@ -63,6 +63,18 @@
    "lon": -0.2591314
   },
   {
+   "id": "meteo-Centro de Lugo-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Lugo",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T07:59:59+00:00",
+   "lat": 43.012483,
+   "lon": -7.5693139
+  },
+  {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-07",
    "tipo": "meteo",
    "severidad": "media",
@@ -85,6 +97,18 @@
    "hasta": "2026-12-08T08:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha conquense-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha conquense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha conquense",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 39.6517815,
+   "lon": -2.5072441
   },
   {
    "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-07",
