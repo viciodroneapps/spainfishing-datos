@@ -1,5 +1,114 @@
 {
- "generado": "2026-12-07T21:00:17.237490+00:00",
- "total": 0,
- "alertas": []
+ "generado": "2026-12-07T21:30:21.609823+00:00",
+ "total": 9,
+ "alertas": [
+  {
+   "id": "caudal-081167-001-2026120721",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 1.45 a 2.29 m³/s (+57 %) en la estación Masies de Roda (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.98436,
+   "lon": 2.28952,
+   "desde": "2026-12-07T21:30:18.786301+00:00",
+   "hasta": "2026-12-08T09:30:18.786394+00:00"
+  },
+  {
+   "id": "meteo-Centro de Lugo-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Lugo",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T07:59:59+00:00",
+   "lat": 43.012483,
+   "lon": -7.5693139
+  },
+  {
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Depresión central de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Lleida",
+   "desde": "2026-12-07T21:00:00+00:00",
+   "hasta": "2026-12-08T10:59:59+00:00",
+   "lat": 42.5793188,
+   "lon": 1.0835264
+  },
+  {
+   "id": "meteo-La Mancha albaceteña-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha albaceteña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha albaceteña",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 39.0291334,
+   "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha conquense-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha conquense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha conquense",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 39.6517815,
+   "lon": -2.5072441
+  },
+  {
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha de Ciudad Real",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 38.9848679,
+   "lon": -3.9131406
+  },
+  {
+   "id": "meteo-La Mancha toledana-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha toledana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha toledana",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 39.2830316,
+   "lon": -4.2564635
+  },
+  {
+   "id": "meteo-Sur de Huesca-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Huesca",
+   "desde": "2026-12-07T21:00:00+00:00",
+   "hasta": "2026-12-08T10:59:59+00:00",
+   "lat": 42.6307304,
+   "lon": 0.4266166
+  },
+  {
+   "id": "meteo-Valle del Guadiana-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Valle del Guadiana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valle del Guadiana",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T08:59:59+00:00",
+   "lat": 40.7444349,
+   "lon": -4.0589293
+  }
+ ]
 }
