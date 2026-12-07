@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T08:52:59.612556+00:00",
- "total": 14,
+ "generado": "2026-12-07T09:23:19.577381+00:00",
+ "total": 9,
  "alertas": [
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
@@ -63,42 +63,6 @@
    "lon": -0.2591314
   },
   {
-   "id": "meteo-Sol y Guadalhorce-lluvia-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Sol y Guadalhorce",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sol y Guadalhorce",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T08:59:59+00:00",
-   "lat": 36.7074823,
-   "lon": -4.4928844
-  },
-  {
-   "id": "meteo-Alcaraz y Segura-niebla-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Alcaraz y Segura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Alcaraz y Segura",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T08:59:59+00:00",
-   "lat": 38.3929964,
-   "lon": -0.4827308
-  },
-  {
-   "id": "meteo-Centro de Lugo-niebla-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Centro de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Lugo",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T08:59:59+00:00",
-   "lat": 43.012483,
-   "lon": -7.5693139
-  },
-  {
    "id": "meteo-La Mancha albaceteña-niebla-2026-12-07",
    "tipo": "meteo",
    "severidad": "media",
@@ -133,30 +97,6 @@
    "hasta": "2026-12-08T08:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
-  },
-  {
-   "id": "meteo-Noroeste de Murcia-niebla-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Noroeste de Murcia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de Murcia",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T08:59:59+00:00",
-   "lat": 38.1046979,
-   "lon": -1.861118
-  },
-  {
-   "id": "meteo-Parameras de Molina-niebla-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Parameras de Molina",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Parameras de Molina",
-   "desde": "2026-12-06T23:00:00+00:00",
-   "hasta": "2026-12-07T08:59:59+00:00",
-   "lat": 40.9933071,
-   "lon": -1.8457126
   },
   {
    "id": "meteo-Valle del Guadiana-niebla-2026-12-07",
