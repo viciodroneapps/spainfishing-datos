@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T09:23:19.577381+00:00",
- "total": 9,
+ "generado": "2026-12-07T09:53:39.564054+00:00",
+ "total": 10,
  "alertas": [
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
@@ -61,6 +61,18 @@
    "hasta": "2026-12-07T10:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
+  },
+  {
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Depresión central de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Lleida",
+   "desde": "2026-12-07T23:00:00+00:00",
+   "hasta": "2026-12-08T10:59:59+00:00",
+   "lat": 42.5793188,
+   "lon": 1.0835264
   },
   {
    "id": "meteo-La Mancha albaceteña-niebla-2026-12-07",
