@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T05:50:59.539580+00:00",
- "total": 13,
+ "generado": "2026-12-07T06:21:19.883473+00:00",
+ "total": 14,
  "alertas": [
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
@@ -35,6 +35,18 @@
    "zona": "Litoral norte de Alicante",
    "desde": "2026-12-06T10:00:00+00:00",
    "hasta": "2026-12-07T10:59:59+00:00",
+   "lat": 38.1094725,
+   "lon": -0.6505381
+  },
+  {
+   "id": "meteo-Litoral sur de Alicante-lluvia-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Litoral sur de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral sur de Alicante",
+   "desde": "2026-12-07T05:00:00+00:00",
+   "hasta": "2026-12-07T07:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
   },
