@@ -1,31 +1,7 @@
 {
- "generado": "2026-12-07T17:28:09.594986+00:00",
- "total": 9,
+ "generado": "2026-12-07T17:58:15.747549+00:00",
+ "total": 8,
  "alertas": [
-  {
-   "id": "meteo-Ceuta-lluvia-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Ceuta",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ceuta",
-   "desde": "2026-12-06T19:00:00+00:00",
-   "hasta": "2026-12-07T19:59:59+00:00",
-   "lat": 35.888361,
-   "lon": -5.304138
-  },
-  {
-   "id": "meteo-Estrecho-lluvia-2026-12-06",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Estrecho",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Estrecho",
-   "desde": "2026-12-06T19:00:00+00:00",
-   "hasta": "2026-12-07T19:59:59+00:00",
-   "lat": 35.9496629,
-   "lon": -5.6366664
-  },
   {
    "id": "meteo-Centro de Lugo-niebla-2026-12-07",
    "tipo": "meteo",
@@ -45,7 +21,7 @@
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-07T23:00:00+00:00",
+   "desde": "2026-12-07T21:00:00+00:00",
    "hasta": "2026-12-08T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
@@ -97,6 +73,18 @@
    "hasta": "2026-12-08T08:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
+  },
+  {
+   "id": "meteo-Sur de Huesca-niebla-2026-12-07",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Huesca",
+   "desde": "2026-12-07T21:00:00+00:00",
+   "hasta": "2026-12-08T10:59:59+00:00",
+   "lat": 42.6307304,
+   "lon": 0.4266166
   },
   {
    "id": "meteo-Valle del Guadiana-niebla-2026-12-07",
