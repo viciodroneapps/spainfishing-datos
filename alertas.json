@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-07T07:52:19.629706+00:00",
- "total": 15,
+ "generado": "2026-12-07T08:22:39.605185+00:00",
+ "total": 14,
  "alertas": [
-  {
-   "id": "caudal-081580-004-2026120707",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIERA DE RUBÍ",
-   "detalle": "De 0.72 a 1.16 m³/s (+61 %) en la estación El Papiol (riera de Rubí).",
-   "zona": "Catalunya",
-   "lat": 41.44886,
-   "lon": 1.99566,
-   "desde": "2026-12-07T07:52:18.861513+00:00",
-   "hasta": "2026-12-07T19:52:18.861584+00:00"
-  },
   {
    "id": "meteo-Ceuta-lluvia-2026-12-06",
    "tipo": "meteo",
@@ -57,8 +45,8 @@
    "titulo": "🌧️ Lluvia en Litoral sur de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Alicante",
-   "desde": "2026-12-07T05:00:00+00:00",
-   "hasta": "2026-12-07T07:59:59+00:00",
+   "desde": "2026-12-07T07:00:00+00:00",
+   "hasta": "2026-12-07T10:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
   },
