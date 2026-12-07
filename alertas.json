@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-07T21:30:21.609823+00:00",
- "total": 9,
+ "generado": "2026-12-07T22:00:49.817868+00:00",
+ "total": 8,
  "alertas": [
-  {
-   "id": "caudal-081167-001-2026120721",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 1.45 a 2.29 m³/s (+57 %) en la estación Masies de Roda (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.98436,
-   "lon": 2.28952,
-   "desde": "2026-12-07T21:30:18.786301+00:00",
-   "hasta": "2026-12-08T09:30:18.786394+00:00"
-  },
   {
    "id": "meteo-Centro de Lugo-niebla-2026-12-07",
    "tipo": "meteo",
