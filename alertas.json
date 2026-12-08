@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T20:14:20.462487+00:00",
+ "generado": "2026-12-08T20:44:49.605410+00:00",
  "total": 15,
  "alertas": [
   {
@@ -129,7 +129,7 @@
    "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-08T23:00:00+00:00",
+   "desde": "2026-12-08T21:00:00+00:00",
    "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
@@ -165,7 +165,7 @@
    "titulo": "🌫️ Niebla en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-12-08T23:00:00+00:00",
+   "desde": "2026-12-08T21:00:00+00:00",
    "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
