@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T10:08:09.950468+00:00",
- "total": 10,
+ "generado": "2026-12-08T10:38:20.250562+00:00",
+ "total": 14,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
@@ -75,6 +75,18 @@
    "lon": -4.4442659
   },
   {
+   "id": "meteo-Centro de Huesca-niebla-2026-12-08",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Huesca",
+   "desde": "2026-12-08T21:00:00+00:00",
+   "hasta": "2026-12-09T10:59:59+00:00",
+   "lat": 42.1493572,
+   "lon": -0.4251169
+  },
+  {
    "id": "meteo-Centro de Lugo-niebla-2026-12-08",
    "tipo": "meteo",
    "severidad": "media",
@@ -87,26 +99,38 @@
    "lon": -7.5693139
   },
   {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-07",
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-08",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-07T21:00:00+00:00",
-   "hasta": "2026-12-08T10:59:59+00:00",
+   "desde": "2026-12-08T21:00:00+00:00",
+   "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
   },
   {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-07",
+   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-08",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha de Ciudad Real",
+   "desde": "2026-12-08T23:00:00+00:00",
+   "hasta": "2026-12-09T08:59:59+00:00",
+   "lat": 38.9848679,
+   "lon": -3.9131406
+  },
+  {
+   "id": "meteo-Sur de Huesca-niebla-2026-12-08",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Sur de Huesca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Huesca",
-   "desde": "2026-12-07T21:00:00+00:00",
-   "hasta": "2026-12-08T10:59:59+00:00",
+   "desde": "2026-12-08T21:00:00+00:00",
+   "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
   },
@@ -121,6 +145,30 @@
    "hasta": "2026-12-09T08:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
+  },
+  {
+   "id": "meteo-Valle del Guadiana-niebla-2026-12-08",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Valle del Guadiana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valle del Guadiana",
+   "desde": "2026-12-08T23:00:00+00:00",
+   "hasta": "2026-12-09T08:59:59+00:00",
+   "lat": 40.7444349,
+   "lon": -4.0589293
+  },
+  {
+   "id": "meteo-Vegas del Guadiana-niebla-2026-12-08",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Vegas del Guadiana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Vegas del Guadiana",
+   "desde": "2026-12-08T23:00:00+00:00",
+   "hasta": "2026-12-09T08:59:59+00:00",
+   "lat": 38.9729216,
+   "lon": -5.8063303
   }
  ]
 }
