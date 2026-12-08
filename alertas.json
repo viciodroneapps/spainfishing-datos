@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-08T17:42:59.771687+00:00",
- "total": 14,
+ "generado": "2026-12-08T18:13:39.831843+00:00",
+ "total": 15,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
@@ -25,6 +25,18 @@
    "hasta": "2026-12-09T23:59:59+00:00",
    "lat": 36.5142955,
    "lon": -4.9964625
+  },
+  {
+   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Este, sur y oeste de Gran Canaria",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Este, sur y oeste de Gran Canaria",
+   "desde": "2026-12-09T18:00:00+00:00",
+   "hasta": "2026-12-09T23:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-09",
@@ -87,14 +99,14 @@
    "lon": -0.4251169
   },
   {
-   "id": "meteo-Centro de Lugo-niebla-2026-12-08",
+   "id": "meteo-Centro de Lugo-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Centro de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
-   "desde": "2026-12-08T20:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
+   "desde": "2026-12-09T21:00:00+00:00",
+   "hasta": "2026-12-09T22:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
   },
@@ -118,7 +130,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
    "desde": "2026-12-08T23:00:00+00:00",
-   "hasta": "2026-12-09T08:59:59+00:00",
+   "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
   },
@@ -135,14 +147,14 @@
    "lon": 0.4266166
   },
   {
-   "id": "meteo-Sur de Lugo-niebla-2026-12-08",
+   "id": "meteo-Sur de Lugo-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Sur de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Lugo",
-   "desde": "2026-12-08T20:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
+   "desde": "2026-12-09T21:00:00+00:00",
+   "hasta": "2026-12-09T22:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
   },
@@ -154,7 +166,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
    "desde": "2026-12-08T23:00:00+00:00",
-   "hasta": "2026-12-09T08:59:59+00:00",
+   "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
   },
