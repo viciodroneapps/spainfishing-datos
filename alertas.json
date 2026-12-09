@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T09:22:49.597358+00:00",
+ "generado": "2026-12-09T09:53:09.848069+00:00",
  "total": 15,
  "alertas": [
   {
@@ -118,7 +118,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
    "desde": "2026-12-09T21:00:00+00:00",
-   "hasta": "2026-12-09T22:59:59+00:00",
+   "hasta": "2026-12-10T08:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
   },
@@ -166,7 +166,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Lugo",
    "desde": "2026-12-09T21:00:00+00:00",
-   "hasta": "2026-12-09T22:59:59+00:00",
+   "hasta": "2026-12-10T08:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
   },
