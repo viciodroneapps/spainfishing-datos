@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T09:53:09.848069+00:00",
- "total": 15,
+ "generado": "2026-12-09T10:24:10.972925+00:00",
+ "total": 17,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
@@ -9,8 +9,8 @@
    "titulo": "🌊 Costero en Costa - Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
-   "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T12:59:59+00:00",
+   "desde": "2026-12-09T09:00:00+00:00",
+   "hasta": "2026-12-10T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -70,7 +70,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Menorca",
    "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T09:59:59+00:00",
+   "hasta": "2026-12-10T12:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
   },
@@ -99,18 +99,6 @@
    "lon": -4.4442659
   },
   {
-   "id": "meteo-Centro de Huesca-niebla-2026-12-08",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Centro de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Huesca",
-   "desde": "2026-12-08T21:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
-   "lat": 42.1493572,
-   "lon": -0.4251169
-  },
-  {
    "id": "meteo-Centro de Lugo-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
@@ -123,18 +111,6 @@
    "lon": -7.5693139
   },
   {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-08",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Depresión central de Lleida",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Depresión central de Lleida",
-   "desde": "2026-12-08T21:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
-   "lat": 42.5793188,
-   "lon": 1.0835264
-  },
-  {
    "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-08",
    "tipo": "meteo",
    "severidad": "media",
@@ -145,18 +121,6 @@
    "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
-  },
-  {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-08",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Huesca",
-   "desde": "2026-12-08T21:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
-   "lat": 42.6307304,
-   "lon": 0.4266166
   },
   {
    "id": "meteo-Sur de Lugo-niebla-2026-12-09",
@@ -181,6 +145,66 @@
    "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
+  },
+  {
+   "id": "meteo-Interior norte de Castellón-viento-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Interior norte de Castellón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Interior norte de Castellón",
+   "desde": "2026-12-09T23:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 39.9713787,
+   "lon": 0.0208627
+  },
+  {
+   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral sur de Tarragona",
+   "desde": "2026-12-09T23:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 41.0648726,
+   "lon": 1.078918
+  },
+  {
+   "id": "meteo-Pirineo de Lleida-viento-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Pirineo de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Pirineo de Lleida",
+   "desde": "2026-12-10T11:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 41.6036632,
+   "lon": 0.6434464
+  },
+  {
+   "id": "meteo-Pirineo oscense-viento-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Pirineo oscense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Pirineo oscense",
+   "desde": "2026-12-10T11:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 42.6687275,
+   "lon": 0.4202897
+  },
+  {
+   "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Prelitoral sur de Tarragona",
+   "desde": "2026-12-09T23:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 37.3760269,
+   "lon": -5.9862631
   }
  ]
 }
