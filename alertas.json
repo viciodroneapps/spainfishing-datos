@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T07:21:39.559773+00:00",
+ "generado": "2026-12-09T07:51:59.715030+00:00",
  "total": 16,
  "alertas": [
   {
@@ -117,8 +117,8 @@
    "titulo": "🌫️ Niebla en Centro de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
-   "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T08:59:59+00:00",
+   "desde": "2026-12-09T21:00:00+00:00",
+   "hasta": "2026-12-09T22:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
   },
@@ -165,8 +165,8 @@
    "titulo": "🌫️ Niebla en Sur de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Lugo",
-   "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T08:59:59+00:00",
+   "desde": "2026-12-09T21:00:00+00:00",
+   "hasta": "2026-12-09T22:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
   },
