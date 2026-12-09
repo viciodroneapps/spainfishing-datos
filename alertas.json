@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T10:24:10.972925+00:00",
- "total": 17,
+ "generado": "2026-12-09T10:53:49.613627+00:00",
+ "total": 13,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
@@ -15,49 +15,49 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - El Hierro-costero-2026-12-10",
+   "id": "meteo-Costa - El Hierro-costero-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - El Hierro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - El Hierro",
-   "desde": "2026-12-10T00:00:00+00:00",
+   "desde": "2026-12-09T18:00:00+00:00",
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 36.5142955,
    "lon": -4.9964625
   },
   {
-   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-10",
+   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Este, sur y oeste de Gran Canaria",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Este, sur y oeste de Gran Canaria",
-   "desde": "2026-12-10T00:00:00+00:00",
+   "desde": "2026-12-09T18:00:00+00:00",
    "hasta": "2026-12-10T11:59:59+00:00",
    "lat": null,
    "lon": null
   },
   {
-   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-10",
+   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Este, sur y oeste de Tenerife",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Este, sur y oeste de Tenerife",
-   "desde": "2026-12-10T00:00:00+00:00",
+   "desde": "2026-12-09T18:00:00+00:00",
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 28.4595135,
    "lon": -16.2782677
   },
   {
-   "id": "meteo-Costa - La Gomera-costero-2026-12-10",
+   "id": "meteo-Costa - La Gomera-costero-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - La Gomera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - La Gomera",
-   "desde": "2026-12-10T00:00:00+00:00",
+   "desde": "2026-12-09T18:00:00+00:00",
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 29.0021078,
    "lon": -13.4893018
@@ -75,25 +75,25 @@
    "lon": 3.8818957
   },
   {
-   "id": "meteo-Costa - Norte de Tenerife-costero-2026-12-10",
+   "id": "meteo-Costa - Norte de Tenerife-costero-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Norte de Tenerife",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Norte de Tenerife",
-   "desde": "2026-12-10T00:00:00+00:00",
+   "desde": "2026-12-09T18:00:00+00:00",
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 28.4556537,
    "lon": -16.2683879
   },
   {
-   "id": "meteo-Costa - Oeste de La Palma-costero-2026-12-10",
+   "id": "meteo-Costa - Oeste de La Palma-costero-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Oeste de La Palma",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Oeste de La Palma",
-   "desde": "2026-12-10T00:00:00+00:00",
+   "desde": "2026-12-09T18:00:00+00:00",
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 36.7558198,
    "lon": -4.4442659
@@ -147,64 +147,16 @@
    "lon": -4.0589293
   },
   {
-   "id": "meteo-Interior norte de Castellón-viento-2026-12-09",
+   "id": "meteo-Vegas del Guadiana-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "💨 Viento en Interior norte de Castellón",
+   "titulo": "🌫️ Niebla en Vegas del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior norte de Castellón",
+   "zona": "Vegas del Guadiana",
    "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T22:59:59+00:00",
-   "lat": 39.9713787,
-   "lon": 0.0208627
-  },
-  {
-   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral sur de Tarragona",
-   "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T22:59:59+00:00",
-   "lat": 41.0648726,
-   "lon": 1.078918
-  },
-  {
-   "id": "meteo-Pirineo de Lleida-viento-2026-12-10",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Pirineo de Lleida",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Pirineo de Lleida",
-   "desde": "2026-12-10T11:00:00+00:00",
-   "hasta": "2026-12-10T22:59:59+00:00",
-   "lat": 41.6036632,
-   "lon": 0.6434464
-  },
-  {
-   "id": "meteo-Pirineo oscense-viento-2026-12-10",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Pirineo oscense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Pirineo oscense",
-   "desde": "2026-12-10T11:00:00+00:00",
-   "hasta": "2026-12-10T22:59:59+00:00",
-   "lat": 42.6687275,
-   "lon": 0.4202897
-  },
-  {
-   "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T22:59:59+00:00",
-   "lat": 37.3760269,
-   "lon": -5.9862631
+   "hasta": "2026-12-10T08:59:59+00:00",
+   "lat": 38.9729216,
+   "lon": -5.8063303
   }
  ]
 }
