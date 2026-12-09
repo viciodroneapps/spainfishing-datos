@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T08:52:19.728588+00:00",
- "total": 16,
+ "generado": "2026-12-09T09:22:49.597358+00:00",
+ "total": 15,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
@@ -181,18 +181,6 @@
    "hasta": "2026-12-09T10:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
-  },
-  {
-   "id": "meteo-Vegas del Guadiana-niebla-2026-12-08",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Vegas del Guadiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vegas del Guadiana",
-   "desde": "2026-12-08T23:00:00+00:00",
-   "hasta": "2026-12-09T08:59:59+00:00",
-   "lat": 38.9729216,
-   "lon": -5.8063303
   }
  ]
 }
