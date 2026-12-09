@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-09T10:53:49.613627+00:00",
- "total": 13,
+ "generado": "2026-12-09T11:24:10.574867+00:00",
+ "total": 11,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
@@ -111,18 +111,6 @@
    "lon": -7.5693139
   },
   {
-   "id": "meteo-La Mancha de Ciudad Real-niebla-2026-12-08",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en La Mancha de Ciudad Real",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-08T21:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
-   "lat": 38.9848679,
-   "lon": -3.9131406
-  },
-  {
    "id": "meteo-Sur de Lugo-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
@@ -133,18 +121,6 @@
    "hasta": "2026-12-10T08:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
-  },
-  {
-   "id": "meteo-Valle del Guadiana-niebla-2026-12-08",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Valle del Guadiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Guadiana",
-   "desde": "2026-12-08T21:00:00+00:00",
-   "hasta": "2026-12-09T10:59:59+00:00",
-   "lat": 40.7444349,
-   "lon": -4.0589293
   },
   {
    "id": "meteo-Vegas del Guadiana-niebla-2026-12-09",
