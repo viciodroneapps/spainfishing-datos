@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-09T17:53:11.092410+00:00",
- "total": 11,
+ "generado": "2026-12-09T18:23:19.768796+00:00",
+ "total": 23,
  "alertas": [
+  {
+   "id": "caudal-083036-001_1-2026120918",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 0.25 a 47.78 m³/s (+19012 %) en la estación Q sortida - Embassament de Sau (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.96662,
+   "lon": 2.41355,
+   "desde": "2026-12-09T18:23:18.975624+00:00",
+   "hasta": "2026-12-10T06:23:18.975703+00:00"
+  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-09",
    "tipo": "meteo",
@@ -99,6 +111,18 @@
    "lon": -4.4442659
   },
   {
+   "id": "meteo-Bierzo de León-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Bierzo de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bierzo de León",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 42.5102886,
+   "lon": -6.6723942
+  },
+  {
    "id": "meteo-Centro de Lugo-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
@@ -111,6 +135,114 @@
    "lon": -7.5693139
   },
   {
+   "id": "meteo-Meseta de Burgos-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Burgos",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Burgos",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Meseta de León-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de León",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
+  },
+  {
+   "id": "meteo-Meseta de Palencia-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Palencia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Palencia",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
+  },
+  {
+   "id": "meteo-Meseta de Salamanca-niebla-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Salamanca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Salamanca",
+   "desde": "2026-12-09T21:00:00+00:00",
+   "hasta": "2026-12-10T10:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Meseta de Segovia-niebla-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Segovia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Segovia",
+   "desde": "2026-12-09T21:00:00+00:00",
+   "hasta": "2026-12-10T10:59:59+00:00",
+   "lat": 41.011302,
+   "lon": -4.2906577
+  },
+  {
+   "id": "meteo-Meseta de Soria-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Soria",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Soria",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 41.1553053,
+   "lon": -2.3308056
+  },
+  {
+   "id": "meteo-Meseta de Valladolid-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Valladolid",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Valladolid",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 41.6511304,
+   "lon": -4.725082
+  },
+  {
+   "id": "meteo-Meseta de Zamora-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Zamora",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Zamora",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 41.4991169,
+   "lon": -5.7546723
+  },
+  {
+   "id": "meteo-Meseta de Ávila-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Ávila",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Ávila",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
+   "lat": 40.5307637,
+   "lon": -5.6401978
+  },
+  {
    "id": "meteo-Sur de Lugo-niebla-2026-12-09",
    "tipo": "meteo",
    "severidad": "media",
@@ -121,6 +253,18 @@
    "hasta": "2026-12-10T08:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
+  },
+  {
+   "id": "meteo-Tajo y Alagón-niebla-2026-12-09",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Tajo y Alagón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Tajo y Alagón",
+   "desde": "2026-12-09T23:00:00+00:00",
+   "hasta": "2026-12-10T08:59:59+00:00",
+   "lat": 40.0712047,
+   "lon": -3.5034049
   },
   {
    "id": "meteo-Vegas del Guadiana-niebla-2026-12-09",
