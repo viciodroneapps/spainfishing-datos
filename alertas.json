@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T17:18:59.487204+00:00",
- "total": 28,
+ "generado": "2026-12-10T17:49:15.087399+00:00",
+ "total": 29,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
@@ -241,6 +241,18 @@
    "hasta": "2026-12-11T22:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
+  },
+  {
+   "id": "meteo-Montaña de Lugo-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Montaña de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Montaña de Lugo",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-11T08:59:59+00:00",
+   "lat": 42.8795994,
+   "lon": -7.1418786
   },
   {
    "id": "meteo-Tajo y Alagón-niebla-2026-12-10",
