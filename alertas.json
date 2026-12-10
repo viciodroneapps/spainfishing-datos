@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T16:48:39.385290+00:00",
- "total": 27,
+ "generado": "2026-12-10T17:18:59.487204+00:00",
+ "total": 28,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
@@ -49,6 +49,18 @@
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 29.0021078,
    "lon": -13.4893018
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral sur de Tarragona",
+   "desde": "2026-12-10T23:00:00+00:00",
+   "hasta": "2026-12-11T22:59:59+00:00",
+   "lat": 36.4905837,
+   "lon": -4.7034784
   },
   {
    "id": "meteo-Costa - Menorca-costero-2026-12-11",
