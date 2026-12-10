@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T09:32:59.812054+00:00",
- "total": 25,
+ "generado": "2026-12-10T10:03:25.048573+00:00",
+ "total": 27,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
@@ -121,6 +121,18 @@
    "hasta": "2026-12-10T22:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
+  },
+  {
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Depresión central de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Lleida",
+   "desde": "2026-12-10T23:00:00+00:00",
+   "hasta": "2026-12-11T10:59:59+00:00",
+   "lat": 42.5793188,
+   "lon": 1.0835264
   },
   {
    "id": "meteo-Meseta de Burgos-niebla-2026-12-10",
@@ -255,6 +267,18 @@
    "lon": 0.0208627
   },
   {
+   "id": "meteo-Litoral norte de Castellón-viento-2026-12-10",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral norte de Castellón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral norte de Castellón",
+   "desde": "2026-12-10T23:00:00+00:00",
+   "hasta": "2026-12-11T22:59:59+00:00",
+   "lat": 39.9868408,
+   "lon": 0.0253423
+  },
+  {
    "id": "meteo-Litoral sur de Tarragona-viento-2026-12-10",
    "tipo": "meteo",
    "severidad": "media",
@@ -273,7 +297,7 @@
    "titulo": "💨 Viento en Pirineo de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Lleida",
-   "desde": "2026-12-11T11:00:00+00:00",
+   "desde": "2026-12-11T05:00:00+00:00",
    "hasta": "2026-12-11T22:59:59+00:00",
    "lat": 41.6036632,
    "lon": 0.6434464
@@ -285,7 +309,7 @@
    "titulo": "💨 Viento en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-11T11:00:00+00:00",
+   "desde": "2026-12-11T05:00:00+00:00",
    "hasta": "2026-12-11T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
