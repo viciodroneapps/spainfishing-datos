@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T17:49:15.087399+00:00",
+ "generado": "2026-12-10T18:19:33.303585+00:00",
  "total": 29,
  "alertas": [
   {
@@ -243,16 +243,16 @@
    "lon": -5.6401978
   },
   {
-   "id": "meteo-Montaña de Lugo-niebla-2026-12-10",
+   "id": "meteo-Sur de Lugo-niebla-2026-12-10",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "🌫️ Niebla en Montaña de Lugo",
+   "titulo": "🌫️ Niebla en Sur de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Montaña de Lugo",
+   "zona": "Sur de Lugo",
    "desde": "2026-12-10T21:00:00+00:00",
    "hasta": "2026-12-11T08:59:59+00:00",
-   "lat": 42.8795994,
-   "lon": -7.1418786
+   "lat": 42.9955574,
+   "lon": -7.5510178
   },
   {
    "id": "meteo-Tajo y Alagón-niebla-2026-12-10",
