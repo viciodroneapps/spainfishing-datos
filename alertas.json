@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T08:02:10.352966+00:00",
+ "generado": "2026-12-10T08:32:19.852646+00:00",
  "total": 27,
  "alertas": [
   {
@@ -117,8 +117,8 @@
    "titulo": "🌫️ Niebla en Centro de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
-   "desde": "2026-12-10T23:00:00+00:00",
-   "hasta": "2026-12-11T08:59:59+00:00",
+   "desde": "2026-12-10T21:00:00+00:00",
+   "hasta": "2026-12-10T22:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
   },
