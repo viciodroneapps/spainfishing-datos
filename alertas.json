@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T11:34:20.040935+00:00",
- "total": 28,
+ "generado": "2026-12-10T12:04:39.816653+00:00",
+ "total": 27,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
@@ -25,18 +25,6 @@
    "hasta": "2026-12-10T23:59:59+00:00",
    "lat": 36.5142955,
    "lon": -4.9964625
-  },
-  {
-   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Este, sur y oeste de Gran Canaria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Este, sur y oeste de Gran Canaria",
-   "desde": "2026-12-09T18:00:00+00:00",
-   "hasta": "2026-12-10T11:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-09",
