@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-10T08:32:19.852646+00:00",
- "total": 27,
+ "generado": "2026-12-10T09:02:39.867772+00:00",
+ "total": 26,
  "alertas": [
+  {
+   "id": "caudal-080478-006-2026121009",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 1.28 a 2.56 m³/s (+100 %) en la estación Cardona (Cardener).",
+   "zona": "Catalunya",
+   "lat": 41.92067,
+   "lon": 1.69608,
+   "desde": "2026-12-10T09:02:39.104802+00:00",
+   "hasta": "2026-12-10T21:02:39.104881+00:00"
+  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
    "tipo": "meteo",
@@ -229,30 +241,6 @@
    "hasta": "2026-12-11T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
-  },
-  {
-   "id": "meteo-Sur de Lugo-niebla-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Lugo",
-   "desde": "2026-12-09T21:00:00+00:00",
-   "hasta": "2026-12-10T08:59:59+00:00",
-   "lat": 42.9955574,
-   "lon": -7.5510178
-  },
-  {
-   "id": "meteo-Tajo y Alagón-niebla-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Tajo y Alagón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Tajo y Alagón",
-   "desde": "2026-12-09T23:00:00+00:00",
-   "hasta": "2026-12-10T08:59:59+00:00",
-   "lat": 40.0712047,
-   "lon": -3.5034049
   },
   {
    "id": "meteo-Vegas del Guadiana-niebla-2026-12-10",
