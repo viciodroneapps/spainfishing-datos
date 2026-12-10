@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-10T14:14:47.220078+00:00",
- "total": 28,
+ "generado": "2026-12-10T14:32:29.478858+00:00",
+ "total": 27,
  "alertas": [
-  {
-   "id": "caudal-080478-006-2026121014",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 1.21 a 3.76 m³/s (+210 %) en la estación Cardona (Cardener).",
-   "zona": "Catalunya",
-   "lat": 41.92067,
-   "lon": 1.69608,
-   "desde": "2026-12-10T14:14:46.329321+00:00",
-   "hasta": "2026-12-11T02:14:46.329409+00:00"
-  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
    "tipo": "meteo",
