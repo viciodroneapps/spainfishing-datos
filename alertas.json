@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-10T23:53:14.539777+00:00",
- "total": 29,
+ "generado": "2026-12-11T00:23:10.497747+00:00",
+ "total": 24,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-11",
@@ -13,42 +13,6 @@
    "hasta": "2026-12-12T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - El Hierro-costero-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - El Hierro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - El Hierro",
-   "desde": "2026-12-09T18:00:00+00:00",
-   "hasta": "2026-12-10T23:59:59+00:00",
-   "lat": 36.5142955,
-   "lon": -4.9964625
-  },
-  {
-   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Este, sur y oeste de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Este, sur y oeste de Tenerife",
-   "desde": "2026-12-09T18:00:00+00:00",
-   "hasta": "2026-12-10T23:59:59+00:00",
-   "lat": 28.4595135,
-   "lon": -16.2782677
-  },
-  {
-   "id": "meteo-Costa - La Gomera-costero-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - La Gomera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - La Gomera",
-   "desde": "2026-12-09T18:00:00+00:00",
-   "hasta": "2026-12-10T23:59:59+00:00",
-   "lat": 29.0021078,
-   "lon": -13.4893018
   },
   {
    "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-10",
@@ -73,30 +37,6 @@
    "hasta": "2026-12-12T18:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
-  },
-  {
-   "id": "meteo-Costa - Norte de Tenerife-costero-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Norte de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Norte de Tenerife",
-   "desde": "2026-12-09T18:00:00+00:00",
-   "hasta": "2026-12-10T23:59:59+00:00",
-   "lat": 28.4556537,
-   "lon": -16.2683879
-  },
-  {
-   "id": "meteo-Costa - Oeste de La Palma-costero-2026-12-09",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Oeste de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Oeste de La Palma",
-   "desde": "2026-12-09T18:00:00+00:00",
-   "hasta": "2026-12-10T23:59:59+00:00",
-   "lat": 36.7558198,
-   "lon": -4.4442659
   },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-11",
