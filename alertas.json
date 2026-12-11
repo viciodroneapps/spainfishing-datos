@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-11T07:58:09.765545+00:00",
- "total": 24,
+ "generado": "2026-12-11T08:28:29.656785+00:00",
+ "total": 25,
  "alertas": [
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-11",
@@ -207,14 +207,14 @@
    "lon": -5.6401978
   },
   {
-   "id": "meteo-Sur de Lugo-niebla-2026-12-10",
+   "id": "meteo-Sur de Lugo-niebla-2026-12-11",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Sur de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Lugo",
-   "desde": "2026-12-10T21:00:00+00:00",
-   "hasta": "2026-12-11T08:59:59+00:00",
+   "desde": "2026-12-11T21:00:00+00:00",
+   "hasta": "2026-12-11T22:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
   },
@@ -229,6 +229,18 @@
    "hasta": "2026-12-12T08:59:59+00:00",
    "lat": 40.0712047,
    "lon": -3.5034049
+  },
+  {
+   "id": "meteo-Valdeorras-niebla-2026-12-11",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Valdeorras",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valdeorras",
+   "desde": "2026-12-11T21:00:00+00:00",
+   "hasta": "2026-12-11T22:59:59+00:00",
+   "lat": 42.3483416,
+   "lon": -6.9659982
   },
   {
    "id": "meteo-Vegas del Guadiana-niebla-2026-12-11",
