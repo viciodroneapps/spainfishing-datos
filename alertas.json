@@ -1,5 +1,18 @@
 {
- "generado": "2026-12-11T12:18:56.843593+00:00",
- "total": 0,
- "alertas": []
+ "generado": "2026-12-11T12:46:35.052596+00:00",
+ "total": 1,
+ "alertas": [
+  {
+   "id": "caudal-171674-006-2026121112",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 1.38 a 2.27 m³/s (+64 %) en la estación Sant Joan de les Abadesses (Ter).",
+   "zona": "Catalunya",
+   "lat": 42.22067,
+   "lon": 2.2398,
+   "desde": "2026-12-11T12:46:29.365210+00:00",
+   "hasta": "2026-12-12T00:46:29.365298+00:00"
+  }
+ ]
 }
