@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-13T14:45:49.948986+00:00",
- "total": 20,
+ "generado": "2026-12-13T15:16:09.807342+00:00",
+ "total": 19,
  "alertas": [
-  {
-   "id": "caudal-170600-002-2026121314",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.31 a 1.50 m³/s (+383 %) en la estación Boadella d'Empordà (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.33474,
-   "lon": 2.85969,
-   "desde": "2026-12-13T14:45:48.729726+00:00",
-   "hasta": "2026-12-14T02:45:48.729808+00:00"
-  },
   {
    "id": "meteo-Cumbres de La Palma-lluvia-2026-12-13",
    "tipo": "meteo",
