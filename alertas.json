@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-13T13:45:19.925128+00:00",
- "total": 20,
+ "generado": "2026-12-13T14:15:40.112605+00:00",
+ "total": 19,
  "alertas": [
-  {
-   "id": "caudal-170600-001_1-2026121313",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.23 a 1.76 m³/s (+665 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-13T13:45:18.713001+00:00",
-   "hasta": "2026-12-14T01:45:18.713070+00:00"
-  },
   {
    "id": "meteo-Cumbres de La Palma-lluvia-2026-12-13",
    "tipo": "meteo",
