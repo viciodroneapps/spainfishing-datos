@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-13T17:47:49.498595+00:00",
- "total": 19,
+ "generado": "2026-12-13T18:18:19.444525+00:00",
+ "total": 21,
  "alertas": [
   {
    "id": "meteo-Cumbres de La Palma-lluvia-2026-12-13",
@@ -61,6 +61,18 @@
    "hasta": "2026-12-14T08:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
+  },
+  {
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-14",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Depresión central de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Lleida",
+   "desde": "2026-12-14T21:00:00+00:00",
+   "hasta": "2026-12-14T22:59:59+00:00",
+   "lat": 42.5793188,
+   "lon": 1.0835264
   },
   {
    "id": "meteo-Meseta cacereña-niebla-2026-12-13",
@@ -181,6 +193,18 @@
    "hasta": "2026-12-14T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
+  },
+  {
+   "id": "meteo-Sur de Huesca-niebla-2026-12-14",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Huesca",
+   "desde": "2026-12-14T21:00:00+00:00",
+   "hasta": "2026-12-14T22:59:59+00:00",
+   "lat": 42.6307304,
+   "lon": 0.4266166
   },
   {
    "id": "meteo-Sur de Lugo-niebla-2026-12-13",
