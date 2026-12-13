@@ -1,18 +1,5 @@
 {
- "generado": "2026-12-13T00:06:44.357294+00:00",
- "total": 1,
- "alertas": [
-  {
-   "id": "caudal-AN441-2026121300",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en ARGA",
-   "detalle": "De 1.35 a 4.63 m³/s (+242 %) en la estación ARGA EN ARAZURI.",
-   "zona": "Navarra",
-   "lat": 42.81445,
-   "lon": -1.72641,
-   "desde": "2026-12-13T00:06:38.994580+00:00",
-   "hasta": "2026-12-13T12:06:38.994661+00:00"
-  }
- ]
+ "generado": "2026-12-13T00:36:54.443182+00:00",
+ "total": 0,
+ "alertas": []
 }
