@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-13T23:51:39.506192+00:00",
- "total": 21,
+ "generado": "2026-12-14T00:21:49.442063+00:00",
+ "total": 19,
  "alertas": [
-  {
-   "id": "meteo-Cumbres de La Palma-lluvia-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Cumbres de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cumbres de La Palma",
-   "desde": "2026-12-13T12:00:00+00:00",
-   "hasta": "2026-12-13T23:59:59+00:00",
-   "lat": 28.022993,
-   "lon": -15.6474429
-  },
   {
    "id": "meteo-Este de La Palma-lluvia-2026-12-13",
    "tipo": "meteo",
@@ -25,18 +13,6 @@
    "hasta": "2026-12-14T17:59:59+00:00",
    "lat": 37.3823747,
    "lon": -5.9115413
-  },
-  {
-   "id": "meteo-Oeste de La Palma-lluvia-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Oeste de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Oeste de La Palma",
-   "desde": "2026-12-13T12:00:00+00:00",
-   "hasta": "2026-12-13T23:59:59+00:00",
-   "lat": 36.7558198,
-   "lon": -4.4442659
   },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-14",
