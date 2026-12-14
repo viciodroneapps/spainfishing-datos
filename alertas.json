@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T08:26:49.473852+00:00",
+ "generado": "2026-12-14T08:57:19.549468+00:00",
  "total": 19,
  "alertas": [
   {
@@ -39,14 +39,14 @@
    "lon": -7.5693139
   },
   {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-14",
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-15",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-14T23:00:00+00:00",
-   "hasta": "2026-12-15T10:59:59+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
+   "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
   },
@@ -171,14 +171,14 @@
    "lon": -5.6401978
   },
   {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-14",
+   "id": "meteo-Sur de Huesca-niebla-2026-12-15",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Sur de Huesca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Huesca",
-   "desde": "2026-12-14T23:00:00+00:00",
-   "hasta": "2026-12-15T10:59:59+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
+   "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
   },
