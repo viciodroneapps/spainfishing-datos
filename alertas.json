@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T10:58:39.551756+00:00",
- "total": 13,
+ "generado": "2026-12-14T11:28:49.450921+00:00",
+ "total": 10,
  "alertas": [
   {
    "id": "meteo-Este de La Palma-lluvia-2026-12-13",
@@ -75,38 +75,14 @@
    "lon": -4.5100396
   },
   {
-   "id": "meteo-Meseta de Salamanca-niebla-2026-12-14",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Salamanca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Salamanca",
-   "desde": "2026-12-14T09:00:00+00:00",
-   "hasta": "2026-12-14T10:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Meseta de Segovia-niebla-2026-12-14",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Segovia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Segovia",
-   "desde": "2026-12-14T09:00:00+00:00",
-   "hasta": "2026-12-14T10:59:59+00:00",
-   "lat": 41.011302,
-   "lon": -4.2906577
-  },
-  {
    "id": "meteo-Meseta de Soria-niebla-2026-12-14",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Soria",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Soria",
-   "desde": "2026-12-14T09:00:00+00:00",
-   "hasta": "2026-12-14T10:59:59+00:00",
+   "desde": "2026-12-14T21:00:00+00:00",
+   "hasta": "2026-12-15T10:59:59+00:00",
    "lat": 41.1553053,
    "lon": -2.3308056
   },
@@ -133,18 +109,6 @@
    "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
-  },
-  {
-   "id": "meteo-Meseta de Ávila-niebla-2026-12-14",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Ávila",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Ávila",
-   "desde": "2026-12-14T09:00:00+00:00",
-   "hasta": "2026-12-14T10:59:59+00:00",
-   "lat": 40.5307637,
-   "lon": -5.6401978
   },
   {
    "id": "meteo-Sur de Huesca-niebla-2026-12-15",
