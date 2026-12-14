@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T16:44:29.333679+00:00",
- "total": 10,
+ "generado": "2026-12-14T17:14:49.480548+00:00",
+ "total": 11,
  "alertas": [
   {
    "id": "meteo-Este de La Palma-lluvia-2026-12-13",
@@ -25,6 +25,18 @@
    "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
+  },
+  {
+   "id": "meteo-Centro de Huesca-niebla-2026-12-14",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Huesca",
+   "desde": "2026-12-14T21:00:00+00:00",
+   "hasta": "2026-12-15T10:59:59+00:00",
+   "lat": 42.1493572,
+   "lon": -0.4251169
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-15",
