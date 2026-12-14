@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-14T17:44:59.472318+00:00",
- "total": 14,
+ "generado": "2026-12-14T18:15:19.529935+00:00",
+ "total": 13,
  "alertas": [
-  {
-   "id": "meteo-Este de La Palma-lluvia-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Este de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Este de La Palma",
-   "desde": "2026-12-13T10:00:00+00:00",
-   "hasta": "2026-12-14T17:59:59+00:00",
-   "lat": 37.3823747,
-   "lon": -5.9115413
-  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-15",
    "tipo": "meteo",
