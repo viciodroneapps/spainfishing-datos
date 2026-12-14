@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T08:57:19.549468+00:00",
- "total": 19,
+ "generado": "2026-12-14T09:27:39.469343+00:00",
+ "total": 13,
  "alertas": [
   {
    "id": "meteo-Este de La Palma-lluvia-2026-12-13",
@@ -27,18 +27,6 @@
    "lon": -6.6723942
   },
   {
-   "id": "meteo-Centro de Lugo-niebla-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Centro de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Lugo",
-   "desde": "2026-12-13T21:00:00+00:00",
-   "hasta": "2026-12-14T08:59:59+00:00",
-   "lat": 43.012483,
-   "lon": -7.5693139
-  },
-  {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-15",
    "tipo": "meteo",
    "severidad": "media",
@@ -49,18 +37,6 @@
    "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
-  },
-  {
-   "id": "meteo-Meseta cacereña-niebla-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta cacereña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta cacereña",
-   "desde": "2026-12-13T23:00:00+00:00",
-   "hasta": "2026-12-14T08:59:59+00:00",
-   "lat": 42.4040585,
-   "lon": -4.3877632
   },
   {
    "id": "meteo-Meseta de Burgos-niebla-2026-12-14",
@@ -181,54 +157,6 @@
    "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
-  },
-  {
-   "id": "meteo-Sur de Lugo-niebla-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Lugo",
-   "desde": "2026-12-13T21:00:00+00:00",
-   "hasta": "2026-12-14T08:59:59+00:00",
-   "lat": 42.9955574,
-   "lon": -7.5510178
-  },
-  {
-   "id": "meteo-Tajo y Alagón-niebla-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Tajo y Alagón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Tajo y Alagón",
-   "desde": "2026-12-13T23:00:00+00:00",
-   "hasta": "2026-12-14T08:59:59+00:00",
-   "lat": 40.0712047,
-   "lon": -3.5034049
-  },
-  {
-   "id": "meteo-Valdeorras-niebla-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Valdeorras",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valdeorras",
-   "desde": "2026-12-13T21:00:00+00:00",
-   "hasta": "2026-12-14T08:59:59+00:00",
-   "lat": 42.3483416,
-   "lon": -6.9659982
-  },
-  {
-   "id": "meteo-Vegas del Guadiana-niebla-2026-12-13",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Vegas del Guadiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vegas del Guadiana",
-   "desde": "2026-12-13T23:00:00+00:00",
-   "hasta": "2026-12-14T08:59:59+00:00",
-   "lat": 38.9729216,
-   "lon": -5.8063303
   }
  ]
 }
