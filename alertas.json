@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T17:14:49.480548+00:00",
- "total": 11,
+ "generado": "2026-12-14T17:44:59.472318+00:00",
+ "total": 14,
  "alertas": [
   {
    "id": "meteo-Este de La Palma-lluvia-2026-12-13",
@@ -37,6 +37,18 @@
    "hasta": "2026-12-15T10:59:59+00:00",
    "lat": 42.1493572,
    "lon": -0.4251169
+  },
+  {
+   "id": "meteo-Centro de Lugo-niebla-2026-12-14",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Lugo",
+   "desde": "2026-12-14T21:00:00+00:00",
+   "hasta": "2026-12-15T10:59:59+00:00",
+   "lat": 43.012483,
+   "lon": -7.5693139
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-15",
@@ -133,6 +145,30 @@
    "hasta": "2026-12-15T22:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
+  },
+  {
+   "id": "meteo-Sur de Lugo-niebla-2026-12-14",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Lugo",
+   "desde": "2026-12-14T21:00:00+00:00",
+   "hasta": "2026-12-15T10:59:59+00:00",
+   "lat": 42.9955574,
+   "lon": -7.5510178
+  },
+  {
+   "id": "meteo-Tajo y Alagón-niebla-2026-12-14",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Tajo y Alagón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Tajo y Alagón",
+   "desde": "2026-12-14T23:00:00+00:00",
+   "hasta": "2026-12-15T08:59:59+00:00",
+   "lat": 40.0712047,
+   "lon": -3.5034049
   }
  ]
 }
