@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-15T06:22:59.348587+00:00",
- "total": 13,
+ "generado": "2026-12-15T06:53:19.199804+00:00",
+ "total": 14,
  "alertas": [
+  {
+   "id": "caudal-081445-001-2026121506",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU LLOBREGAT",
+   "detalle": "De 1.06 a 1.99 m³/s (+87 %) en la estación Berga (Llobregat).",
+   "zona": "Catalunya",
+   "lat": 42.08491,
+   "lon": 1.87848,
+   "desde": "2026-12-15T06:53:18.465986+00:00",
+   "hasta": "2026-12-15T18:53:18.466043+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-15",
    "tipo": "meteo",
