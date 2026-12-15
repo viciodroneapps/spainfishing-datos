@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-15T07:53:59.404208+00:00",
- "total": 13,
+ "generado": "2026-12-15T08:24:19.502740+00:00",
+ "total": 14,
  "alertas": [
+  {
+   "id": "caudal-080615-009-2026121508",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 0.35 a 1.18 m³/s (+237 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-15T08:24:18.713375+00:00",
+   "hasta": "2026-12-15T20:24:18.713465+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-15",
    "tipo": "meteo",
