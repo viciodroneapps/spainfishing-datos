@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-15T14:58:29.268078+00:00",
- "total": 21,
+ "generado": "2026-12-15T15:28:29.302620+00:00",
+ "total": 22,
  "alertas": [
+  {
+   "id": "caudal-082747-007-2026121515",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 0.50 a 1.09 m³/s (+118 %) en la estación Súria (Cardener).",
+   "zona": "Catalunya",
+   "lat": 41.81351,
+   "lon": 1.76273,
+   "desde": "2026-12-15T15:28:28.485560+00:00",
+   "hasta": "2026-12-16T03:28:28.485636+00:00"
+  },
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-16",
    "tipo": "meteo",
