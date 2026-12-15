@@ -1,30 +1,90 @@
 {
- "generado": "2026-12-15T09:24:29.289295+00:00",
- "total": 14,
+ "generado": "2026-12-15T09:55:02.430298+00:00",
+ "total": 24,
  "alertas": [
   {
-   "id": "caudal-080615-009-2026121509",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 1.39 a 3.97 m³/s (+185 %) en la estación Castellgalí.",
-   "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2026-12-15T09:24:28.553593+00:00",
-   "hasta": "2026-12-15T21:24:28.553610+00:00"
+   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Noroeste de A Coruña",
+   "desde": "2026-12-16T03:00:00+00:00",
+   "hasta": "2026-12-16T07:59:59+00:00",
+   "lat": 36.7761393,
+   "lon": -6.3534794
   },
   {
-   "id": "caudal-082687-001-2026121509",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU LLOBREGAT",
-   "detalle": "De 2.60 a 9.11 m³/s (+250 %) en la estación Q sortida Embassament de La Baells (Llobregat).",
-   "zona": "Catalunya",
-   "lat": 42.12001,
-   "lon": 1.87856,
-   "desde": "2026-12-15T09:24:28.553061+00:00",
-   "hasta": "2026-12-15T21:24:28.553147+00:00"
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Oeste de A Coruña",
+   "desde": "2026-12-16T03:00:00+00:00",
+   "hasta": "2026-12-16T07:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Interior de Pontevedra-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Interior de Pontevedra",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Interior de Pontevedra",
+   "desde": "2026-12-16T07:00:00+00:00",
+   "hasta": "2026-12-16T12:59:59+00:00",
+   "lat": 42.4066046,
+   "lon": -8.5803165
+  },
+  {
+   "id": "meteo-Miño de Pontevedra-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Miño de Pontevedra",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Miño de Pontevedra",
+   "desde": "2026-12-16T07:00:00+00:00",
+   "hasta": "2026-12-16T12:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Oeste de A Coruña-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Oeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Oeste de A Coruña",
+   "desde": "2026-12-16T07:00:00+00:00",
+   "hasta": "2026-12-16T12:59:59+00:00",
+   "lat": 40.3708542,
+   "lon": -3.539764
+  },
+  {
+   "id": "meteo-Rias Baixas-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Rias Baixas",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Rias Baixas",
+   "desde": "2026-12-16T07:00:00+00:00",
+   "hasta": "2026-12-16T12:59:59+00:00",
+   "lat": 42.4104957,
+   "lon": -8.6490535
+  },
+  {
+   "id": "meteo-Suroeste de A Coruña-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Suroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Suroeste de A Coruña",
+   "desde": "2026-12-16T07:00:00+00:00",
+   "hasta": "2026-12-16T12:59:59+00:00",
+   "lat": 43.3525198,
+   "lon": -8.4099507
   },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-15",
@@ -69,7 +129,7 @@
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
@@ -147,13 +207,25 @@
    "lon": -5.7546723
   },
   {
+   "id": "meteo-Ribera del Ebro de Zaragoza-niebla-2026-12-15",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Ribera del Ebro de Zaragoza",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ribera del Ebro de Zaragoza",
+   "desde": "2026-12-15T21:00:00+00:00",
+   "hasta": "2026-12-16T10:59:59+00:00",
+   "lat": 41.8012866,
+   "lon": -1.221153
+  },
+  {
    "id": "meteo-Sur de Huesca-niebla-2026-12-15",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Sur de Huesca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Huesca",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
@@ -169,6 +241,54 @@
    "hasta": "2026-12-15T10:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
+  },
+  {
+   "id": "meteo-Bizkaia interior-viento-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Bizkaia interior",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bizkaia interior",
+   "desde": "2026-12-16T05:00:00+00:00",
+   "hasta": "2026-12-16T13:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Centro y valle de Villaverde-viento-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Centro y valle de Villaverde",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro y valle de Villaverde",
+   "desde": "2026-12-16T05:00:00+00:00",
+   "hasta": "2026-12-16T13:59:59+00:00",
+   "lat": 43.2445841,
+   "lon": -3.2608562
+  },
+  {
+   "id": "meteo-Cuenca del Nervión-viento-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Cuenca del Nervión",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cuenca del Nervión",
+   "desde": "2026-12-16T05:00:00+00:00",
+   "hasta": "2026-12-16T13:59:59+00:00",
+   "lat": 42.9389175,
+   "lon": -2.9809318
+  },
+  {
+   "id": "meteo-Liébana-viento-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Liébana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Liébana",
+   "desde": "2026-12-16T05:00:00+00:00",
+   "hasta": "2026-12-16T13:59:59+00:00",
+   "lat": 43.1429735,
+   "lon": -4.655646
   }
  ]
 }
