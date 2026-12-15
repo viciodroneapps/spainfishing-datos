@@ -1,7 +1,31 @@
 {
- "generado": "2026-12-15T08:54:29.227247+00:00",
- "total": 13,
+ "generado": "2026-12-15T09:24:29.289295+00:00",
+ "total": 14,
  "alertas": [
+  {
+   "id": "caudal-080615-009-2026121509",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 1.39 a 3.97 m³/s (+185 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-15T09:24:28.553593+00:00",
+   "hasta": "2026-12-15T21:24:28.553610+00:00"
+  },
+  {
+   "id": "caudal-082687-001-2026121509",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU LLOBREGAT",
+   "detalle": "De 2.60 a 9.11 m³/s (+250 %) en la estación Q sortida Embassament de La Baells (Llobregat).",
+   "zona": "Catalunya",
+   "lat": 42.12001,
+   "lon": 1.87856,
+   "desde": "2026-12-15T09:24:28.553061+00:00",
+   "hasta": "2026-12-15T21:24:28.553147+00:00"
+  },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-15",
    "tipo": "meteo",
@@ -145,18 +169,6 @@
    "hasta": "2026-12-15T10:59:59+00:00",
    "lat": 42.9955574,
    "lon": -7.5510178
-  },
-  {
-   "id": "meteo-Tajo y Alagón-niebla-2026-12-14",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Tajo y Alagón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Tajo y Alagón",
-   "desde": "2026-12-14T23:00:00+00:00",
-   "hasta": "2026-12-15T08:59:59+00:00",
-   "lat": 40.0712047,
-   "lon": -3.5034049
   }
  ]
 }
