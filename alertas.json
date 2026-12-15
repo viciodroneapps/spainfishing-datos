@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-15T10:25:29.976754+00:00",
- "total": 27,
+ "generado": "2026-12-15T10:55:49.201943+00:00",
+ "total": 26,
  "alertas": [
-  {
-   "id": "caudal-082747-007-2026121510",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 2.09 a 3.46 m³/s (+65 %) en la estación Súria (Cardener).",
-   "zona": "Catalunya",
-   "lat": 41.81351,
-   "lon": 1.76273,
-   "desde": "2026-12-15T10:25:28.533322+00:00",
-   "hasta": "2026-12-15T22:25:28.533382+00:00"
-  },
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-16",
    "tipo": "meteo",
@@ -129,7 +117,7 @@
    "titulo": "🌫️ Niebla en Bierzo de León",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bierzo de León",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
@@ -189,7 +177,7 @@
    "titulo": "🌫️ Niebla en Meseta de León",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de León",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
@@ -201,7 +189,7 @@
    "titulo": "🌫️ Niebla en Meseta de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
@@ -225,7 +213,7 @@
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
@@ -237,7 +225,7 @@
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-15T23:00:00+00:00",
+   "desde": "2026-12-15T21:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
