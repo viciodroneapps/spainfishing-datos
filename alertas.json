@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-15T17:29:29.290032+00:00",
- "total": 21,
+ "generado": "2026-12-15T17:59:59.679243+00:00",
+ "total": 23,
  "alertas": [
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-16",
@@ -37,6 +37,18 @@
    "hasta": "2026-12-16T22:59:59+00:00",
    "lat": 42.7163048,
    "lon": -2.7053317
+  },
+  {
+   "id": "meteo-Aracena-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Aracena",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Aracena",
+   "desde": "2026-12-16T17:00:00+00:00",
+   "hasta": "2026-12-16T22:59:59+00:00",
+   "lat": 37.8949414,
+   "lon": -6.5624496
   },
   {
    "id": "meteo-Interior de Pontevedra-lluvia-2026-12-16",
@@ -99,6 +111,18 @@
    "lon": -8.6490535
   },
   {
+   "id": "meteo-Sur de Badajoz-lluvia-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Sur de Badajoz",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Badajoz",
+   "desde": "2026-12-16T17:00:00+00:00",
+   "hasta": "2026-12-16T22:59:59+00:00",
+   "lat": 38.8451845,
+   "lon": -7.0200108
+  },
+  {
    "id": "meteo-Suroeste de A Coruña-lluvia-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
@@ -121,6 +145,18 @@
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
+  },
+  {
+   "id": "meteo-Centro de Huesca-niebla-2026-12-15",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Huesca",
+   "desde": "2026-12-15T21:00:00+00:00",
+   "hasta": "2026-12-16T10:59:59+00:00",
+   "lat": 42.1493572,
+   "lon": -0.4251169
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-15",
@@ -241,18 +277,6 @@
    "hasta": "2026-12-16T13:59:59+00:00",
    "lat": 42.9389175,
    "lon": -2.9809318
-  },
-  {
-   "id": "meteo-Liébana-viento-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Liébana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Liébana",
-   "desde": "2026-12-16T05:00:00+00:00",
-   "hasta": "2026-12-16T13:59:59+00:00",
-   "lat": 43.1429735,
-   "lon": -4.655646
   }
  ]
 }
