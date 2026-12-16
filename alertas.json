@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T17:45:19.733166+00:00",
- "total": 43,
+ "generado": "2026-12-16T18:15:32.184919+00:00",
+ "total": 46,
  "alertas": [
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -207,6 +207,18 @@
    "lon": -8.2492666
   },
   {
+   "id": "meteo-Ampurdán-lluvia-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ampurdán",
+   "desde": "2026-12-17T13:00:00+00:00",
+   "hasta": "2026-12-17T20:59:59+00:00",
+   "lat": 41.9465681,
+   "lon": 3.0858988
+  },
+  {
    "id": "meteo-Andévalo y Condado-lluvia-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
@@ -255,6 +267,18 @@
    "lon": -8.5803165
   },
   {
+   "id": "meteo-Litoral de Barcelona-lluvia-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Litoral de Barcelona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral de Barcelona",
+   "desde": "2026-12-17T11:00:00+00:00",
+   "hasta": "2026-12-17T18:59:59+00:00",
+   "lat": 41.4470128,
+   "lon": 2.2029328
+  },
+  {
    "id": "meteo-Litoral de Huelva-lluvia-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
@@ -277,6 +301,18 @@
    "hasta": "2026-12-17T04:59:59+00:00",
    "lat": 41.4470128,
    "lon": 2.2029328
+  },
+  {
+   "id": "meteo-Litoral sur de Girona-lluvia-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Litoral sur de Girona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral sur de Girona",
+   "desde": "2026-12-17T13:00:00+00:00",
+   "hasta": "2026-12-17T20:59:59+00:00",
+   "lat": 42.1274136,
+   "lon": 3.1272763
   },
   {
    "id": "meteo-Miño de Ourense-lluvia-2026-12-17",
