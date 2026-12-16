@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-16T16:14:19.335175+00:00",
- "total": 43,
+ "generado": "2026-12-16T16:44:29.271197+00:00",
+ "total": 44,
  "alertas": [
+  {
+   "id": "caudal-080478-006-2026121616",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 1.08 a 4.11 m³/s (+280 %) en la estación Cardona (Cardener).",
+   "zona": "Catalunya",
+   "lat": 41.92067,
+   "lon": 1.69608,
+   "desde": "2026-12-16T16:44:28.456247+00:00",
+   "hasta": "2026-12-17T04:44:28.456326+00:00"
+  },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
    "tipo": "meteo",
