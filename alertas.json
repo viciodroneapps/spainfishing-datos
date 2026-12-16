@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T21:47:49.400633+00:00",
+ "generado": "2026-12-16T22:18:09.328668+00:00",
  "total": 46,
  "alertas": [
   {
@@ -279,13 +279,13 @@
    "lon": 2.2029328
   },
   {
-   "id": "meteo-Litoral de Huelva-lluvia-2026-12-16",
+   "id": "meteo-Litoral de Huelva-lluvia-2026-12-17",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Litoral de Huelva",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral de Huelva",
-   "desde": "2026-12-16T17:00:00+00:00",
+   "desde": "2026-12-17T00:00:00+00:00",
    "hasta": "2026-12-17T00:59:59+00:00",
    "lat": 37.3343714,
    "lon": -7.0269237
