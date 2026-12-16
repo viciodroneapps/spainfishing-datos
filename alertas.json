@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T10:40:50.878308+00:00",
- "total": 51,
+ "generado": "2026-12-16T11:11:09.334909+00:00",
+ "total": 45,
  "alertas": [
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -441,34 +441,10 @@
    "titulo": "🌫️ Niebla en Bajo Aragón de Teruel",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bajo Aragón de Teruel",
-   "desde": "2026-12-16T09:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
+   "desde": "2026-12-16T20:00:00+00:00",
+   "hasta": "2026-12-17T07:59:59+00:00",
    "lat": 40.8659417,
    "lon": -0.0990654
-  },
-  {
-   "id": "meteo-Bierzo de León-niebla-2026-12-15",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Bierzo de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bierzo de León",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
-   "lat": 42.5102886,
-   "lon": -6.6723942
-  },
-  {
-   "id": "meteo-Centro de Huesca-niebla-2026-12-15",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Centro de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Huesca",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
-   "lat": 42.1493572,
-   "lon": -0.4251169
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-16",
@@ -477,58 +453,10 @@
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-16T09:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
+   "desde": "2026-12-16T20:00:00+00:00",
+   "hasta": "2026-12-17T07:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
-  },
-  {
-   "id": "meteo-Meseta de León-niebla-2026-12-15",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de León",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Palencia-niebla-2026-12-15",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Palencia",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Valladolid-niebla-2026-12-15",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Valladolid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Valladolid",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
-   "lat": 41.6511304,
-   "lon": -4.725082
-  },
-  {
-   "id": "meteo-Meseta de Zamora-niebla-2026-12-15",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Zamora",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Zamora",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
-   "lat": 41.4991169,
-   "lon": -5.7546723
   },
   {
    "id": "meteo-Ribera del Ebro de Zaragoza-niebla-2026-12-16",
