@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:14:59.261321+00:00",
+ "generado": "2026-12-16T17:45:19.733166+00:00",
  "total": 43,
  "alertas": [
   {
@@ -167,6 +167,18 @@
    "zona": "Costa - Oeste de A Coruña",
    "desde": "2026-12-17T13:00:00+00:00",
    "hasta": "2026-12-17T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Poniente y Almería Capital",
+   "desde": "2026-12-17T13:00:00+00:00",
+   "hasta": "2026-12-17T18:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -493,18 +505,6 @@
    "hasta": "2026-12-17T22:59:59+00:00",
    "lat": 43.5230131,
    "lon": -7.4155197
-  },
-  {
-   "id": "meteo-Centro y valle de Villaverde-viento-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Centro y valle de Villaverde",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro y valle de Villaverde",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.2445841,
-   "lon": -3.2608562
   },
   {
    "id": "meteo-Cordillera y Picos de Europa-viento-2026-12-17",
