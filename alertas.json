@@ -1,18 +1,18 @@
 {
- "generado": "2026-12-16T09:40:09.238030+00:00",
- "total": 35,
+ "generado": "2026-12-16T10:10:29.628530+00:00",
+ "total": 36,
  "alertas": [
   {
-   "id": "caudal-080615-009-2026121609",
+   "id": "caudal-080478-006-2026121610",
    "tipo": "caudal",
-   "severidad": "alta",
+   "severidad": "media",
    "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 0.50 a 1.32 m³/s (+164 %) en la estación Castellgalí.",
+   "detalle": "De 2.83 a 4.75 m³/s (+67 %) en la estación Cardona (Cardener).",
    "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2026-12-16T09:40:08.435002+00:00",
-   "hasta": "2026-12-16T21:40:08.435083+00:00"
+   "lat": 41.92067,
+   "lon": 1.69608,
+   "desde": "2026-12-16T10:10:28.521733+00:00",
+   "hasta": "2026-12-16T22:10:28.521812+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-17",
@@ -255,6 +255,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Bajo Aragón de Teruel-niebla-2026-12-16",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Bajo Aragón de Teruel",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bajo Aragón de Teruel",
+   "desde": "2026-12-16T09:00:00+00:00",
+   "hasta": "2026-12-16T10:59:59+00:00",
+   "lat": 40.8659417,
+   "lon": -0.0990654
+  },
+  {
    "id": "meteo-Bierzo de León-niebla-2026-12-15",
    "tipo": "meteo",
    "severidad": "media",
@@ -279,13 +291,13 @@
    "lon": -0.4251169
   },
   {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-15",
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-15T21:00:00+00:00",
+   "desde": "2026-12-16T09:00:00+00:00",
    "hasta": "2026-12-16T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
@@ -339,26 +351,26 @@
    "lon": -5.7546723
   },
   {
-   "id": "meteo-Ribera del Ebro de Zaragoza-niebla-2026-12-15",
+   "id": "meteo-Ribera del Ebro de Zaragoza-niebla-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Ribera del Ebro de Zaragoza",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ribera del Ebro de Zaragoza",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
+   "desde": "2026-12-16T20:00:00+00:00",
+   "hasta": "2026-12-17T07:59:59+00:00",
    "lat": 41.8012866,
    "lon": -1.221153
   },
   {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-15",
+   "id": "meteo-Sur de Huesca-niebla-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Sur de Huesca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Huesca",
-   "desde": "2026-12-15T21:00:00+00:00",
-   "hasta": "2026-12-16T10:59:59+00:00",
+   "desde": "2026-12-16T20:00:00+00:00",
+   "hasta": "2026-12-17T07:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
   },
