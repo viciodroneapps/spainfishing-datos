@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T13:42:29.251106+00:00",
- "total": 45,
+ "generado": "2026-12-16T14:12:59.314163+00:00",
+ "total": 43,
  "alertas": [
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -495,18 +495,6 @@
    "lon": -7.4155197
   },
   {
-   "id": "meteo-Bizkaia interior-viento-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Bizkaia interior",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bizkaia interior",
-   "desde": "2026-12-16T05:00:00+00:00",
-   "hasta": "2026-12-16T13:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Centro y valle de Villaverde-viento-2026-12-17",
    "tipo": "meteo",
    "severidad": "media",
@@ -529,18 +517,6 @@
    "hasta": "2026-12-17T22:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
-  },
-  {
-   "id": "meteo-Cuenca del Nervión-viento-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cuenca del Nervión",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cuenca del Nervión",
-   "desde": "2026-12-16T05:00:00+00:00",
-   "hasta": "2026-12-16T13:59:59+00:00",
-   "lat": 42.9389175,
-   "lon": -2.9809318
   }
  ]
 }
