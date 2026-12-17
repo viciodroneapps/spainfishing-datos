@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-17T21:02:29.366884+00:00",
+ "generado": "2026-12-17T21:32:49.525272+00:00",
  "total": 60,
  "alertas": [
+  {
+   "id": "caudal-080885-001-2026121721",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CONGOST",
+   "detalle": "De 0.33 a 1.64 m³/s (+396 %) en la estación La Garriga (Congost).",
+   "zona": "Catalunya",
+   "lat": 41.69714,
+   "lon": 2.28406,
+   "desde": "2026-12-17T21:32:48.458476+00:00",
+   "hasta": "2026-12-18T09:32:48.458555+00:00"
+  },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
@@ -13,18 +25,6 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "caudal-431482-004-2026121721",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU FRANCOLÍ",
-   "detalle": "De 1.64 a 2.78 m³/s (+69 %) en la estación Tarragona (Francolí).",
-   "zona": "Catalunya",
-   "lat": 41.14878,
-   "lon": 1.23628,
-   "desde": "2026-12-17T21:02:28.480130+00:00",
-   "hasta": "2026-12-18T09:02:28.480216+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
