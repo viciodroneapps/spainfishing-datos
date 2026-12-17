@@ -1,7 +1,43 @@
 {
- "generado": "2026-12-17T18:00:29.509265+00:00",
- "total": 67,
+ "generado": "2026-12-17T18:30:59.362709+00:00",
+ "total": 70,
  "alertas": [
+  {
+   "id": "caudal-080060-001-2026121718",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIERA ARENYS",
+   "detalle": "De 0.34 a 1.39 m³/s (+308 %) en la estación Arenys de Munt (riera d'Arenys).",
+   "zona": "Catalunya",
+   "lat": 41.59278,
+   "lon": 2.54264,
+   "desde": "2026-12-17T18:30:58.440745+00:00",
+   "hasta": "2026-12-18T06:30:58.440819+00:00"
+  },
+  {
+   "id": "caudal-081167-001_1-2026121718",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU GURRI",
+   "detalle": "De 0.44 a 2.91 m³/s (+561 %) en la estación Masies de Roda (Gurri).",
+   "zona": "Catalunya",
+   "lat": 41.98373,
+   "lon": 2.28995,
+   "desde": "2026-12-17T18:30:58.441018+00:00",
+   "hasta": "2026-12-18T06:30:58.441034+00:00"
+  },
+  {
+   "id": "caudal-170792-003-2026121718",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU ONYAR",
+   "detalle": "De 0.37 a 0.82 m³/s (+121 %) en la estación Girona (Onyar).",
+   "zona": "Catalunya",
+   "lat": 41.97506,
+   "lon": 2.82455,
+   "desde": "2026-12-17T18:30:58.441290+00:00",
+   "hasta": "2026-12-18T06:30:58.441305+00:00"
+  },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
