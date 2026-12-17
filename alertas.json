@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T08:24:29.318170+00:00",
- "total": 58,
+ "generado": "2026-12-17T08:54:49.614987+00:00",
+ "total": 59,
  "alertas": [
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
@@ -13,6 +13,18 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
+  },
+  {
+   "id": "caudal-080538-005-2026121708",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU LLOBREGAT",
+   "detalle": "De 5.16 a 9.48 m³/s (+83 %) en la estación Castellbell i el Vilar (Llobregat).",
+   "zona": "Catalunya",
+   "lat": 41.64656,
+   "lon": 1.8584,
+   "desde": "2026-12-17T08:54:48.527120+00:00",
+   "hasta": "2026-12-17T20:54:48.527205+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
