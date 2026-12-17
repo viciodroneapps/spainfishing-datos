@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T13:57:59.428769+00:00",
- "total": 67,
+ "generado": "2026-12-17T14:28:19.767233+00:00",
+ "total": 68,
  "alertas": [
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -13,6 +13,18 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "caudal-081141-002-2026121714",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU ANOIA",
+   "detalle": "De 1.14 a 2.15 m³/s (+88 %) en la estación Martorell (Anoia).",
+   "zona": "Catalunya",
+   "lat": 41.4777,
+   "lon": 1.92929,
+   "desde": "2026-12-17T14:28:18.824973+00:00",
+   "hasta": "2026-12-18T02:28:18.825054+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
