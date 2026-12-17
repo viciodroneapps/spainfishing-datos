@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T10:56:10.469910+00:00",
+ "generado": "2026-12-17T11:26:29.326934+00:00",
  "total": 67,
  "alertas": [
   {
@@ -178,7 +178,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Campo de Cartagena y Mazarrón",
    "desde": "2026-12-18T09:00:00+00:00",
-   "hasta": "2026-12-18T18:59:59+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
    "lat": 37.6282494,
    "lon": -1.038098
   },
