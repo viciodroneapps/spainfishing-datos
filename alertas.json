@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-17T21:32:49.525272+00:00",
- "total": 60,
+ "generado": "2026-12-17T22:03:09.324707+00:00",
+ "total": 59,
  "alertas": [
-  {
-   "id": "caudal-080885-001-2026121721",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU CONGOST",
-   "detalle": "De 0.33 a 1.64 m³/s (+396 %) en la estación La Garriga (Congost).",
-   "zona": "Catalunya",
-   "lat": 41.69714,
-   "lon": 2.28406,
-   "desde": "2026-12-17T21:32:48.458476+00:00",
-   "hasta": "2026-12-18T09:32:48.458555+00:00"
-  },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
