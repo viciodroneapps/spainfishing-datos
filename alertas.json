@@ -1,42 +1,42 @@
 {
- "generado": "2026-12-17T15:28:59.387178+00:00",
- "total": 73,
+ "generado": "2026-12-17T15:59:19.424554+00:00",
+ "total": 72,
  "alertas": [
   {
-   "id": "caudal-081918-009-2026121715",
+   "id": "caudal-081580-004-2026121715",
    "tipo": "caudal",
    "severidad": "alta",
-   "titulo": "Subida de caudal en RIERA GAVARRESA",
-   "detalle": "De 0.29 a 0.59 m³/s (+103 %) en la estación Artès (riera Gavarresa).",
+   "titulo": "Subida de caudal en RIERA DE RUBÍ",
+   "detalle": "De 2.54 a 5.19 m³/s (+104 %) en la estación El Papiol (riera de Rubí).",
    "zona": "Catalunya",
-   "lat": 41.78763,
-   "lon": 1.91716,
-   "desde": "2026-12-17T15:28:58.456211+00:00",
-   "hasta": "2026-12-18T03:28:58.456226+00:00"
-  },
-  {
-   "id": "caudal-081141-002-2026121715",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU ANOIA",
-   "detalle": "De 1.76 a 3.70 m³/s (+110 %) en la estación Martorell (Anoia).",
-   "zona": "Catalunya",
-   "lat": 41.4777,
-   "lon": 1.92929,
-   "desde": "2026-12-17T15:28:58.455857+00:00",
-   "hasta": "2026-12-18T03:28:58.455943+00:00"
+   "lat": 41.44886,
+   "lon": 1.99566,
+   "desde": "2026-12-17T15:59:18.494730+00:00",
+   "hasta": "2026-12-18T03:59:18.494744+00:00"
   },
   {
    "id": "caudal-081252-004-2026121715",
    "tipo": "caudal",
    "severidad": "alta",
    "titulo": "Subida de caudal en RIU RIPOLL",
-   "detalle": "De 0.03 a 7.85 m³/s (+26066 %) en la estación Montcada i Reixac (Ripoll).",
+   "detalle": "De 7.85 a 19.09 m³/s (+143 %) en la estación Montcada i Reixac (Ripoll).",
    "zona": "Catalunya",
    "lat": 41.48783,
    "lon": 2.18639,
-   "desde": "2026-12-17T15:28:58.456851+00:00",
-   "hasta": "2026-12-18T03:28:58.456865+00:00"
+   "desde": "2026-12-17T15:59:18.494624+00:00",
+   "hasta": "2026-12-18T03:59:18.494640+00:00"
+  },
+  {
+   "id": "caudal-081081-001-2026121715",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU TENES",
+   "detalle": "De 0.36 a 0.97 m³/s (+169 %) en la estación Lliçà de Vall (Tenes).",
+   "zona": "Catalunya",
+   "lat": 41.58641,
+   "lon": 2.24565,
+   "desde": "2026-12-17T15:59:18.494024+00:00",
+   "hasta": "2026-12-18T03:59:18.494040+00:00"
   },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -51,40 +51,28 @@
    "lon": null
   },
   {
-   "id": "caudal-080615-009-2026121715",
+   "id": "caudal-081141-003-2026121715",
    "tipo": "caudal",
    "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 3.71 a 6.65 m³/s (+79 %) en la estación Castellgalí.",
+   "titulo": "Subida de caudal en RIU ANOIA",
+   "detalle": "De 9.23 a 14.67 m³/s (+58 %) en la estación Martorell (Llobregat + Anoia).",
    "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2026-12-17T15:28:58.457086+00:00",
-   "hasta": "2026-12-18T03:28:58.457100+00:00"
+   "lat": 41.4686,
+   "lon": 1.9479,
+   "desde": "2026-12-17T15:59:18.494819+00:00",
+   "hasta": "2026-12-18T03:59:18.494833+00:00"
   },
   {
-   "id": "caudal-082172-002-2026121715",
+   "id": "caudal-080543-002-2026121715",
    "tipo": "caudal",
    "severidad": "media",
    "titulo": "Subida de caudal en RIU LLOBREGAT",
-   "detalle": "De 6.69 a 10.37 m³/s (+55 %) en la estación Sant Joan Despí (Llobregat).",
+   "detalle": "De 5.54 a 9.52 m³/s (+71 %) en la estación Castellbisbal (Llobregat).",
    "zona": "Catalunya",
-   "lat": 41.35181,
-   "lon": 2.0466,
-   "desde": "2026-12-17T15:28:58.456322+00:00",
-   "hasta": "2026-12-18T03:28:58.456337+00:00"
-  },
-  {
-   "id": "caudal-081167-001-2026121715",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 1.92 a 3.71 m³/s (+93 %) en la estación Masies de Roda (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.98436,
-   "lon": 2.28952,
-   "desde": "2026-12-17T15:28:58.456070+00:00",
-   "hasta": "2026-12-18T03:28:58.456085+00:00"
+   "lat": 41.4846,
+   "lon": 1.93309,
+   "desde": "2026-12-17T15:59:18.493793+00:00",
+   "hasta": "2026-12-18T03:59:18.493866+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
