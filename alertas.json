@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T20:32:09.569460+00:00",
- "total": 62,
+ "generado": "2026-12-17T21:02:29.366884+00:00",
+ "total": 60,
  "alertas": [
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -13,6 +13,18 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "caudal-431482-004-2026121721",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU FRANCOLÍ",
+   "detalle": "De 1.64 a 2.78 m³/s (+69 %) en la estación Tarragona (Francolí).",
+   "zona": "Catalunya",
+   "lat": 41.14878,
+   "lon": 1.23628,
+   "desde": "2026-12-17T21:02:28.480130+00:00",
+   "hasta": "2026-12-18T09:02:28.480216+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -411,18 +423,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Ampurdán-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ampurdán",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T20:59:59+00:00",
-   "lat": 41.9465681,
-   "lon": 3.0858988
-  },
-  {
    "id": "meteo-Grazalema-lluvia-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -457,18 +457,6 @@
    "hasta": "2026-12-17T22:59:59+00:00",
    "lat": 42.4066046,
    "lon": -8.5803165
-  },
-  {
-   "id": "meteo-Litoral sur de Girona-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral sur de Girona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral sur de Girona",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T20:59:59+00:00",
-   "lat": 42.1274136,
-   "lon": 3.1272763
   },
   {
    "id": "meteo-Miño de Ourense-lluvia-2026-12-17",
@@ -529,18 +517,6 @@
    "hasta": "2026-12-17T22:59:59+00:00",
    "lat": 40.3708542,
    "lon": -3.539764
-  },
-  {
-   "id": "meteo-Prelitoral de Girona-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Prelitoral de Girona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral de Girona",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T20:59:59+00:00",
-   "lat": 41.9875086,
-   "lon": 2.8262735
   },
   {
    "id": "meteo-Rias Baixas-lluvia-2026-12-17",
