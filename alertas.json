@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T14:28:19.767233+00:00",
- "total": 68,
+ "generado": "2026-12-17T14:58:29.662940+00:00",
+ "total": 70,
  "alertas": [
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -15,16 +15,40 @@
    "lon": null
   },
   {
-   "id": "caudal-081141-002-2026121714",
+   "id": "caudal-081580-004-2026121714",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIERA DE RUBÍ",
+   "detalle": "De 1.04 a 1.84 m³/s (+76 %) en la estación El Papiol (riera de Rubí).",
+   "zona": "Catalunya",
+   "lat": 41.44886,
+   "lon": 1.99566,
+   "desde": "2026-12-17T14:58:28.481106+00:00",
+   "hasta": "2026-12-18T02:58:28.481122+00:00"
+  },
+  {
+   "id": "caudal-082401-002-2026121714",
    "tipo": "caudal",
    "severidad": "media",
    "titulo": "Subida de caudal en RIU ANOIA",
-   "detalle": "De 1.14 a 2.15 m³/s (+88 %) en la estación Martorell (Anoia).",
+   "detalle": "De 0.96 a 1.50 m³/s (+56 %) en la estación Sant Sadurní d'Anoia (Anoia).",
    "zona": "Catalunya",
-   "lat": 41.4777,
-   "lon": 1.92929,
-   "desde": "2026-12-17T14:28:18.824973+00:00",
-   "hasta": "2026-12-18T02:28:18.825054+00:00"
+   "lat": 41.4435,
+   "lon": 1.78819,
+   "desde": "2026-12-17T14:58:28.480523+00:00",
+   "hasta": "2026-12-18T02:58:28.480609+00:00"
+  },
+  {
+   "id": "caudal-082457-001-2026121714",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU BESÓS",
+   "detalle": "De 3.77 a 6.00 m³/s (+59 %) en la estación Santa Coloma de Gramenet (Besòs).",
+   "zona": "Catalunya",
+   "lat": 41.4506,
+   "lon": 2.20059,
+   "desde": "2026-12-17T14:58:28.480738+00:00",
+   "hasta": "2026-12-18T02:58:28.480754+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
