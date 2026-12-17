@@ -1,42 +1,18 @@
 {
- "generado": "2026-12-17T18:30:59.362709+00:00",
- "total": 70,
+ "generado": "2026-12-17T19:01:19.544624+00:00",
+ "total": 64,
  "alertas": [
   {
-   "id": "caudal-080060-001-2026121718",
+   "id": "caudal-170561-001-2026121719",
    "tipo": "caudal",
    "severidad": "alta",
-   "titulo": "Subida de caudal en RIERA ARENYS",
-   "detalle": "De 0.34 a 1.39 m³/s (+308 %) en la estación Arenys de Munt (riera d'Arenys).",
+   "titulo": "Subida de caudal en RIU TERRI",
+   "detalle": "De 0.33 a 1.42 m³/s (+330 %) en la estación Cornellà de Terri (Terri).",
    "zona": "Catalunya",
-   "lat": 41.59278,
-   "lon": 2.54264,
-   "desde": "2026-12-17T18:30:58.440745+00:00",
-   "hasta": "2026-12-18T06:30:58.440819+00:00"
-  },
-  {
-   "id": "caudal-081167-001_1-2026121718",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU GURRI",
-   "detalle": "De 0.44 a 2.91 m³/s (+561 %) en la estación Masies de Roda (Gurri).",
-   "zona": "Catalunya",
-   "lat": 41.98373,
-   "lon": 2.28995,
-   "desde": "2026-12-17T18:30:58.441018+00:00",
-   "hasta": "2026-12-18T06:30:58.441034+00:00"
-  },
-  {
-   "id": "caudal-170792-003-2026121718",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU ONYAR",
-   "detalle": "De 0.37 a 0.82 m³/s (+121 %) en la estación Girona (Onyar).",
-   "zona": "Catalunya",
-   "lat": 41.97506,
-   "lon": 2.82455,
-   "desde": "2026-12-17T18:30:58.441290+00:00",
-   "hasta": "2026-12-18T06:30:58.441305+00:00"
+   "lat": 42.10085,
+   "lon": 2.79899,
+   "desde": "2026-12-17T19:01:18.663136+00:00",
+   "hasta": "2026-12-18T07:01:18.663152+00:00"
   },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -49,6 +25,18 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "caudal-082021-001-2026121719",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TORDERA",
+   "detalle": "De 1.50 a 2.83 m³/s (+88 %) en la estación Sant Celoni (Tordera).",
+   "zona": "Catalunya",
+   "lat": 41.68034,
+   "lon": 2.48898,
+   "desde": "2026-12-17T19:01:18.662850+00:00",
+   "hasta": "2026-12-18T07:01:18.662931+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -495,18 +483,6 @@
    "lon": -8.5803165
   },
   {
-   "id": "meteo-Litoral de Barcelona-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral de Barcelona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral de Barcelona",
-   "desde": "2026-12-17T11:00:00+00:00",
-   "hasta": "2026-12-17T18:59:59+00:00",
-   "lat": 41.4470128,
-   "lon": 2.2029328
-  },
-  {
    "id": "meteo-Litoral sur de Girona-lluvia-2026-12-17",
    "tipo": "meteo",
    "severidad": "media",
@@ -577,18 +553,6 @@
    "hasta": "2026-12-17T22:59:59+00:00",
    "lat": 40.3708542,
    "lon": -3.539764
-  },
-  {
-   "id": "meteo-Prelitoral de Barcelona-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Prelitoral de Barcelona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral de Barcelona",
-   "desde": "2026-12-17T11:00:00+00:00",
-   "hasta": "2026-12-17T18:59:59+00:00",
-   "lat": 41.3793285,
-   "lon": 2.192971
   },
   {
    "id": "meteo-Prelitoral de Girona-lluvia-2026-12-17",
@@ -783,18 +747,6 @@
    "lon": -1.8882861
   },
   {
-   "id": "meteo-Levante mallorquín-viento-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Levante mallorquín",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Levante mallorquín",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T18:59:59+00:00",
-   "lat": 36.7597001,
-   "lon": -4.5574633
-  },
-  {
    "id": "meteo-Poniente y Almería Capital-viento-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -805,30 +757,6 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": 36.7522872,
    "lon": -2.685278
-  },
-  {
-   "id": "meteo-Sierra Tramontana-viento-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sierra Tramontana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra Tramontana",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T18:59:59+00:00",
-   "lat": 41.9370583,
-   "lon": -3.0413238
-  },
-  {
-   "id": "meteo-Sur de Mallorca-viento-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Mallorca",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T18:59:59+00:00",
-   "lat": 40.3319092,
-   "lon": -3.7752099
   },
   {
    "id": "meteo-Valle del Almanzora y Los Vélez-viento-2026-12-18",
