@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T02:51:09.464457+00:00",
- "total": 63,
+ "generado": "2026-12-17T03:21:29.709552+00:00",
+ "total": 60,
  "alertas": [
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
@@ -375,18 +375,6 @@
    "lon": 3.0858988
   },
   {
-   "id": "meteo-Campiña sevillana-lluvia-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Campiña sevillana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Campiña sevillana",
-   "desde": "2026-12-16T22:00:00+00:00",
-   "hasta": "2026-12-17T04:59:59+00:00",
-   "lat": 42.2704502,
-   "lon": -3.9194635
-  },
-  {
    "id": "meteo-Interior de A Coruña-lluvia-2026-12-17",
    "tipo": "meteo",
    "severidad": "media",
@@ -419,18 +407,6 @@
    "zona": "Litoral de Barcelona",
    "desde": "2026-12-17T11:00:00+00:00",
    "hasta": "2026-12-17T18:59:59+00:00",
-   "lat": 41.4470128,
-   "lon": 2.2029328
-  },
-  {
-   "id": "meteo-Litoral gaditano-lluvia-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral gaditano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral gaditano",
-   "desde": "2026-12-16T21:00:00+00:00",
-   "hasta": "2026-12-17T04:59:59+00:00",
    "lat": 41.4470128,
    "lon": 2.2029328
   },
@@ -517,18 +493,6 @@
    "hasta": "2026-12-17T22:59:59+00:00",
    "lat": 42.4104957,
    "lon": -8.6490535
-  },
-  {
-   "id": "meteo-Sierra norte de Sevilla-lluvia-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Sierra norte de Sevilla",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra norte de Sevilla",
-   "desde": "2026-12-16T21:00:00+00:00",
-   "hasta": "2026-12-17T04:59:59+00:00",
-   "lat": 37.9276864,
-   "lon": -5.8040359
   },
   {
    "id": "meteo-Sur de Ourense-lluvia-2026-12-17",
