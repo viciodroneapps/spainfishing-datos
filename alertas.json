@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T00:49:49.491656+00:00",
- "total": 67,
+ "generado": "2026-12-17T01:20:09.485482+00:00",
+ "total": 63,
  "alertas": [
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
@@ -375,30 +375,6 @@
    "lon": 3.0858988
   },
   {
-   "id": "meteo-Andévalo y Condado-lluvia-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Andévalo y Condado",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Andévalo y Condado",
-   "desde": "2026-12-16T17:00:00+00:00",
-   "hasta": "2026-12-17T00:59:59+00:00",
-   "lat": 42.7163048,
-   "lon": -2.7053317
-  },
-  {
-   "id": "meteo-Aracena-lluvia-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Aracena",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Aracena",
-   "desde": "2026-12-16T17:00:00+00:00",
-   "hasta": "2026-12-17T00:59:59+00:00",
-   "lat": 37.8949414,
-   "lon": -6.5624496
-  },
-  {
    "id": "meteo-Campiña sevillana-lluvia-2026-12-16",
    "tipo": "meteo",
    "severidad": "media",
@@ -445,18 +421,6 @@
    "hasta": "2026-12-17T18:59:59+00:00",
    "lat": 41.4470128,
    "lon": 2.2029328
-  },
-  {
-   "id": "meteo-Litoral de Huelva-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral de Huelva",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral de Huelva",
-   "desde": "2026-12-17T00:00:00+00:00",
-   "hasta": "2026-12-17T00:59:59+00:00",
-   "lat": 37.3343714,
-   "lon": -7.0269237
   },
   {
    "id": "meteo-Litoral gaditano-lluvia-2026-12-16",
@@ -565,18 +529,6 @@
    "hasta": "2026-12-17T04:59:59+00:00",
    "lat": 37.9276864,
    "lon": -5.8040359
-  },
-  {
-   "id": "meteo-Sur de Badajoz-lluvia-2026-12-16",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Sur de Badajoz",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Badajoz",
-   "desde": "2026-12-16T17:00:00+00:00",
-   "hasta": "2026-12-17T00:59:59+00:00",
-   "lat": 38.8451845,
-   "lon": -7.0200108
   },
   {
    "id": "meteo-Sur de Ourense-lluvia-2026-12-17",
