@@ -1,30 +1,18 @@
 {
- "generado": "2026-12-17T10:25:50.983947+00:00",
- "total": 64,
+ "generado": "2026-12-17T10:56:10.469910+00:00",
+ "total": 67,
  "alertas": [
   {
-   "id": "caudal-170600-001_1-2026121710",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.24 a 1.44 m³/s (+500 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-17T10:25:48.452237+00:00",
-   "hasta": "2026-12-17T22:25:48.452319+00:00"
-  },
-  {
-   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
    "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
+   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Noroeste de A Coruña",
+   "zona": "Costa - Oeste de A Coruña",
    "desde": "2026-12-18T05:00:00+00:00",
    "hasta": "2026-12-18T22:59:59+00:00",
-   "lat": 36.7761393,
-   "lon": -6.3534794
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -159,6 +147,18 @@
    "lon": -7.6662939
   },
   {
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Ampurdán",
+   "desde": "2026-12-17T23:00:00+00:00",
+   "hasta": "2026-12-18T08:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -249,7 +249,7 @@
    "titulo": "🌊 Costero en Costa - Litoral cántabro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral cántabro",
-   "desde": "2026-12-18T08:00:00+00:00",
+   "desde": "2026-12-18T05:00:00+00:00",
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -261,7 +261,7 @@
    "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-18T05:00:00+00:00",
+   "desde": "2026-12-18T02:00:00+00:00",
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -273,10 +273,46 @@
    "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-18T05:00:00+00:00",
+   "desde": "2026-12-18T02:00:00+00:00",
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Castellón-costero-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral sur de Castellón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral sur de Castellón",
+   "desde": "2026-12-18T11:00:00+00:00",
+   "hasta": "2026-12-18T16:59:59+00:00",
+   "lat": 36.4905837,
+   "lon": -4.7034784
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Girona-costero-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral sur de Girona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral sur de Girona",
+   "desde": "2026-12-17T23:00:00+00:00",
+   "hasta": "2026-12-18T08:59:59+00:00",
+   "lat": 36.4905837,
+   "lon": -4.7034784
+  },
+  {
+   "id": "meteo-Costa - Menorca-costero-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Menorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Menorca",
+   "desde": "2026-12-18T13:00:00+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
+   "lat": 40.0256036,
+   "lon": 3.8818957
   },
   {
    "id": "meteo-Costa - Miño de Pontevedra-costero-2026-12-17",
@@ -291,16 +327,16 @@
    "lon": -8.8057455
   },
   {
-   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-17",
+   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-17",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
+   "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Oeste de A Coruña",
-   "desde": "2026-12-17T23:00:00+00:00",
+   "zona": "Costa - Noroeste de A Coruña",
+   "desde": "2026-12-17T13:00:00+00:00",
    "hasta": "2026-12-18T04:59:59+00:00",
-   "lat": null,
-   "lon": null
+   "lat": 36.7761393,
+   "lon": -6.3534794
   },
   {
    "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-18",
@@ -573,7 +609,7 @@
    "titulo": "🌨️ Nieve en Cordillera Cantábrica de León",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera Cantábrica de León",
-   "desde": "2026-12-17T23:00:00+00:00",
+   "desde": "2026-12-17T17:00:00+00:00",
    "hasta": "2026-12-18T04:59:59+00:00",
    "lat": 43.2000527,
    "lon": -4.8479957
@@ -585,7 +621,7 @@
    "titulo": "🌨️ Nieve en Cordillera Cantábrica de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera Cantábrica de Palencia",
-   "desde": "2026-12-17T23:00:00+00:00",
+   "desde": "2026-12-17T17:00:00+00:00",
    "hasta": "2026-12-18T04:59:59+00:00",
    "lat": null,
    "lon": null
