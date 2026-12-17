@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T19:31:29.367644+00:00",
- "total": 62,
+ "generado": "2026-12-17T20:01:49.383482+00:00",
+ "total": 64,
  "alertas": [
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -13,6 +13,30 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "caudal-171143-002-2026121720",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU FLUVIÀ",
+   "detalle": "De 0.48 a 0.93 m³/s (+93 %) en la estación Olot (Fluvià).",
+   "zona": "Catalunya",
+   "lat": 42.18866,
+   "lon": 2.51003,
+   "desde": "2026-12-17T20:01:48.487985+00:00",
+   "hasta": "2026-12-18T08:01:48.488001+00:00"
+  },
+  {
+   "id": "caudal-170792-003-2026121720",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU ONYAR",
+   "detalle": "De 0.51 a 0.83 m³/s (+62 %) en la estación Girona (Onyar).",
+   "zona": "Catalunya",
+   "lat": 41.97506,
+   "lon": 2.82455,
+   "desde": "2026-12-17T20:01:48.487747+00:00",
+   "hasta": "2026-12-18T08:01:48.487832+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
