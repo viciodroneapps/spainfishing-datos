@@ -1,7 +1,43 @@
 {
- "generado": "2026-12-17T14:58:29.662940+00:00",
- "total": 70,
+ "generado": "2026-12-17T15:28:59.387178+00:00",
+ "total": 73,
  "alertas": [
+  {
+   "id": "caudal-081918-009-2026121715",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIERA GAVARRESA",
+   "detalle": "De 0.29 a 0.59 m³/s (+103 %) en la estación Artès (riera Gavarresa).",
+   "zona": "Catalunya",
+   "lat": 41.78763,
+   "lon": 1.91716,
+   "desde": "2026-12-17T15:28:58.456211+00:00",
+   "hasta": "2026-12-18T03:28:58.456226+00:00"
+  },
+  {
+   "id": "caudal-081141-002-2026121715",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU ANOIA",
+   "detalle": "De 1.76 a 3.70 m³/s (+110 %) en la estación Martorell (Anoia).",
+   "zona": "Catalunya",
+   "lat": 41.4777,
+   "lon": 1.92929,
+   "desde": "2026-12-17T15:28:58.455857+00:00",
+   "hasta": "2026-12-18T03:28:58.455943+00:00"
+  },
+  {
+   "id": "caudal-081252-004-2026121715",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU RIPOLL",
+   "detalle": "De 0.03 a 7.85 m³/s (+26066 %) en la estación Montcada i Reixac (Ripoll).",
+   "zona": "Catalunya",
+   "lat": 41.48783,
+   "lon": 2.18639,
+   "desde": "2026-12-17T15:28:58.456851+00:00",
+   "hasta": "2026-12-18T03:28:58.456865+00:00"
+  },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
@@ -15,40 +51,40 @@
    "lon": null
   },
   {
-   "id": "caudal-081580-004-2026121714",
+   "id": "caudal-080615-009-2026121715",
    "tipo": "caudal",
    "severidad": "media",
-   "titulo": "Subida de caudal en RIERA DE RUBÍ",
-   "detalle": "De 1.04 a 1.84 m³/s (+76 %) en la estación El Papiol (riera de Rubí).",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 3.71 a 6.65 m³/s (+79 %) en la estación Castellgalí.",
    "zona": "Catalunya",
-   "lat": 41.44886,
-   "lon": 1.99566,
-   "desde": "2026-12-17T14:58:28.481106+00:00",
-   "hasta": "2026-12-18T02:58:28.481122+00:00"
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-17T15:28:58.457086+00:00",
+   "hasta": "2026-12-18T03:28:58.457100+00:00"
   },
   {
-   "id": "caudal-082401-002-2026121714",
+   "id": "caudal-082172-002-2026121715",
    "tipo": "caudal",
    "severidad": "media",
-   "titulo": "Subida de caudal en RIU ANOIA",
-   "detalle": "De 0.96 a 1.50 m³/s (+56 %) en la estación Sant Sadurní d'Anoia (Anoia).",
+   "titulo": "Subida de caudal en RIU LLOBREGAT",
+   "detalle": "De 6.69 a 10.37 m³/s (+55 %) en la estación Sant Joan Despí (Llobregat).",
    "zona": "Catalunya",
-   "lat": 41.4435,
-   "lon": 1.78819,
-   "desde": "2026-12-17T14:58:28.480523+00:00",
-   "hasta": "2026-12-18T02:58:28.480609+00:00"
+   "lat": 41.35181,
+   "lon": 2.0466,
+   "desde": "2026-12-17T15:28:58.456322+00:00",
+   "hasta": "2026-12-18T03:28:58.456337+00:00"
   },
   {
-   "id": "caudal-082457-001-2026121714",
+   "id": "caudal-081167-001-2026121715",
    "tipo": "caudal",
    "severidad": "media",
-   "titulo": "Subida de caudal en RIU BESÓS",
-   "detalle": "De 3.77 a 6.00 m³/s (+59 %) en la estación Santa Coloma de Gramenet (Besòs).",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 1.92 a 3.71 m³/s (+93 %) en la estación Masies de Roda (Ter).",
    "zona": "Catalunya",
-   "lat": 41.4506,
-   "lon": 2.20059,
-   "desde": "2026-12-17T14:58:28.480738+00:00",
-   "hasta": "2026-12-18T02:58:28.480754+00:00"
+   "lat": 41.98436,
+   "lon": 2.28952,
+   "desde": "2026-12-17T15:28:58.456070+00:00",
+   "hasta": "2026-12-18T03:28:58.456085+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
