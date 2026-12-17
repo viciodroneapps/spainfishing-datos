@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T09:25:09.348012+00:00",
- "total": 58,
+ "generado": "2026-12-17T09:55:29.352685+00:00",
+ "total": 59,
  "alertas": [
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
@@ -13,6 +13,18 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
+  },
+  {
+   "id": "caudal-080478-006-2026121709",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 2.17 a 3.32 m³/s (+52 %) en la estación Cardona (Cardener).",
+   "zona": "Catalunya",
+   "lat": 41.92067,
+   "lon": 1.69608,
+   "desde": "2026-12-17T09:55:28.415978+00:00",
+   "hasta": "2026-12-17T21:55:28.416063+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
