@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-17T09:55:29.352685+00:00",
- "total": 59,
+ "generado": "2026-12-17T10:25:50.983947+00:00",
+ "total": 64,
  "alertas": [
+  {
+   "id": "caudal-170600-001_1-2026121710",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.24 a 1.44 m³/s (+500 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.34059,
+   "lon": 2.83523,
+   "desde": "2026-12-17T10:25:48.452237+00:00",
+   "hasta": "2026-12-17T22:25:48.452319+00:00"
+  },
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
@@ -13,18 +25,6 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
-  },
-  {
-   "id": "caudal-080478-006-2026121709",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 2.17 a 3.32 m³/s (+52 %) en la estación Cardona (Cardener).",
-   "zona": "Catalunya",
-   "lat": 41.92067,
-   "lon": 1.69608,
-   "desde": "2026-12-17T09:55:28.415978+00:00",
-   "hasta": "2026-12-17T21:55:28.416063+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
@@ -214,7 +214,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ibiza y Formentera",
    "desde": "2026-12-18T13:00:00+00:00",
-   "hasta": "2026-12-18T18:59:59+00:00",
+   "hasta": "2026-12-18T20:59:59+00:00",
    "lat": 36.5466993,
    "lon": -4.6304506
   },
@@ -237,8 +237,8 @@
    "titulo": "🌊 Costero en Costa - Levante mallorquín",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Levante mallorquín",
-   "desde": "2026-12-18T13:00:00+00:00",
-   "hasta": "2026-12-18T18:59:59+00:00",
+   "desde": "2026-12-18T09:00:00+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -303,14 +303,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-17",
+   "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Poniente y Almería Capital",
-   "desde": "2026-12-17T13:00:00+00:00",
-   "hasta": "2026-12-17T18:59:59+00:00",
+   "desde": "2026-12-18T09:00:00+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -345,8 +345,8 @@
    "titulo": "🌊 Costero en Costa - Sur de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sur de Mallorca",
-   "desde": "2026-12-18T07:00:00+00:00",
-   "hasta": "2026-12-18T18:59:59+00:00",
+   "desde": "2026-12-18T09:00:00+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -385,6 +385,18 @@
    "hasta": "2026-12-17T20:59:59+00:00",
    "lat": 41.9465681,
    "lon": 3.0858988
+  },
+  {
+   "id": "meteo-Grazalema-lluvia-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Grazalema",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Grazalema",
+   "desde": "2026-12-18T13:00:00+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
+   "lat": 36.7583892,
+   "lon": -5.366074
   },
   {
    "id": "meteo-Interior de A Coruña-lluvia-2026-12-17",
@@ -699,6 +711,18 @@
    "lon": -1.8882861
   },
   {
+   "id": "meteo-Levante mallorquín-viento-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Levante mallorquín",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Levante mallorquín",
+   "desde": "2026-12-17T13:00:00+00:00",
+   "hasta": "2026-12-17T18:59:59+00:00",
+   "lat": 36.7597001,
+   "lon": -4.5574633
+  },
+  {
    "id": "meteo-Poniente y Almería Capital-viento-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -709,6 +733,42 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": 36.7522872,
    "lon": -2.685278
+  },
+  {
+   "id": "meteo-Sierra Tramontana-viento-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sierra Tramontana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierra Tramontana",
+   "desde": "2026-12-17T13:00:00+00:00",
+   "hasta": "2026-12-17T18:59:59+00:00",
+   "lat": 41.9370583,
+   "lon": -3.0413238
+  },
+  {
+   "id": "meteo-Sur de Mallorca-viento-2026-12-17",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sur de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Mallorca",
+   "desde": "2026-12-17T13:00:00+00:00",
+   "hasta": "2026-12-17T18:59:59+00:00",
+   "lat": 40.3319092,
+   "lon": -3.7752099
+  },
+  {
+   "id": "meteo-Valle del Almanzora y Los Vélez-viento-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Valle del Almanzora y Los Vélez",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valle del Almanzora y Los Vélez",
+   "desde": "2026-12-18T11:00:00+00:00",
+   "hasta": "2026-12-18T22:59:59+00:00",
+   "lat": 37.3788641,
+   "lon": -2.1347686
   }
  ]
 }
