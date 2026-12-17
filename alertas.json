@@ -1,7 +1,31 @@
 {
- "generado": "2026-12-17T11:26:29.326934+00:00",
- "total": 67,
+ "generado": "2026-12-17T11:56:49.434018+00:00",
+ "total": 69,
  "alertas": [
+  {
+   "id": "caudal-250753-004-2026121711",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 0.08 a 2.38 m³/s (+2874 %) en la estación Q sortida Embassament de Sant Ponç (Cardener).",
+   "zona": "Catalunya",
+   "lat": 41.96094,
+   "lon": 1.60561,
+   "desde": "2026-12-17T11:56:48.541057+00:00",
+   "hasta": "2026-12-17T23:56:48.541073+00:00"
+  },
+  {
+   "id": "caudal-170600-002-2026121711",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.29 a 1.25 m³/s (+331 %) en la estación Boadella d'Empordà (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.33474,
+   "lon": 2.85969,
+   "desde": "2026-12-17T11:56:48.540751+00:00",
+   "hasta": "2026-12-17T23:56:48.540830+00:00"
+  },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
