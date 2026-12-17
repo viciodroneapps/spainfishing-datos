@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-17T22:33:29.350076+00:00",
- "total": 59,
+ "generado": "2026-12-17T23:03:49.288590+00:00",
+ "total": 36,
  "alertas": [
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
@@ -13,126 +13,6 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Interior de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.367321,
-   "lon": -8.421372
-  },
-  {
-   "id": "meteo-Interior de Pontevedra-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Interior de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Pontevedra",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4066046,
-   "lon": -8.5803165
-  },
-  {
-   "id": "meteo-Miño de Ourense-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Miño de Ourense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Miño de Ourense",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4010392,
-   "lon": -7.8025153
-  },
-  {
-   "id": "meteo-Miño de Pontevedra-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Miño de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Miño de Pontevedra",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Noroeste de A Coruña-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.8477831,
-   "lon": -8.905227
-  },
-  {
-   "id": "meteo-Noroeste de Ourense-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Noroeste de Ourense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de Ourense",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4222453,
-   "lon": -6.8216274
-  },
-  {
-   "id": "meteo-Oeste de A Coruña-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Oeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Oeste de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 40.3708542,
-   "lon": -3.539764
-  },
-  {
-   "id": "meteo-Rias Baixas-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Rias Baixas",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4104957,
-   "lon": -8.6490535
-  },
-  {
-   "id": "meteo-Sur de Ourense-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Sur de Ourense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Ourense",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.3679251,
-   "lon": -7.8609068
-  },
-  {
-   "id": "meteo-Suroeste de A Coruña-tormenta-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Suroeste de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.3525198,
-   "lon": -8.4099507
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-17",
@@ -423,126 +303,6 @@
    "lon": -5.366074
   },
   {
-   "id": "meteo-Interior de A Coruña-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Interior de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.367321,
-   "lon": -8.421372
-  },
-  {
-   "id": "meteo-Interior de Pontevedra-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Interior de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Pontevedra",
-   "desde": "2026-12-17T11:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4066046,
-   "lon": -8.5803165
-  },
-  {
-   "id": "meteo-Miño de Ourense-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Miño de Ourense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Miño de Ourense",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4010392,
-   "lon": -7.8025153
-  },
-  {
-   "id": "meteo-Miño de Pontevedra-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Miño de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Miño de Pontevedra",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Noroeste de A Coruña-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.8477831,
-   "lon": -8.905227
-  },
-  {
-   "id": "meteo-Noroeste de Ourense-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Noroeste de Ourense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de Ourense",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4222453,
-   "lon": -6.8216274
-  },
-  {
-   "id": "meteo-Oeste de A Coruña-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Oeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Oeste de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 40.3708542,
-   "lon": -3.539764
-  },
-  {
-   "id": "meteo-Rias Baixas-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Rias Baixas",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.4104957,
-   "lon": -8.6490535
-  },
-  {
-   "id": "meteo-Sur de Ourense-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Sur de Ourense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Ourense",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 42.3679251,
-   "lon": -7.8609068
-  },
-  {
-   "id": "meteo-Suroeste de A Coruña-lluvia-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Suroeste de A Coruña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.3525198,
-   "lon": -8.4099507
-  },
-  {
    "id": "meteo-Cordillera Cantábrica de León-nieve-2026-12-17",
    "tipo": "meteo",
    "severidad": "media",
@@ -603,18 +363,6 @@
    "lon": 0.4202897
   },
   {
-   "id": "meteo-Sanabria-nieve-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Sanabria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sanabria",
-   "desde": "2026-12-17T14:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Serranía de Cuenca-nieve-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -649,30 +397,6 @@
    "hasta": "2026-12-18T06:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
-  },
-  {
-   "id": "meteo-A Mariña-viento-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en A Mariña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "A Mariña",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.5230131,
-   "lon": -7.4155197
-  },
-  {
-   "id": "meteo-Cordillera y Picos de Europa-viento-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera y Picos de Europa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera y Picos de Europa",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-17T22:59:59+00:00",
-   "lat": 43.1955559,
-   "lon": -4.8527288
   },
   {
    "id": "meteo-Levante almeriense-viento-2026-12-18",
