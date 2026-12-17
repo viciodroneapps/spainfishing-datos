@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-17T17:30:19.321895+00:00",
- "total": 69,
+ "generado": "2026-12-17T18:00:29.509265+00:00",
+ "total": 67,
  "alertas": [
-  {
-   "id": "caudal-082021-001-2026121717",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU TORDERA",
-   "detalle": "De 0.53 a 1.60 m³/s (+201 %) en la estación Sant Celoni (Tordera).",
-   "zona": "Catalunya",
-   "lat": 41.68034,
-   "lon": 2.48898,
-   "desde": "2026-12-17T17:30:18.417453+00:00",
-   "hasta": "2026-12-18T05:30:18.417524+00:00"
-  },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
@@ -25,18 +13,6 @@
    "hasta": "2026-12-18T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "caudal-082634-001-2026121717",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU LLOBREGAT",
-   "detalle": "De 38.54 a 57.96 m³/s (+50 %) en la estación Sant Vicenç dels Horts (Llobregat).",
-   "zona": "Catalunya",
-   "lat": 41.38656,
-   "lon": 2.02336,
-   "desde": "2026-12-17T17:30:18.417652+00:00",
-   "hasta": "2026-12-18T05:30:18.417667+00:00"
   },
   {
    "id": "meteo-Interior de A Coruña-tormenta-2026-12-17",
