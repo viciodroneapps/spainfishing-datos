@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T13:42:59.657297+00:00",
- "total": 116,
+ "generado": "2026-12-18T14:13:19.730741+00:00",
+ "total": 115,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -481,18 +481,6 @@
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
-  },
-  {
-   "id": "meteo-Pirineo oscense-nieve-2026-12-18",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Pirineo oscense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Pirineo oscense",
-   "desde": "2026-12-18T02:00:00+00:00",
-   "hasta": "2026-12-18T13:59:59+00:00",
-   "lat": 42.6687275,
-   "lon": 0.4202897
   },
   {
    "id": "meteo-Sanabria-nieve-2026-12-19",
