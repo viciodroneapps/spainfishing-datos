@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-18T08:39:49.570421+00:00",
- "total": 96,
+ "generado": "2026-12-18T09:10:09.725914+00:00",
+ "total": 92,
  "alertas": [
-  {
-   "id": "caudal-AN943-2026121808",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en ZEBERIA",
-   "detalle": "De 0.20 a 1.39 m³/s (+594 %) en la estación RGTA. CEBERIA EN MUGAIRE.",
-   "zona": "Navarra",
-   "lat": 43.13142,
-   "lon": -1.60826,
-   "desde": "2026-12-18T08:39:48.740441+00:00",
-   "hasta": "2026-12-18T20:39:48.740521+00:00"
-  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
    "tipo": "meteo",
@@ -145,6 +133,18 @@
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.3145384,
    "lon": -8.2492666
+  },
+  {
+   "id": "caudal-AN322-2026121809",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en UREDERRA",
+   "detalle": "De 0.83 a 1.41 m³/s (+69 %) en la estación UREDERRA EN BARINDANO.",
+   "zona": "Navarra",
+   "lat": 42.76553,
+   "lon": -2.12529,
+   "desde": "2026-12-18T09:10:08.870810+00:00",
+   "hasta": "2026-12-18T21:10:08.870940+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-19",
@@ -435,30 +435,6 @@
    "lon": -4.8479957
   },
   {
-   "id": "meteo-Ibérica de Burgos-nieve-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Ibérica de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica de Burgos",
-   "desde": "2026-12-17T23:00:00+00:00",
-   "hasta": "2026-12-18T08:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Ibérica de Soria-nieve-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Ibérica de Soria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica de Soria",
-   "desde": "2026-12-17T23:00:00+00:00",
-   "hasta": "2026-12-18T08:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Pirineo oscense-nieve-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -479,30 +455,6 @@
    "zona": "Sanabria",
    "desde": "2026-12-19T11:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Serranía de Cuenca-nieve-2026-12-18",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Serranía de Cuenca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Serranía de Cuenca",
-   "desde": "2026-12-18T02:00:00+00:00",
-   "hasta": "2026-12-18T08:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Serranía de Guadalajara-nieve-2026-12-18",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Serranía de Guadalajara",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Serranía de Guadalajara",
-   "desde": "2026-12-18T02:00:00+00:00",
-   "hasta": "2026-12-18T08:59:59+00:00",
    "lat": null,
    "lon": null
   },
