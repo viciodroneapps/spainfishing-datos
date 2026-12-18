@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T10:10:49.540492+00:00",
- "total": 91,
+ "generado": "2026-12-18T10:41:12.459802+00:00",
+ "total": 111,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -55,20 +55,8 @@
    "tipo": "meteo",
    "severidad": "alta",
    "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-19T08:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
-   "zona": "Costa - Litoral oriental asturiano",
+   "zona": "Costa - Litoral occidental asturiano",
    "desde": "2026-12-19T17:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
@@ -79,60 +67,72 @@
    "tipo": "meteo",
    "severidad": "alta",
    "titulo": "🌊 Costero en Costa - Miño de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
    "zona": "Costa - Miño de Pontevedra",
-   "desde": "2026-12-19T05:00:00+00:00",
-   "hasta": "2026-12-19T13:59:59+00:00",
+   "desde": "2026-12-19T14:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 41.9326018,
    "lon": -8.8057455
   },
   {
-   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-19",
+   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
    "severidad": "alta",
    "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Noroeste de A Coruña",
-   "desde": "2026-12-19T11:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
+   "desde": "2026-12-18T23:00:00+00:00",
+   "hasta": "2026-12-19T10:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
   },
   {
-   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-19",
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-18",
    "tipo": "meteo",
    "severidad": "alta",
    "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Oeste de A Coruña",
-   "desde": "2026-12-19T11:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
+   "desde": "2026-12-18T23:00:00+00:00",
+   "hasta": "2026-12-19T10:59:59+00:00",
    "lat": null,
    "lon": null
   },
   {
-   "id": "meteo-Costa - Rias Baixas-costero-2026-12-19",
+   "id": "meteo-A Mariña-viento-2026-12-18",
    "tipo": "meteo",
    "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
-   "zona": "Costa - Rias Baixas",
-   "desde": "2026-12-19T14:00:00+00:00",
+   "titulo": "💨 Viento en A Mariña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "A Mariña",
+   "desde": "2026-12-18T23:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 42.2016466,
-   "lon": -8.2817906
+   "lat": 43.5230131,
+   "lon": -7.4155197
   },
   {
-   "id": "meteo-Costa - Suroeste de A Coruña-costero-2026-12-19",
+   "id": "meteo-Noroeste de A Coruña-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
-   "zona": "Costa - Suroeste de A Coruña",
-   "desde": "2026-12-19T14:00:00+00:00",
+   "titulo": "💨 Viento en Noroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Noroeste de A Coruña",
+   "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 43.3145384,
-   "lon": -8.2492666
+   "lat": 42.8477831,
+   "lon": -8.905227
+  },
+  {
+   "id": "meteo-Oeste de A Coruña-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Oeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Oeste de A Coruña",
+   "desde": "2026-12-19T05:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 40.3708542,
+   "lon": -3.539764
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-19",
@@ -141,7 +141,7 @@
    "titulo": "🌊 Costero en Costa - Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -165,7 +165,7 @@
    "titulo": "🌊 Costero en Costa - Campo de Cartagena y Mazarrón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Campo de Cartagena y Mazarrón",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T20:59:59+00:00",
    "lat": 37.6282494,
    "lon": -1.038098
@@ -189,7 +189,7 @@
    "titulo": "🌊 Costero en Costa - Costa granadina",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Costa granadina",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 36.7959252,
    "lon": -3.4632159
@@ -225,7 +225,7 @@
    "titulo": "🌊 Costero en Costa - Levante almeriense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Levante almeriense",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -237,7 +237,7 @@
    "titulo": "🌊 Costero en Costa - Levante mallorquín",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Levante mallorquín",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -249,7 +249,7 @@
    "titulo": "🌊 Costero en Costa - Litoral de Barcelona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral de Barcelona",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T11:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 41.4470128,
    "lon": 2.2029328
@@ -261,7 +261,7 @@
    "titulo": "🌊 Costero en Costa - Litoral norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Castellón",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.5169928,
    "lon": 0.5047937
@@ -273,10 +273,22 @@
    "titulo": "🌊 Costero en Costa - Litoral norte de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Tarragona",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T08:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
+  },
+  {
+   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral oriental asturiano",
+   "desde": "2026-12-18T23:00:00+00:00",
+   "hasta": "2026-12-19T07:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Litoral sur de Castellón-costero-2026-12-19",
@@ -285,7 +297,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Castellón",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -297,7 +309,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Girona",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -309,7 +321,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Tarragona",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T08:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -333,7 +345,7 @@
    "titulo": "🌊 Costero en Costa - Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Menorca",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T13:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
@@ -345,10 +357,22 @@
    "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Poniente y Almería Capital",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Rias Baixas-costero-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Rias Baixas",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Rias Baixas",
+   "desde": "2026-12-18T10:00:00+00:00",
+   "hasta": "2026-12-19T04:59:59+00:00",
+   "lat": 42.2016466,
+   "lon": -8.2817906
   },
   {
    "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-19",
@@ -381,19 +405,31 @@
    "titulo": "🌊 Costero en Costa - Sur de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sur de Mallorca",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
   {
-   "id": "meteo-Costa - Valle del Guadalentín, Lorca y Águilas-costero-2026-12-19",
+   "id": "meteo-Costa - Suroeste de A Coruña-costero-2026-12-18",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Suroeste de A Coruña",
+   "desde": "2026-12-18T10:00:00+00:00",
+   "hasta": "2026-12-19T04:59:59+00:00",
+   "lat": 43.3145384,
+   "lon": -8.2492666
+  },
+  {
+   "id": "meteo-Costa - Valle del Guadalentín, Lorca y Águilas-costero-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Valle del Guadalentín, Lorca y Águilas",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Valle del Guadalentín, Lorca y Águilas",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-18T10:00:00+00:00",
    "hasta": "2026-12-19T20:59:59+00:00",
    "lat": null,
    "lon": null
@@ -423,6 +459,30 @@
    "lon": -4.8479957
   },
   {
+   "id": "meteo-Cordillera Cantábrica de Palencia-nieve-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌨️ Nieve en Cordillera Cantábrica de Palencia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cordillera Cantábrica de Palencia",
+   "desde": "2026-12-19T11:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Cordillera y Picos de Europa-nieve-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌨️ Nieve en Cordillera y Picos de Europa",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cordillera y Picos de Europa",
+   "desde": "2026-12-19T11:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 43.1955559,
+   "lon": -4.8527288
+  },
+  {
    "id": "meteo-Pirineo oscense-nieve-2026-12-18",
    "tipo": "meteo",
    "severidad": "media",
@@ -447,16 +507,16 @@
    "lon": null
   },
   {
-   "id": "meteo-A Mariña-viento-2026-12-19",
+   "id": "meteo-Albarracín y Jiloca-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "💨 Viento en A Mariña",
+   "titulo": "💨 Viento en Albarracín y Jiloca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "A Mariña",
-   "desde": "2026-12-19T02:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 43.5230131,
-   "lon": -7.4155197
+   "zona": "Albarracín y Jiloca",
+   "desde": "2026-12-19T11:00:00+00:00",
+   "hasta": "2026-12-19T18:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Alcaraz y Segura-viento-2026-12-18",
@@ -531,6 +591,30 @@
    "lon": -5.304138
   },
   {
+   "id": "meteo-Cordillera Cantábrica de León-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Cordillera Cantábrica de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cordillera Cantábrica de León",
+   "desde": "2026-12-19T02:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 43.2000527,
+   "lon": -4.8479957
+  },
+  {
+   "id": "meteo-Cordillera Cantábrica de Palencia-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Cordillera Cantábrica de Palencia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cordillera Cantábrica de Palencia",
+   "desde": "2026-12-19T02:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa granadina-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -555,13 +639,37 @@
    "lon": null
   },
   {
+   "id": "meteo-Hellín y Almansa-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Hellín y Almansa",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Hellín y Almansa",
+   "desde": "2026-12-19T11:00:00+00:00",
+   "hasta": "2026-12-19T18:59:59+00:00",
+   "lat": 38.5623855,
+   "lon": -1.5980952
+  },
+  {
+   "id": "meteo-Ibiza y Formentera-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ibiza y Formentera",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ibiza y Formentera",
+   "desde": "2026-12-19T13:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 38.9124347,
+   "lon": 1.4352466
+  },
+  {
    "id": "meteo-Ibérica de Burgos-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Ibérica de Burgos",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibérica de Burgos",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T16:59:59+00:00",
    "lat": null,
    "lon": null
@@ -577,6 +685,30 @@
    "hasta": "2026-12-19T16:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Ibérica riojana-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ibérica riojana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ibérica riojana",
+   "desde": "2026-12-19T05:00:00+00:00",
+   "hasta": "2026-12-19T16:59:59+00:00",
+   "lat": 43.3449418,
+   "lon": -3.8501864
+  },
+  {
+   "id": "meteo-Interior de Mallorca-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Interior de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Interior de Mallorca",
+   "desde": "2026-12-19T13:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 39.5707476,
+   "lon": 2.6446984
   },
   {
    "id": "meteo-Interior norte de Valencia-viento-2026-12-19",
@@ -669,10 +801,70 @@
    "titulo": "💨 Viento en Levante almeriense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Levante almeriense",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T11:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 37.2556932,
    "lon": -1.8882861
+  },
+  {
+   "id": "meteo-Levante mallorquín-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Levante mallorquín",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Levante mallorquín",
+   "desde": "2026-12-19T13:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 36.7597001,
+   "lon": -4.5574633
+  },
+  {
+   "id": "meteo-Litoral occidental asturiano-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral occidental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral occidental asturiano",
+   "desde": "2026-12-19T05:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 36.6205507,
+   "lon": -4.5126664
+  },
+  {
+   "id": "meteo-Litoral oriental asturiano-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral oriental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral oriental asturiano",
+   "desde": "2026-12-19T11:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 41.549541,
+   "lon": 2.3310441
+  },
+  {
+   "id": "meteo-Menorca-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Menorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Menorca",
+   "desde": "2026-12-19T13:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 39.9492572,
+   "lon": 4.0499642
+  },
+  {
+   "id": "meteo-Meseta cacereña-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Meseta cacereña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta cacereña",
+   "desde": "2026-12-19T09:00:00+00:00",
+   "hasta": "2026-12-19T18:59:59+00:00",
+   "lat": 42.4040585,
+   "lon": -4.3877632
   },
   {
    "id": "meteo-Meseta de Burgos-viento-2026-12-19",
@@ -685,6 +877,18 @@
    "hasta": "2026-12-19T16:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Meseta de León-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Meseta de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de León",
+   "desde": "2026-12-19T05:00:00+00:00",
+   "hasta": "2026-12-19T16:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
   },
   {
    "id": "meteo-Meseta de Palencia-viento-2026-12-19",
@@ -789,7 +993,7 @@
    "titulo": "💨 Viento en Miño de Pontevedra",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Miño de Pontevedra",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T08:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -843,18 +1047,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Noroeste de A Coruña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de A Coruña",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 42.8477831,
-   "lon": -8.905227
-  },
-  {
    "id": "meteo-Norte de Burgos-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -867,16 +1059,16 @@
    "lon": -3.7045635
   },
   {
-   "id": "meteo-Oeste de A Coruña-viento-2026-12-19",
+   "id": "meteo-Norte y nordeste de Mallorca-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "💨 Viento en Oeste de A Coruña",
+   "titulo": "💨 Viento en Norte y nordeste de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Oeste de A Coruña",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "zona": "Norte y nordeste de Mallorca",
+   "desde": "2026-12-19T13:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 40.3708542,
-   "lon": -3.539764
+   "lat": 39.7667887,
+   "lon": 3.1519194
   },
   {
    "id": "meteo-Parameras de Molina-viento-2026-12-19",
@@ -897,7 +1089,7 @@
    "titulo": "💨 Viento en Poniente y Almería Capital",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Poniente y Almería Capital",
-   "desde": "2026-12-18T23:00:00+00:00",
+   "desde": "2026-12-18T11:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 36.7522872,
    "lon": -2.685278
@@ -909,10 +1101,22 @@
    "titulo": "💨 Viento en Rias Baixas",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Rias Baixas",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T08:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 42.4104957,
    "lon": -8.6490535
+  },
+  {
+   "id": "meteo-Ribera del Ebro de La Rioja-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ribera del Ebro de La Rioja",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ribera del Ebro de La Rioja",
+   "desde": "2026-12-19T05:00:00+00:00",
+   "hasta": "2026-12-19T16:59:59+00:00",
+   "lat": 41.8012866,
+   "lon": -1.221153
   },
   {
    "id": "meteo-Sanabria-viento-2026-12-19",
@@ -921,8 +1125,8 @@
    "titulo": "💨 Viento en Sanabria",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sanabria",
-   "desde": "2026-12-19T05:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
+   "desde": "2026-12-19T02:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -951,6 +1155,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Sierra Tramontana-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sierra Tramontana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierra Tramontana",
+   "desde": "2026-12-19T13:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 41.9370583,
+   "lon": -3.0413238
+  },
+  {
    "id": "meteo-Sierra de Madrid-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -973,6 +1189,18 @@
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.1270272,
    "lon": -4.7735727
+  },
+  {
+   "id": "meteo-Sistema Central de Salamanca-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sistema Central de Salamanca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sistema Central de Salamanca",
+   "desde": "2026-12-19T05:00:00+00:00",
+   "hasta": "2026-12-19T16:59:59+00:00",
+   "lat": 41.0657798,
+   "lon": -3.607167
   },
   {
    "id": "meteo-Sistema Central de Segovia-viento-2026-12-19",
@@ -1011,6 +1239,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Sur de Mallorca-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sur de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Mallorca",
+   "desde": "2026-12-19T13:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 40.3319092,
+   "lon": -3.7752099
+  },
+  {
    "id": "meteo-Sur de Ávila-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1041,7 +1281,7 @@
    "titulo": "💨 Viento en Suroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Suroeste de A Coruña",
-   "desde": "2026-12-19T09:00:00+00:00",
+   "desde": "2026-12-19T08:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.3525198,
    "lon": -8.4099507
