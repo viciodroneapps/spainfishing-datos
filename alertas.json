@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T06:38:29.554480+00:00",
- "total": 96,
+ "generado": "2026-12-18T07:08:49.665264+00:00",
+ "total": 95,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -493,18 +493,6 @@
    "hasta": "2026-12-18T08:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Sierra de Madrid-nieve-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Sierra de Madrid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra de Madrid",
-   "desde": "2026-12-17T23:00:00+00:00",
-   "hasta": "2026-12-18T06:59:59+00:00",
-   "lat": 40.8137532,
-   "lon": -3.7667236
   },
   {
    "id": "meteo-A Mariña-viento-2026-12-19",
