@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T09:40:29.584525+00:00",
+ "generado": "2026-12-18T10:10:49.540492+00:00",
  "total": 91,
  "alertas": [
   {
@@ -406,7 +406,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Grazalema",
    "desde": "2026-12-18T13:00:00+00:00",
-   "hasta": "2026-12-18T22:59:59+00:00",
+   "hasta": "2026-12-19T10:59:59+00:00",
    "lat": 36.7583892,
    "lon": -5.366074
   },
