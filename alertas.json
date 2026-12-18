@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-18T08:09:29.780018+00:00",
- "total": 95,
+ "generado": "2026-12-18T08:39:49.570421+00:00",
+ "total": 96,
  "alertas": [
+  {
+   "id": "caudal-AN943-2026121808",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en ZEBERIA",
+   "detalle": "De 0.20 a 1.39 m³/s (+594 %) en la estación RGTA. CEBERIA EN MUGAIRE.",
+   "zona": "Navarra",
+   "lat": 43.13142,
+   "lon": -1.60826,
+   "desde": "2026-12-18T08:39:48.740441+00:00",
+   "hasta": "2026-12-18T20:39:48.740521+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
    "tipo": "meteo",
