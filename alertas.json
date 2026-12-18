@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T04:37:19.745681+00:00",
- "total": 98,
+ "generado": "2026-12-18T05:07:29.679488+00:00",
+ "total": 96,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -133,18 +133,6 @@
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.3145384,
    "lon": -8.2492666
-  },
-  {
-   "id": "caudal-AN951-2026121804",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en URUMEA",
-   "detalle": "De 0.58 a 1.00 m³/s (+72 %) en la estación URUMEA EN GOIZUETA.",
-   "zona": "Navarra",
-   "lat": 43.1711,
-   "lon": -1.86495,
-   "desde": "2026-12-18T04:37:18.908246+00:00",
-   "hasta": "2026-12-18T16:37:18.908325+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-19",
@@ -433,18 +421,6 @@
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.2000527,
    "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Palencia-nieve-2026-12-17",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Cordillera Cantábrica de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Palencia",
-   "desde": "2026-12-17T17:00:00+00:00",
-   "hasta": "2026-12-18T04:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Ibérica de Burgos-nieve-2026-12-17",
