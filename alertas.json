@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T11:11:29.651388+00:00",
- "total": 116,
+ "generado": "2026-12-18T11:41:49.723954+00:00",
+ "total": 117,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -169,6 +169,18 @@
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 40.3708542,
    "lon": -3.539764
+  },
+  {
+   "id": "caudal-080543-002-2026121811",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU LLOBREGAT",
+   "detalle": "De 6.52 a 10.17 m³/s (+55 %) en la estación Castellbisbal (Llobregat).",
+   "zona": "Catalunya",
+   "lat": 41.4846,
+   "lon": 1.93309,
+   "desde": "2026-12-18T11:41:48.489802+00:00",
+   "hasta": "2026-12-18T23:41:48.489883+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-19",
