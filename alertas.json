@@ -1,31 +1,7 @@
 {
- "generado": "2026-12-18T00:04:29.549797+00:00",
- "total": 99,
+ "generado": "2026-12-18T00:34:49.637457+00:00",
+ "total": 97,
  "alertas": [
-  {
-   "id": "caudal-AN434-2026121800",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en LARRAUN",
-   "detalle": "De 0.47 a 1.93 m³/s (+310 %) en la estación LARRAUN EN IRIBAS.",
-   "zona": "Navarra",
-   "lat": 42.9896,
-   "lon": -1.90196,
-   "desde": "2026-12-18T00:04:28.711183+00:00",
-   "hasta": "2026-12-18T12:04:28.711227+00:00"
-  },
-  {
-   "id": "caudal-082845-003-2026121800",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIERA DE SANTA COLOMA",
-   "detalle": "De 0.57 a 1.69 m³/s (+196 %) en la estación Fogars de la Selva (riera de Santa Coloma).",
-   "zona": "Catalunya",
-   "lat": 41.74533,
-   "lon": 2.66932,
-   "desde": "2026-12-18T00:04:28.428137+00:00",
-   "hasta": "2026-12-18T12:04:28.428221+00:00"
-  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
    "tipo": "meteo",
