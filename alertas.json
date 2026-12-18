@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T09:10:09.725914+00:00",
- "total": 92,
+ "generado": "2026-12-18T09:40:29.584525+00:00",
+ "total": 91,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -133,18 +133,6 @@
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.3145384,
    "lon": -8.2492666
-  },
-  {
-   "id": "caudal-AN322-2026121809",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en UREDERRA",
-   "detalle": "De 0.83 a 1.41 m³/s (+69 %) en la estación UREDERRA EN BARINDANO.",
-   "zona": "Navarra",
-   "lat": 42.76553,
-   "lon": -2.12529,
-   "desde": "2026-12-18T09:10:08.870810+00:00",
-   "hasta": "2026-12-18T21:10:08.870940+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-19",
@@ -478,7 +466,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Alcaraz y Segura",
    "desde": "2026-12-18T14:00:00+00:00",
-   "hasta": "2026-12-18T22:59:59+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 38.3929964,
    "lon": -0.4827308
   },
