@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T17:15:19.647020+00:00",
- "total": 115,
+ "generado": "2026-12-18T17:45:30.240657+00:00",
+ "total": 116,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -525,7 +525,7 @@
    "titulo": "💨 Viento en Alcarria conquense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Alcarria conquense",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.3242863,
    "lon": -1.8191379
@@ -537,7 +537,7 @@
    "titulo": "💨 Viento en Alcarria de Guadalajara",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Alcarria de Guadalajara",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.6309864,
    "lon": -3.1491896
@@ -645,7 +645,7 @@
    "titulo": "💨 Viento en Hellín y Almansa",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Hellín y Almansa",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 38.5623855,
    "lon": -1.5980952
@@ -753,7 +753,7 @@
    "titulo": "💨 Viento en La Mancha albaceteña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha albaceteña",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
@@ -765,7 +765,7 @@
    "titulo": "💨 Viento en La Mancha conquense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha conquense",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 39.6517815,
    "lon": -2.5072441
@@ -777,7 +777,7 @@
    "titulo": "💨 Viento en La Mancha de Ciudad Real",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 38.9848679,
    "lon": -3.9131406
@@ -789,7 +789,7 @@
    "titulo": "💨 Viento en La Mancha toledana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha toledana",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 39.2830316,
    "lon": -4.2564635
@@ -1017,7 +1017,7 @@
    "titulo": "💨 Viento en Metropolitana y Henares",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Metropolitana y Henares",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.7546981,
    "lon": -3.1662667
@@ -1053,7 +1053,7 @@
    "titulo": "💨 Viento en Montes de Toledo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Montes de Toledo",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1065,7 +1065,7 @@
    "titulo": "💨 Viento en Montes del norte y Anchuras",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Montes del norte y Anchuras",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1125,7 +1125,7 @@
    "titulo": "💨 Viento en Parameras de Molina",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Parameras de Molina",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.9933071,
    "lon": -1.8457126
@@ -1185,7 +1185,7 @@
    "titulo": "💨 Viento en Serranía de Cuenca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Serranía de Cuenca",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1197,7 +1197,7 @@
    "titulo": "💨 Viento en Serranía de Guadalajara",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Serranía de Guadalajara",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1221,7 +1221,7 @@
    "titulo": "💨 Viento en Sierra de Madrid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra de Madrid",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
@@ -1233,10 +1233,22 @@
    "titulo": "💨 Viento en Sierra de San Vicente",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra de San Vicente",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.1270272,
    "lon": -4.7735727
+  },
+  {
+   "id": "meteo-Sierras de Alcudia y Madrona-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sierras de Alcudia y Madrona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierras de Alcudia y Madrona",
+   "desde": "2026-12-19T09:00:00+00:00",
+   "hasta": "2026-12-19T18:59:59+00:00",
+   "lat": 38.450146,
+   "lon": -4.3276584
   },
   {
    "id": "meteo-Sistema Central de Salamanca-viento-2026-12-19",
@@ -1317,7 +1329,7 @@
    "titulo": "💨 Viento en Sur, Vegas y Oeste",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur, Vegas y Oeste",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 42.535426,
    "lon": -5.6192277
@@ -1353,7 +1365,7 @@
    "titulo": "💨 Viento en Valle del Guadiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadiana",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 40.7444349,
    "lon": -4.0589293
@@ -1365,7 +1377,7 @@
    "titulo": "💨 Viento en Valle del Tajo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Tajo",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 39.9524955,
    "lon": -4.5969556
