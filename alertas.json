@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-19T06:53:50.020367+00:00",
+ "generado": "2026-12-19T07:24:10.349233+00:00",
  "total": 175,
  "alertas": [
-  {
-   "id": "caudal-170600-001_1-2026121906",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.24 a 1.46 m³/s (+508 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-19T06:53:48.571843+00:00",
-   "hasta": "2026-12-19T18:53:48.571926+00:00"
-  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
    "tipo": "meteo",
@@ -453,8 +441,8 @@
    "titulo": "🌊 Costero en Costa - Litoral norte de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Alicante",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
+   "hasta": "2026-12-19T20:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -481,6 +469,18 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Alicante-costero-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral sur de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral sur de Alicante",
+   "desde": "2026-12-19T09:00:00+00:00",
+   "hasta": "2026-12-19T20:59:59+00:00",
+   "lat": 36.4905837,
+   "lon": -4.7034784
   },
   {
    "id": "meteo-Costa - Litoral sur de Castellón-costero-2026-12-19",
