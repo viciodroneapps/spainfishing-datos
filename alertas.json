@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T18:31:09.827185+00:00",
- "total": 191,
+ "generado": "2026-12-19T19:01:29.952693+00:00",
+ "total": 166,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -531,18 +531,6 @@
    "lon": -4.7034784
   },
   {
-   "id": "meteo-Costa - Litoral sur de Castellón-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral sur de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral sur de Castellón",
-   "desde": "2026-12-19T05:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 36.4905837,
-   "lon": -4.7034784
-  },
-  {
    "id": "meteo-Costa - Litoral sur de Girona-costero-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1047,18 +1035,6 @@
    "lon": -7.4155197
   },
   {
-   "id": "meteo-Albarracín y Jiloca-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Albarracín y Jiloca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Albarracín y Jiloca",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Alcaraz y Segura-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1069,30 +1045,6 @@
    "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 38.3929964,
    "lon": -0.4827308
-  },
-  {
-   "id": "meteo-Alcarria conquense-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Alcarria conquense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Alcarria conquense",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.3242863,
-   "lon": -1.8191379
-  },
-  {
-   "id": "meteo-Alcarria de Guadalajara-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Alcarria de Guadalajara",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Alcarria de Guadalajara",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.6309864,
-   "lon": -3.1491896
   },
   {
    "id": "meteo-Altiplano de Murcia-viento-2026-12-19",
@@ -1455,54 +1407,6 @@
    "lon": -1.8901905
   },
   {
-   "id": "meteo-La Mancha conquense-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en La Mancha conquense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Mancha conquense",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 39.6517815,
-   "lon": -2.5072441
-  },
-  {
-   "id": "meteo-La Mancha de Ciudad Real-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en La Mancha de Ciudad Real",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Mancha de Ciudad Real",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 38.9848679,
-   "lon": -3.9131406
-  },
-  {
-   "id": "meteo-La Mancha toledana-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en La Mancha toledana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Mancha toledana",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 39.2830316,
-   "lon": -4.2564635
-  },
-  {
-   "id": "meteo-La Siberia extremeña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en La Siberia extremeña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Siberia extremeña",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 39.0430769,
-   "lon": -5.2347138
-  },
-  {
    "id": "meteo-Levante almeriense-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1611,18 +1515,6 @@
    "lon": 4.0499642
   },
   {
-   "id": "meteo-Meseta cacereña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta cacereña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta cacereña",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 42.4040585,
-   "lon": -4.3877632
-  },
-  {
    "id": "meteo-Meseta de León-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1633,66 +1525,6 @@
    "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Salamanca-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Salamanca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Salamanca",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Meseta de Segovia-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Segovia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Segovia",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 41.011302,
-   "lon": -4.2906577
-  },
-  {
-   "id": "meteo-Meseta de Soria-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Soria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Soria",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 41.1553053,
-   "lon": -2.3308056
-  },
-  {
-   "id": "meteo-Meseta de Ávila-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Ávila",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Ávila",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.5307637,
-   "lon": -5.6401978
-  },
-  {
-   "id": "meteo-Metropolitana y Henares-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Metropolitana y Henares",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Metropolitana y Henares",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.7546981,
-   "lon": -3.1662667
   },
   {
    "id": "meteo-Miño de Pontevedra-viento-2026-12-19",
@@ -1717,30 +1549,6 @@
    "hasta": "2026-12-20T04:59:59+00:00",
    "lat": 42.8795994,
    "lon": -7.1418786
-  },
-  {
-   "id": "meteo-Montes de Toledo-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Montes de Toledo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Montes de Toledo",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Montes del norte y Anchuras-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Montes del norte y Anchuras",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Montes del norte y Anchuras",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Nacimiento y Campo de Tabernas-viento-2026-12-19",
@@ -1837,18 +1645,6 @@
    "hasta": "2026-12-20T04:59:59+00:00",
    "lat": 40.3708542,
    "lon": -3.539764
-  },
-  {
-   "id": "meteo-Parameras de Molina-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Parameras de Molina",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Parameras de Molina",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.9933071,
-   "lon": -1.8457126
   },
   {
    "id": "meteo-Pirineo de Girona-viento-2026-12-20",
@@ -1971,18 +1767,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Serranía de Cuenca-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Serranía de Cuenca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Serranía de Cuenca",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Serranía de Guadalajara-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -2017,30 +1801,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
-  },
-  {
-   "id": "meteo-Sierra de San Vicente-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sierra de San Vicente",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra de San Vicente",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.1270272,
-   "lon": -4.7735727
-  },
-  {
-   "id": "meteo-Sierras de Alcudia y Madrona-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sierras de Alcudia y Madrona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierras de Alcudia y Madrona",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 38.450146,
-   "lon": -4.3276584
   },
   {
    "id": "meteo-Sistema Central de Salamanca-viento-2026-12-19",
@@ -2139,18 +1899,6 @@
    "lon": -3.7752099
   },
   {
-   "id": "meteo-Sur de Salamanca-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur de Salamanca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Salamanca",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.9398691,
-   "lon": -5.6776075
-  },
-  {
    "id": "meteo-Sur de Ávila-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -2161,18 +1909,6 @@
    "hasta": "2026-12-20T16:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Sur, Vegas y Oeste-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur, Vegas y Oeste",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur, Vegas y Oeste",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 42.535426,
-   "lon": -5.6192277
   },
   {
    "id": "meteo-Suroeste de A Coruña-viento-2026-12-19",
@@ -2235,30 +1971,6 @@
    "lon": -2.9206371
   },
   {
-   "id": "meteo-Valle del Guadiana-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle del Guadiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Guadiana",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 40.7444349,
-   "lon": -4.0589293
-  },
-  {
-   "id": "meteo-Valle del Tajo-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle del Tajo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Tajo",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 39.9524955,
-   "lon": -4.5969556
-  },
-  {
    "id": "meteo-Vega del Segura-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -2281,18 +1993,6 @@
    "hasta": "2026-12-20T19:59:59+00:00",
    "lat": 43.3997214,
    "lon": -3.8222986
-  },
-  {
-   "id": "meteo-Villuercas y Montánchez-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Villuercas y Montánchez",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Villuercas y Montánchez",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
-   "lat": 39.2221104,
-   "lon": -6.1496432
   }
  ]
 }
