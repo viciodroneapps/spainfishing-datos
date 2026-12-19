@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T19:31:49.835403+00:00",
- "total": 166,
+ "generado": "2026-12-19T20:02:09.971495+00:00",
+ "total": 162,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -1801,54 +1801,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
-  },
-  {
-   "id": "meteo-Sistema Central de Salamanca-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sistema Central de Salamanca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Salamanca",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T19:59:59+00:00",
-   "lat": 41.0657798,
-   "lon": -3.607167
-  },
-  {
-   "id": "meteo-Sistema Central de Segovia-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sistema Central de Segovia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Segovia",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T19:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Sistema Central de Soria-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sistema Central de Soria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Soria",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T19:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Sistema Central de Ávila-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sistema Central de Ávila",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Ávila",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T19:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Sol y Guadalhorce-viento-2026-12-19",
