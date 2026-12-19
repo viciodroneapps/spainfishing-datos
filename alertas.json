@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T16:30:00.010069+00:00",
- "total": 191,
+ "generado": "2026-12-19T17:00:11.592600+00:00",
+ "total": 186,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -1587,42 +1587,6 @@
    "lon": -4.3877632
   },
   {
-   "id": "meteo-Meseta de Burgos-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Burgos",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Meseta de León-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de León",
-   "desde": "2026-12-19T05:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Palencia-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Palencia",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
    "id": "meteo-Meseta de Salamanca-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1657,30 +1621,6 @@
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 41.1553053,
    "lon": -2.3308056
-  },
-  {
-   "id": "meteo-Meseta de Valladolid-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Valladolid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Valladolid",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
-   "lat": 41.6511304,
-   "lon": -4.725082
-  },
-  {
-   "id": "meteo-Meseta de Zamora-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Meseta de Zamora",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Zamora",
-   "desde": "2026-12-19T05:00:00+00:00",
-   "hasta": "2026-12-19T16:59:59+00:00",
-   "lat": 41.4991169,
-   "lon": -5.7546723
   },
   {
    "id": "meteo-Meseta de Ávila-viento-2026-12-19",
