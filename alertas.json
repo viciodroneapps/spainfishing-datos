@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T22:33:49.940666+00:00",
- "total": 160,
+ "generado": "2026-12-19T23:04:09.807762+00:00",
+ "total": 142,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -243,18 +243,6 @@
    "lon": -2.8516316
   },
   {
-   "id": "meteo-Guadix y Baza-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en Guadix y Baza",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Guadix y Baza",
-   "desde": "2026-12-19T11:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Litoral cántabro-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "alta",
@@ -315,18 +303,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Ceuta-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Ceuta",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Ceuta",
-   "desde": "2026-12-19T17:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 36.6509621,
-   "lon": -4.5156668
-  },
-  {
    "id": "meteo-Costa - Costa granadina-costero-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -371,18 +347,6 @@
    "zona": "Costa - Este, sur y oeste de Gran Canaria",
    "desde": "2026-12-20T15:00:00+00:00",
    "hasta": "2026-12-20T23:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Estrecho-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Estrecho",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Estrecho",
-   "desde": "2026-12-19T17:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -735,30 +699,6 @@
    "lon": -2.3301709
   },
   {
-   "id": "meteo-Grazalema-lluvia-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Grazalema",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Grazalema",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 36.7583892,
-   "lon": -5.366074
-  },
-  {
-   "id": "meteo-Interior de Pontevedra-lluvia-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Interior de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Pontevedra",
-   "desde": "2026-12-19T08:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 42.4066046,
-   "lon": -8.5803165
-  },
-  {
    "id": "meteo-Litoral cántabro-lluvia-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1047,30 +987,6 @@
    "lon": -0.0990654
   },
   {
-   "id": "meteo-Capital y Montes de Jaén-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Capital y Montes de Jaén",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Capital y Montes de Jaén",
-   "desde": "2026-12-19T11:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 37.5088837,
-   "lon": -3.1075109
-  },
-  {
-   "id": "meteo-Cazorla y Segura-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cazorla y Segura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cazorla y Segura",
-   "desde": "2026-12-19T11:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Centro de Lugo-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1093,18 +1009,6 @@
    "hasta": "2026-12-20T13:59:59+00:00",
    "lat": 43.2445841,
    "lon": -3.2608562
-  },
-  {
-   "id": "meteo-Ceuta-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ceuta",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ceuta",
-   "desde": "2026-12-19T11:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 35.888361,
-   "lon": -5.304138
   },
   {
    "id": "meteo-Cordillera Cantábrica de Burgos-viento-2026-12-20",
@@ -1153,18 +1057,6 @@
    "hasta": "2026-12-20T10:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Cuenca del Genil-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cuenca del Genil",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cuenca del Genil",
-   "desde": "2026-12-19T17:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 37.168708,
-   "lon": -3.6890695
   },
   {
    "id": "meteo-Depresión central de Lleida-viento-2026-12-20",
@@ -1395,18 +1287,6 @@
    "lon": -1.8882861
   },
   {
-   "id": "meteo-Levante mallorquín-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Levante mallorquín",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Levante mallorquín",
-   "desde": "2026-12-19T13:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 36.7597001,
-   "lon": -4.5574633
-  },
-  {
    "id": "meteo-Litoral norte de Castellón-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1479,18 +1359,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Menorca-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Menorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Menorca",
-   "desde": "2026-12-19T13:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 39.9492572,
-   "lon": 4.0499642
-  },
-  {
    "id": "meteo-Meseta de León-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1501,18 +1369,6 @@
    "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Miño de Pontevedra-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Miño de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Miño de Pontevedra",
-   "desde": "2026-12-19T08:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Montaña de Lugo-viento-2026-12-19",
@@ -1683,18 +1539,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Rias Baixas-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Rias Baixas",
-   "desde": "2026-12-19T08:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 42.4104957,
-   "lon": -8.6490535
-  },
-  {
    "id": "meteo-Ribera del Ebro de La Rioja-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1717,18 +1561,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.8012866,
    "lon": -1.221153
-  },
-  {
-   "id": "meteo-Ronda-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ronda",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ronda",
-   "desde": "2026-12-19T15:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 36.7421339,
-   "lon": -5.1665916
   },
   {
    "id": "meteo-Sanabria-viento-2026-12-19",
@@ -1779,30 +1611,6 @@
    "lon": -3.7667236
   },
   {
-   "id": "meteo-Sol y Guadalhorce-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sol y Guadalhorce",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sol y Guadalhorce",
-   "desde": "2026-12-19T15:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 36.7074823,
-   "lon": -4.4928844
-  },
-  {
-   "id": "meteo-Subbética cordobesa-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Subbética cordobesa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Subbética cordobesa",
-   "desde": "2026-12-19T15:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 37.4584125,
-   "lon": -4.2634833
-  },
-  {
    "id": "meteo-Sur de Huesca-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1839,18 +1647,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Suroeste de A Coruña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Suroeste de A Coruña",
-   "desde": "2026-12-19T08:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 43.3525198,
-   "lon": -8.4099507
-  },
-  {
    "id": "meteo-Valle de Arán-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1885,18 +1681,6 @@
    "hasta": "2026-12-20T19:59:59+00:00",
    "lat": 37.6278508,
    "lon": -1.6732707
-  },
-  {
-   "id": "meteo-Valle del Guadalquivir de Jaén-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle del Guadalquivir de Jaén",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Guadalquivir de Jaén",
-   "desde": "2026-12-19T16:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
-   "lat": 37.945966,
-   "lon": -2.9206371
   },
   {
    "id": "meteo-Vega del Segura-viento-2026-12-19",
