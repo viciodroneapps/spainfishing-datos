@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T02:20:59.847705+00:00",
+ "generado": "2026-12-19T02:51:19.791687+00:00",
  "total": 175,
  "alertas": [
   {
@@ -237,7 +237,7 @@
    "titulo": "💨 Viento en Noroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Noroeste de A Coruña",
-   "desde": "2026-12-19T05:00:00+00:00",
+   "desde": "2026-12-19T03:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 42.8477831,
    "lon": -8.905227
@@ -249,7 +249,7 @@
    "titulo": "💨 Viento en Oeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Oeste de A Coruña",
-   "desde": "2026-12-19T05:00:00+00:00",
+   "desde": "2026-12-19T03:00:00+00:00",
    "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 40.3708542,
    "lon": -3.539764
