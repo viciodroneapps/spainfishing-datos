@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T17:00:11.592600+00:00",
- "total": 186,
+ "generado": "2026-12-19T17:30:30.233278+00:00",
+ "total": 187,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -1251,13 +1251,13 @@
    "lon": -4.7113905
   },
   {
-   "id": "meteo-Hellín y Almansa-viento-2026-12-19",
+   "id": "meteo-Hellín y Almansa-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Hellín y Almansa",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Hellín y Almansa",
-   "desde": "2026-12-19T23:00:00+00:00",
+   "desde": "2026-12-20T08:00:00+00:00",
    "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 38.5623855,
    "lon": -1.5980952
@@ -1407,14 +1407,14 @@
    "lon": -0.3696245
   },
   {
-   "id": "meteo-La Mancha albaceteña-viento-2026-12-19",
+   "id": "meteo-La Mancha albaceteña-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en La Mancha albaceteña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "La Mancha albaceteña",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-19T18:59:59+00:00",
+   "desde": "2026-12-20T08:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
   },
@@ -2173,6 +2173,18 @@
    "hasta": "2026-12-20T19:59:59+00:00",
    "lat": 37.6278508,
    "lon": -1.6732707
+  },
+  {
+   "id": "meteo-Valle del Guadalquivir de Jaén-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Valle del Guadalquivir de Jaén",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valle del Guadalquivir de Jaén",
+   "desde": "2026-12-19T16:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 37.945966,
+   "lon": -2.9206371
   },
   {
    "id": "meteo-Valle del Guadiana-viento-2026-12-19",
