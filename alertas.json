@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T09:25:29.819799+00:00",
+ "generado": "2026-12-19T09:55:49.814107+00:00",
  "total": 179,
  "alertas": [
   {
@@ -1726,7 +1726,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Norte de Cáceres",
    "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T10:59:59+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 40.2287393,
    "lon": -5.9890432
   },
@@ -1815,14 +1815,14 @@
    "lon": -8.6490535
   },
   {
-   "id": "meteo-Ribera del Ebro de La Rioja-viento-2026-12-19",
+   "id": "meteo-Ribera del Ebro de La Rioja-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Ribera del Ebro de La Rioja",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ribera del Ebro de La Rioja",
-   "desde": "2026-12-19T07:00:00+00:00",
-   "hasta": "2026-12-19T22:59:59+00:00",
+   "desde": "2026-12-20T11:00:00+00:00",
+   "hasta": "2026-12-20T18:59:59+00:00",
    "lat": 41.8012866,
    "lon": -1.221153
   },
