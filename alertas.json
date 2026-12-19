@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T18:00:50.051073+00:00",
- "total": 189,
+ "generado": "2026-12-19T18:31:09.827185+00:00",
+ "total": 191,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -289,18 +289,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
-  },
-  {
-   "id": "caudal-081167-001-2026121918",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 2.84 a 5.29 m³/s (+86 %) en la estación Masies de Roda (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.98436,
-   "lon": 2.28952,
-   "desde": "2026-12-19T18:00:48.582988+00:00",
-   "hasta": "2026-12-20T06:00:48.583075+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -735,6 +723,18 @@
    "lon": -3.2608562
   },
   {
+   "id": "meteo-Cordillera Cantábrica de Burgos-lluvia-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Cordillera Cantábrica de Burgos",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cordillera Cantábrica de Burgos",
+   "desde": "2026-12-19T23:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
+   "lat": 43.2000527,
+   "lon": -4.8479957
+  },
+  {
    "id": "meteo-Cordillera y Picos de Europa-lluvia-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -841,6 +841,18 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 43.1429735,
    "lon": -4.655646
+  },
+  {
+   "id": "meteo-Norte de Burgos-lluvia-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Norte de Burgos",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Norte de Burgos",
+   "desde": "2026-12-19T23:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
+   "lat": 42.3407344,
+   "lon": -3.7045635
   },
   {
    "id": "meteo-Pirineo navarro-lluvia-2026-12-20",
@@ -1365,8 +1377,8 @@
    "titulo": "💨 Viento en Interior de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior de Alicante",
-   "desde": "2026-12-20T07:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T02:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 39.3419025,
    "lon": -0.4289621
   },
@@ -1401,8 +1413,8 @@
    "titulo": "💨 Viento en Interior norte de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior norte de Valencia",
-   "desde": "2026-12-20T07:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T02:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 39.4719265,
    "lon": -0.3696245
   },
@@ -1413,8 +1425,8 @@
    "titulo": "💨 Viento en Interior sur de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior sur de Castellón",
-   "desde": "2026-12-20T07:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T02:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -1425,8 +1437,8 @@
    "titulo": "💨 Viento en Interior sur de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior sur de Valencia",
-   "desde": "2026-12-20T07:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T02:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": 39.4719265,
    "lon": -0.3696245
   },
@@ -1609,6 +1621,18 @@
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": 42.4040585,
    "lon": -4.3877632
+  },
+  {
+   "id": "meteo-Meseta de León-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Meseta de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de León",
+   "desde": "2026-12-19T23:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
   },
   {
    "id": "meteo-Meseta de Salamanca-viento-2026-12-19",
