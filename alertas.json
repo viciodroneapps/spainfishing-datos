@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T07:24:10.349233+00:00",
- "total": 175,
+ "generado": "2026-12-19T07:54:30.605928+00:00",
+ "total": 176,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-19",
@@ -909,7 +909,7 @@
    "titulo": "💨 Viento en Albarracín y Jiloca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Albarracín y Jiloca",
-   "desde": "2026-12-19T11:00:00+00:00",
+   "desde": "2026-12-19T09:00:00+00:00",
    "hasta": "2026-12-19T18:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1175,6 +1175,18 @@
    "zona": "Ibérica riojana",
    "desde": "2026-12-19T05:00:00+00:00",
    "hasta": "2026-12-19T16:59:59+00:00",
+   "lat": 43.3449418,
+   "lon": -3.8501864
+  },
+  {
+   "id": "meteo-Ibérica zaragozana-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ibérica zaragozana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ibérica zaragozana",
+   "desde": "2026-12-19T09:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
    "lat": 43.3449418,
    "lon": -3.8501864
   },
