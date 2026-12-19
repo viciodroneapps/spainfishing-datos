@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T17:30:30.233278+00:00",
- "total": 187,
+ "generado": "2026-12-19T18:00:50.051073+00:00",
+ "total": 189,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -289,6 +289,18 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
+  },
+  {
+   "id": "caudal-081167-001-2026121918",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 2.84 a 5.29 m³/s (+86 %) en la estación Masies de Roda (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.98436,
+   "lon": 2.28952,
+   "desde": "2026-12-19T18:00:48.582988+00:00",
+   "hasta": "2026-12-20T06:00:48.583075+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -1201,6 +1213,18 @@
    "hasta": "2026-12-20T10:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Cuenca del Genil-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Cuenca del Genil",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cuenca del Genil",
+   "desde": "2026-12-19T17:00:00+00:00",
+   "hasta": "2026-12-19T22:59:59+00:00",
+   "lat": 37.168708,
+   "lon": -3.6890695
   },
   {
    "id": "meteo-Depresión central de Lleida-viento-2026-12-20",
