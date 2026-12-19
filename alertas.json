@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T01:20:19.925692+00:00",
- "total": 174,
+ "generado": "2026-12-19T01:50:29.844985+00:00",
+ "total": 175,
  "alertas": [
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-19",
@@ -1417,6 +1417,18 @@
    "hasta": "2026-12-20T04:59:59+00:00",
    "lat": 43.1429735,
    "lon": -4.655646
+  },
+  {
+   "id": "meteo-Llanada alavesa-viento-2026-12-19",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Llanada alavesa",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Llanada alavesa",
+   "desde": "2026-12-19T01:00:00+00:00",
+   "hasta": "2026-12-19T05:59:59+00:00",
+   "lat": 40.5149665,
+   "lon": -4.4581724
   },
   {
    "id": "meteo-Melilla-viento-2026-12-19",
