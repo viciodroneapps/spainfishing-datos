@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-19T20:32:30.024798+00:00",
- "total": 162,
+ "generado": "2026-12-19T21:02:49.786023+00:00",
+ "total": 160,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -315,18 +315,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Campo de Cartagena y Mazarrón-costero-2026-12-18",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Campo de Cartagena y Mazarrón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Campo de Cartagena y Mazarrón",
-   "desde": "2026-12-18T10:00:00+00:00",
-   "hasta": "2026-12-19T20:59:59+00:00",
-   "lat": 37.6282494,
-   "lon": -1.038098
-  },
-  {
    "id": "meteo-Costa - Ceuta-costero-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -635,18 +623,6 @@
    "zona": "Costa - Sur de Mallorca",
    "desde": "2026-12-19T10:00:00+00:00",
    "hasta": "2026-12-20T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Valle del Guadalentín, Lorca y Águilas-costero-2026-12-18",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Valle del Guadalentín, Lorca y Águilas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Valle del Guadalentín, Lorca y Águilas",
-   "desde": "2026-12-18T10:00:00+00:00",
-   "hasta": "2026-12-19T20:59:59+00:00",
    "lat": null,
    "lon": null
   },
