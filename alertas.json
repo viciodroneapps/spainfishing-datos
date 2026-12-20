@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T19:47:10.308093+00:00",
- "total": 102,
+ "generado": "2026-12-20T20:17:29.963616+00:00",
+ "total": 100,
  "alertas": [
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-20",
@@ -1201,30 +1201,6 @@
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 37.3788641,
    "lon": -2.1347686
-  },
-  {
-   "id": "meteo-Valle del Guadalentín, Lorca y Águilas-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle del Guadalentín, Lorca y Águilas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Guadalentín, Lorca y Águilas",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T19:59:59+00:00",
-   "lat": 37.6278508,
-   "lon": -1.6732707
-  },
-  {
-   "id": "meteo-Vertiente cantábrica de Navarra-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Vertiente cantábrica de Navarra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vertiente cantábrica de Navarra",
-   "desde": "2026-12-20T05:00:00+00:00",
-   "hasta": "2026-12-20T19:59:59+00:00",
-   "lat": 43.3997214,
-   "lon": -3.8222986
   }
  ]
 }
