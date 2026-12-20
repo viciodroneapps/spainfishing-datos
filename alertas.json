@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T14:43:59.962457+00:00",
- "total": 127,
+ "generado": "2026-12-20T15:14:20.063598+00:00",
+ "total": 126,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -35,30 +35,6 @@
    "zona": "Costa - Litoral cántabro",
    "desde": "2026-12-20T19:00:00+00:00",
    "hasta": "2026-12-21T07:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
-   "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-20T10:00:00+00:00",
-   "hasta": "2026-12-20T14:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel extreme).",
-   "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-20T10:00:00+00:00",
-   "hasta": "2026-12-20T14:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -325,6 +301,30 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
+  },
+  {
+   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral occidental asturiano",
+   "desde": "2026-12-21T05:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral oriental asturiano",
+   "desde": "2026-12-21T05:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Litoral sur de Alicante-costero-2026-12-19",
@@ -769,18 +769,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
-  },
-  {
-   "id": "meteo-Cuenca del Genil-nieve-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Cuenca del Genil",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cuenca del Genil",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T14:59:59+00:00",
-   "lat": 37.168708,
-   "lon": -3.6890695
   },
   {
    "id": "meteo-Ibérica de Burgos-nieve-2026-12-19",
