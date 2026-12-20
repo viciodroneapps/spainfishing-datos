@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-19T23:34:30.018687+00:00",
- "total": 143,
+ "generado": "2026-12-20T00:04:39.916881+00:00",
+ "total": 145,
  "alertas": [
+  {
+   "id": "caudal-AN530-2026122000",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en ARETA",
+   "detalle": "De 0.29 a 0.62 m³/s (+113 %) en la estación ARETA EN MURILLO BERROYA.",
+   "zona": "Navarra",
+   "lat": 42.71253,
+   "lon": -1.26127,
+   "desde": "2026-12-20T00:04:38.671041+00:00",
+   "hasta": "2026-12-20T12:04:38.671124+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
    "tipo": "meteo",
@@ -145,6 +157,18 @@
    "hasta": "2026-12-21T04:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
+  },
+  {
+   "id": "caudal-AN951-2026122000",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en URUMEA",
+   "detalle": "De 0.55 a 0.95 m³/s (+72 %) en la estación URUMEA EN GOIZUETA.",
+   "zona": "Navarra",
+   "lat": 43.1711,
+   "lon": -1.86495,
+   "desde": "2026-12-20T00:04:38.671361+00:00",
+   "hasta": "2026-12-20T12:04:38.671377+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
