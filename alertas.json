@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T16:45:10.028853+00:00",
- "total": 126,
+ "generado": "2026-12-20T17:15:30.086405+00:00",
+ "total": 107,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -639,18 +639,6 @@
    "lon": -4.158401
   },
   {
-   "id": "meteo-Litoral occidental asturiano-lluvia-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral occidental asturiano",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 36.6205507,
-   "lon": -4.5126664
-  },
-  {
    "id": "meteo-Litoral oriental asturiano-lluvia-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -699,18 +687,6 @@
    "lon": 0.4202897
   },
   {
-   "id": "meteo-Suroccidental asturiana-lluvia-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Suroccidental asturiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Suroccidental asturiana",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 43.5835393,
-   "lon": -5.9334882
-  },
-  {
    "id": "meteo-Vertiente cantábrica de Navarra-lluvia-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -721,18 +697,6 @@
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 43.3997214,
    "lon": -3.8222986
-  },
-  {
-   "id": "meteo-Cazorla y Segura-nieve-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Cazorla y Segura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cazorla y Segura",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Cordillera Cantábrica de León-nieve-2026-12-20",
@@ -831,66 +795,6 @@
    "lon": 0.4202897
   },
   {
-   "id": "meteo-Sanabria-nieve-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Sanabria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sanabria",
-   "desde": "2026-12-20T08:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Sierra de Madrid-nieve-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Sierra de Madrid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra de Madrid",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 40.8137532,
-   "lon": -3.7667236
-  },
-  {
-   "id": "meteo-Sistema Central de Segovia-nieve-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Sistema Central de Segovia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Segovia",
-   "desde": "2026-12-20T08:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Alcaraz y Segura-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Alcaraz y Segura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Alcaraz y Segura",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 38.3929964,
-   "lon": -0.4827308
-  },
-  {
-   "id": "meteo-Altiplano de Murcia-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Altiplano de Murcia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Altiplano de Murcia",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Bajo Aragón de Teruel-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -987,18 +891,6 @@
    "lon": -4.7113905
   },
   {
-   "id": "meteo-Hellín y Almansa-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Hellín y Almansa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Hellín y Almansa",
-   "desde": "2026-12-20T08:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 38.5623855,
-   "lon": -1.5980952
-  },
-  {
    "id": "meteo-Ibiza y Formentera-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1081,54 +973,6 @@
    "hasta": "2026-12-21T16:59:59+00:00",
    "lat": 39.9713787,
    "lon": 0.0208627
-  },
-  {
-   "id": "meteo-Interior norte de Valencia-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior norte de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior norte de Valencia",
-   "desde": "2026-12-20T02:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 39.4719265,
-   "lon": -0.3696245
-  },
-  {
-   "id": "meteo-Interior sur de Castellón-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior sur de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior sur de Castellón",
-   "desde": "2026-12-20T02:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Interior sur de Valencia-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior sur de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior sur de Valencia",
-   "desde": "2026-12-20T02:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 39.4719265,
-   "lon": -0.3696245
-  },
-  {
-   "id": "meteo-La Mancha albaceteña-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en La Mancha albaceteña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Mancha albaceteña",
-   "desde": "2026-12-20T08:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 39.0291334,
-   "lon": -1.8901905
   },
   {
    "id": "meteo-Levante almeriense-viento-2026-12-19",
@@ -1215,30 +1059,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Nevada y Alpujarras-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Nevada y Alpujarras",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Nevada y Alpujarras",
-   "desde": "2026-12-20T07:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Noroeste de Murcia-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Noroeste de Murcia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de Murcia",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 38.1046979,
-   "lon": -1.861118
-  },
-  {
    "id": "meteo-Norte de Burgos-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1249,18 +1069,6 @@
    "hasta": "2026-12-20T18:59:59+00:00",
    "lat": 42.3407344,
    "lon": -3.7045635
-  },
-  {
-   "id": "meteo-Norte de Cáceres-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Norte de Cáceres",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte de Cáceres",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 40.2287393,
-   "lon": -5.9890432
   },
   {
    "id": "meteo-Norte y nordeste de Mallorca-viento-2026-12-20",
@@ -1383,18 +1191,6 @@
    "lon": -1.221153
   },
   {
-   "id": "meteo-Serranía de Guadalajara-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Serranía de Guadalajara",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Serranía de Guadalajara",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Sierra Tramontana-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1443,18 +1239,6 @@
    "lon": -3.7752099
   },
   {
-   "id": "meteo-Sur de Ávila-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur de Ávila",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Ávila",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Valle de Arán-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1489,18 +1273,6 @@
    "hasta": "2026-12-20T19:59:59+00:00",
    "lat": 37.6278508,
    "lon": -1.6732707
-  },
-  {
-   "id": "meteo-Vega del Segura-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Vega del Segura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vega del Segura",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T16:59:59+00:00",
-   "lat": 38.0899985,
-   "lon": -0.65381
   },
   {
    "id": "meteo-Vertiente cantábrica de Navarra-viento-2026-12-20",
