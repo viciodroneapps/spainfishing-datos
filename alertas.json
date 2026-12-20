@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-20T17:45:49.964521+00:00",
+ "generado": "2026-12-20T18:16:10.100698+00:00",
  "total": 108,
  "alertas": [
-  {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Ampurdán",
-   "desde": "2026-12-20T23:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-20",
    "tipo": "meteo",
@@ -35,6 +23,18 @@
    "zona": "Costa - Litoral cántabro",
    "desde": "2026-12-20T19:00:00+00:00",
    "hasta": "2026-12-21T07:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Litoral oriental asturiano",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T04:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -75,6 +75,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Litoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Litoral sur de Tarragona",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T06:59:59+00:00",
+   "lat": 41.0648726,
+   "lon": 1.078918
+  },
+  {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -85,6 +97,18 @@
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 42.6401242,
    "lon": -7.6662939
+  },
+  {
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Ampurdán",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Axarquía-costero-2026-12-21",
@@ -277,30 +301,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
-  },
-  {
-   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-21T05:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-21T05:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Litoral sur de Alicante-costero-2026-12-19",
@@ -615,18 +615,6 @@
    "lon": -4.158401
   },
   {
-   "id": "meteo-Litoral oriental asturiano-lluvia-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral oriental asturiano",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
-   "lat": 41.549541,
-   "lon": 2.3310441
-  },
-  {
    "id": "meteo-Liébana-lluvia-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -885,8 +873,8 @@
    "titulo": "💨 Viento en Gúdar y Maestrazgo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gúdar y Maestrazgo",
-   "desde": "2026-12-20T10:00:00+00:00",
-   "hasta": "2026-12-21T04:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T06:59:59+00:00",
    "lat": 41.6686078,
    "lon": -4.7113905
   },
@@ -945,8 +933,8 @@
    "titulo": "💨 Viento en Interior de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior de Alicante",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T23:00:00+00:00",
+   "hasta": "2026-12-21T06:59:59+00:00",
    "lat": 39.3419025,
    "lon": -0.4289621
   },
@@ -969,7 +957,7 @@
    "titulo": "💨 Viento en Interior norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior norte de Castellón",
-   "desde": "2026-12-21T05:00:00+00:00",
+   "desde": "2026-12-21T07:00:00+00:00",
    "hasta": "2026-12-21T16:59:59+00:00",
    "lat": 39.9713787,
    "lon": 0.0208627
@@ -999,28 +987,40 @@
    "lon": -4.158401
   },
   {
+   "id": "meteo-Litoral norte de Alicante-viento-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral norte de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral norte de Alicante",
+   "desde": "2026-12-20T23:00:00+00:00",
+   "hasta": "2026-12-21T06:59:59+00:00",
+   "lat": 38.1094725,
+   "lon": -0.6505381
+  },
+  {
    "id": "meteo-Litoral norte de Castellón-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Castellón",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-21T04:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T06:59:59+00:00",
    "lat": 39.9868408,
    "lon": 0.0253423
   },
   {
-   "id": "meteo-Litoral occidental asturiano-viento-2026-12-21",
+   "id": "meteo-Litoral oriental asturiano-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "💨 Viento en Litoral occidental asturiano",
+   "titulo": "💨 Viento en Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral occidental asturiano",
+   "zona": "Litoral oriental asturiano",
    "desde": "2026-12-21T19:00:00+00:00",
    "hasta": "2026-12-21T22:59:59+00:00",
-   "lat": 36.6205507,
-   "lon": -4.5126664
+   "lat": 41.549541,
+   "lon": 2.3310441
   },
   {
    "id": "meteo-Litoral sur de Alicante-viento-2026-12-20",
@@ -1029,22 +1029,10 @@
    "titulo": "💨 Viento en Litoral sur de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Alicante",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T23:00:00+00:00",
+   "hasta": "2026-12-21T06:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
-  },
-  {
-   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral sur de Tarragona",
-   "desde": "2026-12-21T05:00:00+00:00",
-   "hasta": "2026-12-21T16:59:59+00:00",
-   "lat": 41.0648726,
-   "lon": 1.078918
   },
   {
    "id": "meteo-Melilla-viento-2026-12-20",
@@ -1065,7 +1053,19 @@
    "titulo": "💨 Viento en Nacimiento y Campo de Tabernas",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Nacimiento y Campo de Tabernas",
-   "desde": "2026-12-21T20:00:00+00:00",
+   "desde": "2026-12-21T17:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Nevada y Alpujarras-viento-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Nevada y Alpujarras",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Nevada y Alpujarras",
+   "desde": "2026-12-21T17:00:00+00:00",
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1101,8 +1101,8 @@
    "titulo": "💨 Viento en Pirineo de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Girona",
-   "desde": "2026-12-20T14:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T08:59:59+00:00",
    "lat": 42.2629678,
    "lon": 2.95868
   },
@@ -1113,8 +1113,8 @@
    "titulo": "💨 Viento en Pirineo de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Lleida",
-   "desde": "2026-12-20T14:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T08:59:59+00:00",
    "lat": 41.6036632,
    "lon": 0.6434464
   },
@@ -1125,8 +1125,8 @@
    "titulo": "💨 Viento en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-20T14:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T08:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
   },
@@ -1173,7 +1173,7 @@
    "titulo": "💨 Viento en Prelitoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-21T05:00:00+00:00",
+   "desde": "2026-12-21T07:00:00+00:00",
    "hasta": "2026-12-21T16:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
@@ -1215,14 +1215,14 @@
    "lon": -3.0413238
   },
   {
-   "id": "meteo-Sierra de Madrid-viento-2026-12-19",
+   "id": "meteo-Sierra de Madrid-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Sierra de Madrid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra de Madrid",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T01:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
   },
@@ -1257,8 +1257,8 @@
    "titulo": "💨 Viento en Valle de Arán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle de Arán",
-   "desde": "2026-12-20T14:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-20T17:00:00+00:00",
+   "hasta": "2026-12-21T08:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
   },
@@ -1269,7 +1269,7 @@
    "titulo": "💨 Viento en Valle del Almanzora y Los Vélez",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Almanzora y Los Vélez",
-   "desde": "2026-12-21T15:00:00+00:00",
+   "desde": "2026-12-21T17:00:00+00:00",
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 37.3788641,
    "lon": -2.1347686
