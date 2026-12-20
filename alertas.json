@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-20T07:09:09.967785+00:00",
+ "generado": "2026-12-20T07:39:30.029924+00:00",
  "total": 135,
  "alertas": [
+  {
+   "id": "caudal-251116-004-2026122007",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIERA AIGUA DE VALLS",
+   "detalle": "De 0.35 a 0.90 m³/s (+157 %) en la estación Guixers (Aigua de Valls).",
+   "zona": "Catalunya",
+   "lat": 42.13594,
+   "lon": 1.67311,
+   "desde": "2026-12-20T07:39:28.422665+00:00",
+   "hasta": "2026-12-20T19:39:28.422751+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
    "tipo": "meteo",
@@ -135,6 +147,18 @@
    "lon": 1.078918
   },
   {
+   "id": "meteo-Nacimiento y Campo de Tabernas-viento-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Nacimiento y Campo de Tabernas",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Nacimiento y Campo de Tabernas",
+   "desde": "2026-12-20T07:00:00+00:00",
+   "hasta": "2026-12-20T17:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "alta",
@@ -145,18 +169,6 @@
    "hasta": "2026-12-21T04:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
-  },
-  {
-   "id": "caudal-AN441-2026122007",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en ARGA",
-   "detalle": "De 7.13 a 12.26 m³/s (+71 %) en la estación ARGA EN ARAZURI.",
-   "zona": "Navarra",
-   "lat": 42.81445,
-   "lon": -1.72641,
-   "desde": "2026-12-20T07:09:08.729622+00:00",
-   "hasta": "2026-12-20T19:09:08.729723+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -1047,14 +1059,14 @@
    "lon": -4.8479957
   },
   {
-   "id": "meteo-Costa granadina-viento-2026-12-19",
+   "id": "meteo-Costa granadina-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Costa granadina",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa granadina",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T10:59:59+00:00",
+   "desde": "2026-12-20T07:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -1335,26 +1347,14 @@
    "lon": -4.5100396
   },
   {
-   "id": "meteo-Nacimiento y Campo de Tabernas-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Nacimiento y Campo de Tabernas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Nacimiento y Campo de Tabernas",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Nevada y Alpujarras-viento-2026-12-19",
+   "id": "meteo-Nevada y Alpujarras-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Nevada y Alpujarras",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Nevada y Alpujarras",
-   "desde": "2026-12-19T15:00:00+00:00",
-   "hasta": "2026-12-20T10:59:59+00:00",
+   "desde": "2026-12-20T07:00:00+00:00",
+   "hasta": "2026-12-20T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -1575,13 +1575,13 @@
    "lon": 0.478997
   },
   {
-   "id": "meteo-Valle del Almanzora y Los Vélez-viento-2026-12-19",
+   "id": "meteo-Valle del Almanzora y Los Vélez-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Valle del Almanzora y Los Vélez",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Almanzora y Los Vélez",
-   "desde": "2026-12-19T23:00:00+00:00",
+   "desde": "2026-12-20T18:00:00+00:00",
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 37.3788641,
    "lon": -2.1347686
