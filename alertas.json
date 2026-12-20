@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T22:18:49.987294+00:00",
+ "generado": "2026-12-20T22:49:00.124736+00:00",
  "total": 101,
  "alertas": [
   {
@@ -91,12 +91,12 @@
    "tipo": "caudal",
    "severidad": "media",
    "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 2.95 a 4.45 m³/s (+50 %) en la estación Roda de Ter (Ter).",
+   "detalle": "De 4.45 a 6.77 m³/s (+52 %) en la estación Roda de Ter (Ter).",
    "zona": "Catalunya",
    "lat": 41.98013,
    "lon": 2.30814,
-   "desde": "2026-12-20T22:18:48.501262+00:00",
-   "hasta": "2026-12-21T10:18:48.501337+00:00"
+   "desde": "2026-12-20T22:48:58.699294+00:00",
+   "hasta": "2026-12-21T10:48:58.699364+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
