@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T06:38:50.027187+00:00",
- "total": 136,
+ "generado": "2026-12-20T07:09:09.967785+00:00",
+ "total": 135,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -147,28 +147,16 @@
    "lon": -5.9862631
   },
   {
-   "id": "caudal-AN530-2026122006",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en ARETA",
-   "detalle": "De 1.08 a 1.80 m³/s (+66 %) en la estación ARETA EN MURILLO BERROYA.",
-   "zona": "Navarra",
-   "lat": 42.71253,
-   "lon": -1.26127,
-   "desde": "2026-12-20T06:38:48.763227+00:00",
-   "hasta": "2026-12-20T18:38:48.763310+00:00"
-  },
-  {
-   "id": "caudal-AN441-2026122006",
+   "id": "caudal-AN441-2026122007",
    "tipo": "caudal",
    "severidad": "media",
    "titulo": "Subida de caudal en ARGA",
-   "detalle": "De 4.63 a 7.13 m³/s (+53 %) en la estación ARGA EN ARAZURI.",
+   "detalle": "De 7.13 a 12.26 m³/s (+71 %) en la estación ARGA EN ARAZURI.",
    "zona": "Navarra",
    "lat": 42.81445,
    "lon": -1.72641,
-   "desde": "2026-12-20T06:38:48.763430+00:00",
-   "hasta": "2026-12-20T18:38:48.763447+00:00"
+   "desde": "2026-12-20T07:09:08.729622+00:00",
+   "hasta": "2026-12-20T19:09:08.729723+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
