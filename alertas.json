@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T13:43:19.966476+00:00",
- "total": 131,
+ "generado": "2026-12-20T14:13:29.909505+00:00",
+ "total": 127,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -267,18 +267,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Levante almeriense-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Levante almeriense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Levante almeriense",
-   "desde": "2026-12-19T08:00:00+00:00",
-   "hasta": "2026-12-20T13:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -337,18 +325,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
-  },
-  {
-   "id": "meteo-Costa - Litoral norte de Valencia-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral norte de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral norte de Valencia",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T13:59:59+00:00",
-   "lat": 40.5169928,
-   "lon": 0.5047937
   },
   {
    "id": "meteo-Costa - Litoral sur de Alicante-costero-2026-12-19",
@@ -615,28 +591,16 @@
    "lon": -4.8479957
   },
   {
-   "id": "meteo-Cordillera y Picos de Europa-lluvia-2026-12-20",
+   "id": "meteo-Cordillera y Picos de Europa-lluvia-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Cordillera y Picos de Europa",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera y Picos de Europa",
-   "desde": "2026-12-20T02:00:00+00:00",
-   "hasta": "2026-12-20T13:59:59+00:00",
+   "desde": "2026-12-19T23:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
-  },
-  {
-   "id": "meteo-Cuenca del Nervión-lluvia-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Cuenca del Nervión",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cuenca del Nervión",
-   "desde": "2026-12-20T02:00:00+00:00",
-   "hasta": "2026-12-20T13:59:59+00:00",
-   "lat": 42.9389175,
-   "lon": -2.9809318
   },
   {
    "id": "meteo-Gipuzkoa interior-lluvia-2026-12-20",
@@ -687,14 +651,14 @@
    "lon": -4.5126664
   },
   {
-   "id": "meteo-Litoral oriental asturiano-lluvia-2026-12-20",
+   "id": "meteo-Litoral oriental asturiano-lluvia-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral oriental asturiano",
-   "desde": "2026-12-20T02:00:00+00:00",
-   "hasta": "2026-12-20T13:59:59+00:00",
+   "desde": "2026-12-19T23:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.549541,
    "lon": 2.3310441
   },
@@ -949,18 +913,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 40.8659417,
    "lon": -0.0990654
-  },
-  {
-   "id": "meteo-Centro y valle de Villaverde-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Centro y valle de Villaverde",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro y valle de Villaverde",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T13:59:59+00:00",
-   "lat": 43.2445841,
-   "lon": -3.2608562
   },
   {
    "id": "meteo-Cordillera Cantábrica de Burgos-viento-2026-12-20",
