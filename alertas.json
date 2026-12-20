@@ -1,7 +1,31 @@
 {
- "generado": "2026-12-20T23:19:19.838279+00:00",
- "total": 93,
+ "generado": "2026-12-20T23:49:29.900367+00:00",
+ "total": 95,
  "alertas": [
+  {
+   "id": "caudal-AN313-2026122023",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en EGA",
+   "detalle": "De 1.44 a 15.43 m³/s (+971 %) en la estación EGA EN ANCIN.",
+   "zona": "Navarra",
+   "lat": 42.66198,
+   "lon": -2.21126,
+   "desde": "2026-12-20T23:49:28.768353+00:00",
+   "hasta": "2026-12-21T11:49:28.768456+00:00"
+  },
+  {
+   "id": "caudal-AN533-2026122023",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en URROBI",
+   "detalle": "De 1.53 a 11.29 m³/s (+637 %) en la estación URROBI EN ESPINAL.",
+   "zona": "Navarra",
+   "lat": 42.96776,
+   "lon": -1.35406,
+   "desde": "2026-12-20T23:49:28.768730+00:00",
+   "hasta": "2026-12-21T11:49:28.768750+00:00"
+  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
    "tipo": "meteo",
