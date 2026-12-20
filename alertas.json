@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T13:12:59.903089+00:00",
+ "generado": "2026-12-20T13:43:19.966476+00:00",
  "total": 131,
  "alertas": [
   {
@@ -109,6 +109,18 @@
    "hasta": "2026-12-20T19:59:59+00:00",
    "lat": 43.238482,
    "lon": -2.8516316
+  },
+  {
+   "id": "meteo-Litoral norte de Tarragona-viento-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Litoral norte de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Litoral norte de Tarragona",
+   "desde": "2026-12-20T13:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
@@ -1213,18 +1225,6 @@
    "hasta": "2026-12-21T04:59:59+00:00",
    "lat": 39.9868408,
    "lon": 0.0253423
-  },
-  {
-   "id": "meteo-Litoral norte de Tarragona-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral norte de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral norte de Tarragona",
-   "desde": "2026-12-20T07:00:00+00:00",
-   "hasta": "2026-12-20T22:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Litoral sur de Alicante-viento-2026-12-20",
