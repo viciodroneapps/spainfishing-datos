@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T18:46:30.018646+00:00",
- "total": 108,
+ "generado": "2026-12-20T19:16:49.974315+00:00",
+ "total": 102,
  "alertas": [
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-20",
@@ -301,6 +301,18 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
+  },
+  {
+   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral occidental asturiano",
+   "desde": "2026-12-21T05:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Litoral sur de Alicante-costero-2026-12-19",
@@ -753,7 +765,7 @@
    "titulo": "🌨️ Nieve en Pirineo navarro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo navarro",
-   "desde": "2026-12-20T23:00:00+00:00",
+   "desde": "2026-12-20T18:00:00+00:00",
    "hasta": "2026-12-21T10:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
@@ -793,30 +805,6 @@
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 43.238482,
    "lon": -2.8516316
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Burgos-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera Cantábrica de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Burgos",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": 43.2000527,
-   "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Palencia-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera Cantábrica de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Palencia",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa granadina-viento-2026-12-21",
@@ -889,42 +877,6 @@
    "hasta": "2026-12-21T03:59:59+00:00",
    "lat": 38.9124347,
    "lon": 1.4352466
-  },
-  {
-   "id": "meteo-Ibérica de Burgos-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibérica de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica de Burgos",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Ibérica de Soria-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibérica de Soria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica de Soria",
-   "desde": "2026-12-20T09:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Ibérica riojana-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibérica riojana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica riojana",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": 43.3449418,
-   "lon": -3.8501864
   },
   {
    "id": "meteo-Interior de Alicante-viento-2026-12-20",
@@ -1071,18 +1023,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Norte de Burgos-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Norte de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte de Burgos",
-   "desde": "2026-12-20T11:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": 42.3407344,
-   "lon": -3.7045635
-  },
-  {
    "id": "meteo-Norte y nordeste de Mallorca-viento-2026-12-20",
    "tipo": "meteo",
    "severidad": "media",
@@ -1177,18 +1117,6 @@
    "hasta": "2026-12-21T16:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
-  },
-  {
-   "id": "meteo-Ribera del Ebro de La Rioja-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ribera del Ebro de La Rioja",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ribera del Ebro de La Rioja",
-   "desde": "2026-12-20T11:00:00+00:00",
-   "hasta": "2026-12-20T18:59:59+00:00",
-   "lat": 41.8012866,
-   "lon": -1.221153
   },
   {
    "id": "meteo-Ribera del Ebro de Zaragoza-viento-2026-12-20",
