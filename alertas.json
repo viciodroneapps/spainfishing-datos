@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-20T05:07:50.024395+00:00",
- "total": 136,
+ "generado": "2026-12-20T05:38:09.900614+00:00",
+ "total": 135,
  "alertas": [
+  {
+   "id": "caudal-080615-009-2026122005",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 0.62 a 1.46 m³/s (+135 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-20T05:38:08.425125+00:00",
+   "hasta": "2026-12-20T17:38:08.425210+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
    "tipo": "meteo",
@@ -145,30 +157,6 @@
    "hasta": "2026-12-21T04:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
-  },
-  {
-   "id": "caudal-AN441-2026122005",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en ARGA",
-   "detalle": "De 2.92 a 4.64 m³/s (+58 %) en la estación ARGA EN ARAZURI.",
-   "zona": "Navarra",
-   "lat": 42.81445,
-   "lon": -1.72641,
-   "desde": "2026-12-20T05:07:48.776863+00:00",
-   "hasta": "2026-12-20T17:07:48.776945+00:00"
-  },
-  {
-   "id": "caudal-AN951-2026122005",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en URUMEA",
-   "detalle": "De 0.89 a 1.36 m³/s (+52 %) en la estación URUMEA EN GOIZUETA.",
-   "zona": "Navarra",
-   "lat": 43.1711,
-   "lon": -1.86495,
-   "desde": "2026-12-20T05:07:48.777178+00:00",
-   "hasta": "2026-12-20T17:07:48.777194+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
