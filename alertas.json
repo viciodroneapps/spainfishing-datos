@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T08:40:10.022558+00:00",
- "total": 137,
+ "generado": "2026-12-20T09:10:30.063791+00:00",
+ "total": 136,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -83,18 +83,6 @@
    "zona": "Costa - Oeste de A Coruña",
    "desde": "2026-12-20T07:00:00+00:00",
    "hasta": "2026-12-20T14:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Poniente y Almería Capital",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T08:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -195,28 +183,16 @@
    "lon": -5.9862631
   },
   {
-   "id": "caudal-AN 4311-2026122008",
+   "id": "caudal-AN 4311-2026122009",
    "tipo": "caudal",
    "severidad": "media",
    "titulo": "Subida de caudal en BASABURUA",
-   "detalle": "De 1.42 a 2.32 m³/s (+63 %) en la estación BASABURUA EN UDABE.",
+   "detalle": "De 2.32 a 4.00 m³/s (+72 %) en la estación BASABURUA EN UDABE.",
    "zona": "Navarra",
    "lat": 42.96639,
    "lon": -1.81687,
-   "desde": "2026-12-20T08:40:08.736259+00:00",
-   "hasta": "2026-12-20T20:40:08.736343+00:00"
-  },
-  {
-   "id": "caudal-AN944-2026122008",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en BAZTAN",
-   "detalle": "De 0.59 a 0.90 m³/s (+52 %) en la estación BAZTAN EN ERRATZU.",
-   "zona": "Navarra",
-   "lat": 43.18028,
-   "lon": -1.45706,
-   "desde": "2026-12-20T08:40:08.736459+00:00",
-   "hasta": "2026-12-20T20:40:08.736475+00:00"
+   "desde": "2026-12-20T09:10:28.783608+00:00",
+   "hasta": "2026-12-20T21:10:28.783777+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -565,6 +541,18 @@
    "hasta": "2026-12-21T06:59:59+00:00",
    "lat": 36.7558198,
    "lon": -4.4442659
+  },
+  {
+   "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-20",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Poniente y Almería Capital",
+   "desde": "2026-12-20T09:00:00+00:00",
+   "hasta": "2026-12-20T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-20",
