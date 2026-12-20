@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T04:37:30.047211+00:00",
- "total": 143,
+ "generado": "2026-12-20T05:07:50.024395+00:00",
+ "total": 136,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-20",
@@ -145,6 +145,30 @@
    "hasta": "2026-12-21T04:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
+  },
+  {
+   "id": "caudal-AN441-2026122005",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en ARGA",
+   "detalle": "De 2.92 a 4.64 m³/s (+58 %) en la estación ARGA EN ARAZURI.",
+   "zona": "Navarra",
+   "lat": 42.81445,
+   "lon": -1.72641,
+   "desde": "2026-12-20T05:07:48.776863+00:00",
+   "hasta": "2026-12-20T17:07:48.776945+00:00"
+  },
+  {
+   "id": "caudal-AN951-2026122005",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en URUMEA",
+   "detalle": "De 0.89 a 1.36 m³/s (+52 %) en la estación URUMEA EN GOIZUETA.",
+   "zona": "Navarra",
+   "lat": 43.1711,
+   "lon": -1.86495,
+   "desde": "2026-12-20T05:07:48.777178+00:00",
+   "hasta": "2026-12-20T17:07:48.777194+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-20",
@@ -1011,18 +1035,6 @@
    "lon": -0.0990654
   },
   {
-   "id": "meteo-Centro de Lugo-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Centro de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Lugo",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 43.012483,
-   "lon": -7.5693139
-  },
-  {
    "id": "meteo-Centro y valle de Villaverde-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1045,30 +1057,6 @@
    "hasta": "2026-12-20T18:59:59+00:00",
    "lat": 43.2000527,
    "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de León-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera Cantábrica de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de León",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 43.2000527,
-   "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Palencia-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera Cantábrica de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Palencia",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa granadina-viento-2026-12-19",
@@ -1189,30 +1177,6 @@
    "hasta": "2026-12-20T18:59:59+00:00",
    "lat": 43.3449418,
    "lon": -3.8501864
-  },
-  {
-   "id": "meteo-Ibérica zaragozana-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibérica zaragozana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica zaragozana",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 43.3449418,
-   "lon": -3.8501864
-  },
-  {
-   "id": "meteo-Interior de A Coruña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de A Coruña",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 43.367321,
-   "lon": -8.421372
   },
   {
    "id": "meteo-Interior de Alicante-viento-2026-12-20",
@@ -1383,18 +1347,6 @@
    "lon": -4.5100396
   },
   {
-   "id": "meteo-Montaña de Lugo-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Montaña de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Montaña de Lugo",
-   "desde": "2026-12-19T09:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 42.8795994,
-   "lon": -7.1418786
-  },
-  {
    "id": "meteo-Nacimiento y Campo de Tabernas-viento-2026-12-19",
    "tipo": "meteo",
    "severidad": "media",
@@ -1417,18 +1369,6 @@
    "hasta": "2026-12-20T10:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Noroeste de A Coruña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de A Coruña",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 42.8477831,
-   "lon": -8.905227
   },
   {
    "id": "meteo-Noroeste de Murcia-viento-2026-12-19",
@@ -1477,18 +1417,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 39.7667887,
    "lon": 3.1519194
-  },
-  {
-   "id": "meteo-Oeste de A Coruña-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Oeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Oeste de A Coruña",
-   "desde": "2026-12-19T23:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": 40.3708542,
-   "lon": -3.539764
   },
   {
    "id": "meteo-Pirineo de Girona-viento-2026-12-20",
@@ -1573,18 +1501,6 @@
    "hasta": "2026-12-20T22:59:59+00:00",
    "lat": 41.8012866,
    "lon": -1.221153
-  },
-  {
-   "id": "meteo-Sanabria-viento-2026-12-19",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sanabria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sanabria",
-   "desde": "2026-12-19T10:00:00+00:00",
-   "hasta": "2026-12-20T04:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Serranía de Guadalajara-viento-2026-12-19",
