@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-20T21:48:30.103565+00:00",
+ "generado": "2026-12-20T22:18:49.987294+00:00",
  "total": 101,
  "alertas": [
-  {
-   "id": "caudal-081167-001-2026122021",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 2.19 a 5.13 m³/s (+134 %) en la estación Masies de Roda (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.98436,
-   "lon": 2.28952,
-   "desde": "2026-12-20T21:48:28.465695+00:00",
-   "hasta": "2026-12-21T09:48:28.465775+00:00"
-  },
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-20",
    "tipo": "meteo",
@@ -97,6 +85,18 @@
    "hasta": "2026-12-21T06:59:59+00:00",
    "lat": 41.0648726,
    "lon": 1.078918
+  },
+  {
+   "id": "caudal-081831-003-2026122022",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 2.95 a 4.45 m³/s (+50 %) en la estación Roda de Ter (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.98013,
+   "lon": 2.30814,
+   "desde": "2026-12-20T22:18:48.501262+00:00",
+   "hasta": "2026-12-21T10:18:48.501337+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
