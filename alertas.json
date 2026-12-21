@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-21T09:56:02.080673+00:00",
- "total": 81,
+ "generado": "2026-12-21T10:26:19.813611+00:00",
+ "total": 80,
  "alertas": [
-  {
-   "id": "caudal-080581-002-2026122109",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU FOIX",
-   "detalle": "De 0.55 a 4.11 m³/s (+647 %) en la estación Q sortida Embassament de Foix (Foix).",
-   "zona": "Catalunya",
-   "lat": 41.25362,
-   "lon": 1.65103,
-   "desde": "2026-12-21T09:56:00.758592+00:00",
-   "hasta": "2026-12-21T21:56:00.758670+00:00"
-  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
    "tipo": "meteo",
@@ -147,26 +135,26 @@
    "lon": -3.4632159
   },
   {
-   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-22",
+   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Este, sur y oeste de Gran Canaria",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Este, sur y oeste de Gran Canaria",
-   "desde": "2026-12-22T00:00:00+00:00",
-   "hasta": "2026-12-22T08:59:59+00:00",
+   "desde": "2026-12-21T10:00:00+00:00",
+   "hasta": "2026-12-21T11:59:59+00:00",
    "lat": null,
    "lon": null
   },
   {
-   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-22",
+   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Este, sur y oeste de Tenerife",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Este, sur y oeste de Tenerife",
-   "desde": "2026-12-22T00:00:00+00:00",
-   "hasta": "2026-12-22T08:59:59+00:00",
+   "desde": "2026-12-21T15:00:00+00:00",
+   "hasta": "2026-12-22T11:59:59+00:00",
    "lat": 28.4595135,
    "lon": -16.2782677
   },
