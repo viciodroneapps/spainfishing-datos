@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T16:46:37.900327+00:00",
- "total": 106,
+ "generado": "2026-12-21T17:17:07.941201+00:00",
+ "total": 107,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -601,6 +601,18 @@
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Cordillera y Picos de Europa-nieve-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌨️ Nieve en Cordillera y Picos de Europa",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cordillera y Picos de Europa",
+   "desde": "2026-12-21T23:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
+   "lat": 43.1955559,
+   "lon": -4.8527288
   },
   {
    "id": "meteo-Gúdar y Maestrazgo-nieve-2026-12-22",
