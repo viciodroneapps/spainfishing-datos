@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-21T02:51:29.870625+00:00",
- "total": 92,
+ "generado": "2026-12-21T03:21:49.860642+00:00",
+ "total": 93,
  "alertas": [
+  {
+   "id": "caudal-AN540-2026122103",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en CIDACOS",
+   "detalle": "De 0.67 a 1.59 m³/s (+137 %) en la estación CIDACOS EN OLITE.",
+   "zona": "Navarra",
+   "lat": 42.48331,
+   "lon": -1.64074,
+   "desde": "2026-12-21T03:21:48.723094+00:00",
+   "hasta": "2026-12-21T15:21:48.723177+00:00"
+  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
    "tipo": "meteo",
