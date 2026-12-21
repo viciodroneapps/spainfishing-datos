@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T03:52:09.838728+00:00",
- "total": 92,
+ "generado": "2026-12-21T04:22:29.815431+00:00",
+ "total": 89,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -795,18 +795,6 @@
    "lon": -0.4289621
   },
   {
-   "id": "meteo-Interior de Mallorca-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Mallorca",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T03:59:59+00:00",
-   "lat": 39.5707476,
-   "lon": 2.6446984
-  },
-  {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -1035,18 +1023,6 @@
    "lon": -1.221153
   },
   {
-   "id": "meteo-Sierra Tramontana-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sierra Tramontana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra Tramontana",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T03:59:59+00:00",
-   "lat": 41.9370583,
-   "lon": -3.0413238
-  },
-  {
    "id": "meteo-Sierra de Madrid-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -1069,18 +1045,6 @@
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
-  },
-  {
-   "id": "meteo-Sur de Mallorca-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Mallorca",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T03:59:59+00:00",
-   "lat": 40.3319092,
-   "lon": -3.7752099
   },
   {
    "id": "meteo-Valle de Arán-viento-2026-12-20",
