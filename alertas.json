@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T04:52:49.902031+00:00",
- "total": 89,
+ "generado": "2026-12-21T05:23:09.962123+00:00",
+ "total": 88,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -25,18 +25,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 36.5466993,
    "lon": -4.6304506
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T04:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Menorca-costero-2026-12-22",
@@ -267,18 +255,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Litoral de Barcelona-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral de Barcelona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral de Barcelona",
-   "desde": "2026-12-20T10:00:00+00:00",
-   "hasta": "2026-12-21T04:59:59+00:00",
-   "lat": 41.4470128,
-   "lon": 2.2029328
-  },
-  {
    "id": "meteo-Costa - Litoral norte de Alicante-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -309,6 +285,18 @@
    "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral occidental asturiano",
+   "desde": "2026-12-21T05:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral oriental asturiano",
    "desde": "2026-12-21T05:00:00+00:00",
    "hasta": "2026-12-21T22:59:59+00:00",
    "lat": null,
