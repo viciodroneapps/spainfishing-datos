@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T08:55:19.873531+00:00",
- "total": 83,
+ "generado": "2026-12-21T09:25:29.834417+00:00",
+ "total": 80,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -219,14 +219,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Litoral norte de Castellón-costero-2026-12-20",
+   "id": "meteo-Costa - Litoral norte de Castellón-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Litoral norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Castellón",
-   "desde": "2026-12-20T19:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
+   "desde": "2026-12-22T10:00:00+00:00",
+   "hasta": "2026-12-22T20:59:59+00:00",
    "lat": 40.5169928,
    "lon": 0.5047937
   },
@@ -303,18 +303,6 @@
    "lon": -4.4132088
   },
   {
-   "id": "meteo-Costa - Miño de Pontevedra-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Miño de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Miño de Pontevedra",
-   "desde": "2026-12-21T02:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
-   "lat": 41.9326018,
-   "lon": -8.8057455
-  },
-  {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -363,18 +351,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Rias Baixas-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Rias Baixas",
-   "desde": "2026-12-21T02:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
-   "lat": 42.2016466,
-   "lon": -8.2817906
-  },
-  {
    "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -397,18 +373,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Suroeste de A Coruña-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Suroeste de A Coruña",
-   "desde": "2026-12-21T02:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
-   "lat": 43.3145384,
-   "lon": -8.2492666
   },
   {
    "id": "meteo-Bizkaia interior-lluvia-2026-12-21",
@@ -891,38 +855,38 @@
    "lon": 3.1519194
   },
   {
-   "id": "meteo-Pirineo de Girona-viento-2026-12-20",
+   "id": "meteo-Pirineo de Girona-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Pirineo de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Girona",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.2629678,
    "lon": 2.95868
   },
   {
-   "id": "meteo-Pirineo de Lleida-viento-2026-12-20",
+   "id": "meteo-Pirineo de Lleida-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Pirineo de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Lleida",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 41.6036632,
    "lon": 0.6434464
   },
   {
-   "id": "meteo-Pirineo oscense-viento-2026-12-20",
+   "id": "meteo-Pirineo oscense-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
   },
@@ -975,14 +939,14 @@
    "lon": 0.4266166
   },
   {
-   "id": "meteo-Valle de Arán-viento-2026-12-20",
+   "id": "meteo-Valle de Arán-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Valle de Arán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle de Arán",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T08:59:59+00:00",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
   },
