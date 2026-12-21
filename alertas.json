@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T07:54:49.870883+00:00",
- "total": 85,
+ "generado": "2026-12-21T08:25:09.887640+00:00",
+ "total": 83,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -133,18 +133,6 @@
    "hasta": "2026-12-22T20:59:59+00:00",
    "lat": 36.7959252,
    "lon": -3.4632159
-  },
-  {
-   "id": "meteo-Costa - El Hierro-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - El Hierro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - El Hierro",
-   "desde": "2026-12-20T15:00:00+00:00",
-   "hasta": "2026-12-21T07:59:59+00:00",
-   "lat": 36.5142955,
-   "lon": -4.9964625
   },
   {
    "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-22",
@@ -351,18 +339,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Norte de Tenerife-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Norte de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Norte de Tenerife",
-   "desde": "2026-12-21T00:00:00+00:00",
-   "hasta": "2026-12-21T07:59:59+00:00",
-   "lat": 28.4556537,
-   "lon": -16.2683879
-  },
-  {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -435,18 +411,6 @@
    "lon": -8.2492666
   },
   {
-   "id": "meteo-Costa - Área metropolitana de Tenerife-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Área metropolitana de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Área metropolitana de Tenerife",
-   "desde": "2026-12-21T00:00:00+00:00",
-   "hasta": "2026-12-21T07:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Bizkaia interior-lluvia-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -501,8 +465,8 @@
    "titulo": "🌧️ Lluvia en Cordillera y Picos de Europa",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera y Picos de Europa",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
+   "desde": "2026-12-21T19:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
   },
@@ -537,8 +501,8 @@
    "titulo": "🌧️ Lluvia en Liébana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Liébana",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
+   "desde": "2026-12-21T19:00:00+00:00",
+   "hasta": "2026-12-21T22:59:59+00:00",
    "lat": 43.1429735,
    "lon": -4.655646
   },
@@ -625,6 +589,18 @@
    "hasta": "2026-12-21T10:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
+  },
+  {
+   "id": "meteo-Sierra de Madrid-nieve-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌨️ Nieve en Sierra de Madrid",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierra de Madrid",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-21T13:59:59+00:00",
+   "lat": 40.8137532,
+   "lon": -3.7667236
   },
   {
    "id": "meteo-Alcaraz y Segura-viento-2026-12-22",
