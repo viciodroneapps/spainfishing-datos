@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T08:25:09.887640+00:00",
+ "generado": "2026-12-21T08:55:19.873531+00:00",
  "total": 83,
  "alertas": [
   {
@@ -105,7 +105,7 @@
    "titulo": "🌊 Costero en Costa - Bizkaia litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Bizkaia litoral",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
@@ -177,7 +177,7 @@
    "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Gipuzkoa litoral",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
@@ -201,7 +201,7 @@
    "titulo": "🌊 Costero en Costa - Litoral cántabro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral cántabro",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -417,8 +417,8 @@
    "titulo": "🌧️ Lluvia en Bizkaia interior",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bizkaia interior",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T10:59:59+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -429,8 +429,8 @@
    "titulo": "🌧️ Lluvia en Bizkaia litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bizkaia litoral",
-   "desde": "2026-12-21T19:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.238482,
    "lon": -2.8516316
   },
@@ -441,8 +441,8 @@
    "titulo": "🌧️ Lluvia en Centro y valle de Villaverde",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro y valle de Villaverde",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 43.2445841,
    "lon": -3.2608562
   },
@@ -477,8 +477,8 @@
    "titulo": "🌧️ Lluvia en Gipuzkoa interior",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gipuzkoa interior",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T10:59:59+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.3241892,
    "lon": -1.9736604
   },
@@ -489,8 +489,8 @@
    "titulo": "🌧️ Lluvia en Gipuzkoa litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gipuzkoa litoral",
-   "desde": "2026-12-21T19:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.2946173,
    "lon": -2.3301709
   },
@@ -502,7 +502,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Liébana",
    "desde": "2026-12-21T19:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 43.1429735,
    "lon": -4.655646
   },
@@ -525,7 +525,7 @@
    "titulo": "🌧️ Lluvia en Pirineo navarro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo navarro",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
@@ -537,8 +537,8 @@
    "titulo": "🌧️ Lluvia en Vertiente cantábrica de Navarra",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Vertiente cantábrica de Navarra",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T10:59:59+00:00",
+   "desde": "2026-12-21T08:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.3997214,
    "lon": -3.8222986
   },
@@ -579,14 +579,14 @@
    "lon": 0.6434464
   },
   {
-   "id": "meteo-Pirineo navarro-nieve-2026-12-20",
+   "id": "meteo-Pirineo navarro-nieve-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌨️ Nieve en Pirineo navarro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo navarro",
-   "desde": "2026-12-20T18:00:00+00:00",
-   "hasta": "2026-12-21T10:59:59+00:00",
+   "desde": "2026-12-21T23:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
   },
@@ -633,7 +633,7 @@
    "titulo": "💨 Viento en Bizkaia litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bizkaia litoral",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T19:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.238482,
    "lon": -2.8516316
@@ -669,7 +669,7 @@
    "titulo": "💨 Viento en Gipuzkoa litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gipuzkoa litoral",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T19:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.2946173,
    "lon": -2.3301709
@@ -753,7 +753,7 @@
    "titulo": "💨 Viento en Litoral cántabro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral cántabro",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T19:00:00+00:00",
    "hasta": "2026-12-22T10:59:59+00:00",
    "lat": 42.8873491,
    "lon": -4.158401
