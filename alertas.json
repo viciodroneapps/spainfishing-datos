@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T06:54:09.879170+00:00",
- "total": 88,
+ "generado": "2026-12-21T07:24:29.830299+00:00",
+ "total": 85,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -75,18 +75,6 @@
    "lon": 0.478997
   },
   {
-   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Litoral sur de Tarragona",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
-   "lat": 41.0648726,
-   "lon": 1.078918
-  },
-  {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -159,18 +147,6 @@
    "lon": -4.9964625
   },
   {
-   "id": "meteo-Costa - Este de La Palma-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Este de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Este de La Palma",
-   "desde": "2026-12-21T00:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -217,18 +193,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
-  },
-  {
-   "id": "meteo-Costa - La Gomera-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - La Gomera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - La Gomera",
-   "desde": "2026-12-20T15:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
-   "lat": 29.0021078,
-   "lon": -13.4893018
   },
   {
    "id": "meteo-Costa - Lanzarote-costero-2026-12-21",
@@ -409,18 +373,6 @@
    "hasta": "2026-12-21T10:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Oeste de La Palma-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Oeste de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Oeste de La Palma",
-   "desde": "2026-12-21T00:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
-   "lat": 36.7558198,
-   "lon": -4.4442659
   },
   {
    "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-22",
@@ -747,14 +699,14 @@
    "lon": -2.3301709
   },
   {
-   "id": "meteo-Gúdar y Maestrazgo-viento-2026-12-20",
+   "id": "meteo-Gúdar y Maestrazgo-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Gúdar y Maestrazgo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gúdar y Maestrazgo",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-22T05:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 41.6686078,
    "lon": -4.7113905
   },
@@ -771,14 +723,14 @@
    "lon": 1.4352466
   },
   {
-   "id": "meteo-Interior de Alicante-viento-2026-12-20",
+   "id": "meteo-Interior de Alicante-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Interior de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior de Alicante",
-   "desde": "2026-12-20T23:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-21T23:00:00+00:00",
+   "hasta": "2026-12-22T13:59:59+00:00",
    "lat": 39.3419025,
    "lon": -0.4289621
   },
@@ -831,26 +783,26 @@
    "lon": -4.158401
   },
   {
-   "id": "meteo-Litoral norte de Alicante-viento-2026-12-20",
+   "id": "meteo-Litoral norte de Alicante-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral norte de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Alicante",
-   "desde": "2026-12-20T19:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-21T23:00:00+00:00",
+   "hasta": "2026-12-22T13:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
   },
   {
-   "id": "meteo-Litoral norte de Castellón-viento-2026-12-20",
+   "id": "meteo-Litoral norte de Castellón-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Castellón",
-   "desde": "2026-12-20T17:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-22T05:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 39.9868408,
    "lon": 0.0253423
   },
@@ -867,16 +819,28 @@
    "lon": 2.3310441
   },
   {
-   "id": "meteo-Litoral sur de Alicante-viento-2026-12-20",
+   "id": "meteo-Litoral sur de Alicante-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral sur de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Alicante",
-   "desde": "2026-12-20T23:00:00+00:00",
-   "hasta": "2026-12-21T06:59:59+00:00",
+   "desde": "2026-12-21T23:00:00+00:00",
+   "hasta": "2026-12-22T13:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
+  },
+  {
+   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral sur de Tarragona",
+   "desde": "2026-12-21T07:00:00+00:00",
+   "hasta": "2026-12-21T16:59:59+00:00",
+   "lat": 41.0648726,
+   "lon": 1.078918
   },
   {
    "id": "meteo-Melilla-viento-2026-12-21",
