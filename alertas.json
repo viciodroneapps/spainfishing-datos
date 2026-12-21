@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-21T09:25:29.834417+00:00",
- "total": 80,
+ "generado": "2026-12-21T09:56:02.080673+00:00",
+ "total": 81,
  "alertas": [
+  {
+   "id": "caudal-080581-002-2026122109",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU FOIX",
+   "detalle": "De 0.55 a 4.11 m³/s (+647 %) en la estación Q sortida Embassament de Foix (Foix).",
+   "zona": "Catalunya",
+   "lat": 41.25362,
+   "lon": 1.65103,
+   "desde": "2026-12-21T09:56:00.758592+00:00",
+   "hasta": "2026-12-21T21:56:00.758670+00:00"
+  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
    "tipo": "meteo",
@@ -81,7 +93,7 @@
    "titulo": "🌊 Costero en Costa - A Mariña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - A Mariña",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6401242,
    "lon": -7.6662939
@@ -105,7 +117,7 @@
    "titulo": "🌊 Costero en Costa - Bizkaia litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Bizkaia litoral",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
@@ -177,7 +189,7 @@
    "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Gipuzkoa litoral",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
@@ -201,7 +213,7 @@
    "titulo": "🌊 Costero en Costa - Litoral cántabro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral cántabro",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -237,8 +249,8 @@
    "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-21T05:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -249,8 +261,8 @@
    "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-21T05:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -309,7 +321,7 @@
    "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Noroeste de A Coruña",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T14:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
@@ -327,14 +339,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-21",
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Oeste de A Coruña",
-   "desde": "2026-12-21T05:00:00+00:00",
-   "hasta": "2026-12-21T10:59:59+00:00",
+   "desde": "2026-12-22T13:00:00+00:00",
+   "hasta": "2026-12-22T20:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -381,7 +393,7 @@
    "titulo": "🌧️ Lluvia en Bizkaia interior",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bizkaia interior",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": null,
    "lon": null
@@ -393,7 +405,7 @@
    "titulo": "🌧️ Lluvia en Bizkaia litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bizkaia litoral",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.238482,
    "lon": -2.8516316
@@ -405,7 +417,7 @@
    "titulo": "🌧️ Lluvia en Centro y valle de Villaverde",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro y valle de Villaverde",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 43.2445841,
    "lon": -3.2608562
@@ -430,7 +442,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera y Picos de Europa",
    "desde": "2026-12-21T19:00:00+00:00",
-   "hasta": "2026-12-21T22:59:59+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
   },
@@ -441,7 +453,7 @@
    "titulo": "🌧️ Lluvia en Gipuzkoa interior",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gipuzkoa interior",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.3241892,
    "lon": -1.9736604
@@ -453,7 +465,7 @@
    "titulo": "🌧️ Lluvia en Gipuzkoa litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gipuzkoa litoral",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.2946173,
    "lon": -2.3301709
@@ -489,7 +501,7 @@
    "titulo": "🌧️ Lluvia en Pirineo navarro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo navarro",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
@@ -501,7 +513,7 @@
    "titulo": "🌧️ Lluvia en Vertiente cantábrica de Navarra",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Vertiente cantábrica de Navarra",
-   "desde": "2026-12-21T08:00:00+00:00",
+   "desde": "2026-12-21T09:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 43.3997214,
    "lon": -3.8222986
@@ -753,7 +765,7 @@
    "titulo": "💨 Viento en Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral oriental asturiano",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-21T19:00:00+00:00",
    "hasta": "2026-12-22T04:59:59+00:00",
    "lat": 41.549541,
    "lon": 2.3310441
