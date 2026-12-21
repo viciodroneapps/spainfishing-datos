@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T01:50:59.924475+00:00",
+ "generado": "2026-12-21T02:21:19.892270+00:00",
  "total": 92,
  "alertas": [
   {
@@ -49,18 +49,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
-  },
-  {
-   "id": "meteo-Costa - Miño de Pontevedra-costero-2026-12-20",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Miño de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Miño de Pontevedra",
-   "desde": "2026-12-20T12:00:00+00:00",
-   "hasta": "2026-12-21T01:59:59+00:00",
-   "lat": 41.9326018,
-   "lon": -8.8057455
   },
   {
    "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-22",
@@ -373,6 +361,18 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 36.7153669,
    "lon": -4.4132088
+  },
+  {
+   "id": "meteo-Costa - Miño de Pontevedra-costero-2026-12-21",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Miño de Pontevedra",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Miño de Pontevedra",
+   "desde": "2026-12-21T02:00:00+00:00",
+   "hasta": "2026-12-21T08:59:59+00:00",
+   "lat": 41.9326018,
+   "lon": -8.8057455
   },
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-21",
