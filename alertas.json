@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T11:58:57.663095+00:00",
- "total": 105,
+ "generado": "2026-12-22T12:29:17.682777+00:00",
+ "total": 104,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -87,6 +87,18 @@
    "lon": null
   },
   {
+   "id": "caudal-081831-003-2026122212",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 4.00 a 6.20 m³/s (+55 %) en la estación Roda de Ter (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.98013,
+   "lon": 2.30814,
+   "desde": "2026-12-22T12:29:16.465885+00:00",
+   "hasta": "2026-12-23T00:29:16.465997+00:00"
+  },
+  {
    "id": "meteo-Norte y nordeste de Mallorca-tormenta-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -169,30 +181,6 @@
    "hasta": "2026-12-22T18:59:59+00:00",
    "lat": 36.7959252,
    "lon": -3.4632159
-  },
-  {
-   "id": "meteo-Costa - Este, sur y oeste de Gran Canaria-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Este, sur y oeste de Gran Canaria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Este, sur y oeste de Gran Canaria",
-   "desde": "2026-12-21T15:00:00+00:00",
-   "hasta": "2026-12-22T11:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Este, sur y oeste de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Este, sur y oeste de Tenerife",
-   "desde": "2026-12-21T15:00:00+00:00",
-   "hasta": "2026-12-22T11:59:59+00:00",
-   "lat": 28.4595135,
-   "lon": -16.2782677
   },
   {
    "id": "meteo-Costa - Gipuzkoa litoral-costero-2026-12-22",
