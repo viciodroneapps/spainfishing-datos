@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T12:59:37.770570+00:00",
- "total": 103,
+ "generado": "2026-12-22T13:29:57.980310+00:00",
+ "total": 105,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -735,6 +735,18 @@
    "lon": 3.0858988
   },
   {
+   "id": "meteo-Axarquía-viento-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Axarquía",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Axarquía",
+   "desde": "2026-12-22T13:00:00+00:00",
+   "hasta": "2026-12-22T18:59:59+00:00",
+   "lat": 36.8664777,
+   "lon": -4.1110172
+  },
+  {
    "id": "meteo-Bajo Aragón de Teruel-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -1177,6 +1189,18 @@
    "hasta": "2026-12-22T17:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Sol y Guadalhorce-viento-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sol y Guadalhorce",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sol y Guadalhorce",
+   "desde": "2026-12-22T13:00:00+00:00",
+   "hasta": "2026-12-22T18:59:59+00:00",
+   "lat": 36.7074823,
+   "lon": -4.4928844
   },
   {
    "id": "meteo-Sur de Huesca-viento-2026-12-22",
