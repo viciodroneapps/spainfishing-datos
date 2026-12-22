@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T19:33:37.817124+00:00",
- "total": 74,
+ "generado": "2026-12-22T20:04:07.764907+00:00",
+ "total": 73,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -25,18 +25,6 @@
    "hasta": "2026-12-23T09:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Melilla-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Melilla",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Melilla",
-   "desde": "2026-12-22T05:00:00+00:00",
-   "hasta": "2026-12-22T19:59:59+00:00",
-   "lat": 36.7153669,
-   "lon": -4.4132088
   },
   {
    "id": "meteo-Costa - Menorca-costero-2026-12-22",
@@ -313,6 +301,18 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Melilla-costero-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Melilla",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Melilla",
+   "desde": "2026-12-22T20:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 36.7153669,
+   "lon": -4.4132088
   },
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-22",
@@ -697,18 +697,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
-  },
-  {
-   "id": "meteo-Melilla-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Melilla",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Melilla",
-   "desde": "2026-12-21T10:00:00+00:00",
-   "hasta": "2026-12-22T19:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Menorca-viento-2026-12-22",
