@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T14:30:37.864921+00:00",
- "total": 101,
+ "generado": "2026-12-22T15:00:57.815381+00:00",
+ "total": 99,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -121,18 +121,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6401242,
    "lon": -7.6662939
-  },
-  {
-   "id": "meteo-Costa - Axarquía-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Axarquía",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Axarquía",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-22T14:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-22",
@@ -373,18 +361,6 @@
    "hasta": "2026-12-23T01:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Sol y Guadalhorce-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Sol y Guadalhorce",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Sol y Guadalhorce",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-22T14:59:59+00:00",
-   "lat": 36.7074823,
-   "lon": -4.4928844
   },
   {
    "id": "meteo-Costa - Sur de Mallorca-costero-2026-12-22",
