@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T19:03:17.844520+00:00",
- "total": 71,
+ "generado": "2026-12-22T19:33:37.817124+00:00",
+ "total": 74,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -75,6 +75,30 @@
    "lon": 0.478997
   },
   {
+   "id": "meteo-Interior de Mallorca-tormenta-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "⛈️ Tormenta en Interior de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Interior de Mallorca",
+   "desde": "2026-12-22T18:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 39.5707476,
+   "lon": 2.6446984
+  },
+  {
+   "id": "meteo-Levante mallorquín-tormenta-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "⛈️ Tormenta en Levante mallorquín",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Levante mallorquín",
+   "desde": "2026-12-22T18:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 36.7597001,
+   "lon": -4.5574633
+  },
+  {
    "id": "meteo-Norte y nordeste de Mallorca-tormenta-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -97,6 +121,18 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 41.9370583,
    "lon": -3.0413238
+  },
+  {
+   "id": "meteo-Sur de Mallorca-tormenta-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "⛈️ Tormenta en Sur de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Mallorca",
+   "desde": "2026-12-22T18:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 40.3319092,
+   "lon": -3.7752099
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-22",
@@ -333,7 +369,7 @@
    "titulo": "🌊 Costero en Costa - Sur de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sur de Mallorca",
-   "desde": "2026-12-22T08:00:00+00:00",
+   "desde": "2026-12-22T18:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
