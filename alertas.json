@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-22T07:56:27.894599+00:00",
- "total": 106,
+ "generado": "2026-12-22T08:26:37.742381+00:00",
+ "total": 110,
  "alertas": [
+  {
+   "id": "caudal-170792-003-2026122208",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU ONYAR",
+   "detalle": "De 0.31 a 0.89 m³/s (+187 %) en la estación Girona (Onyar).",
+   "zona": "Catalunya",
+   "lat": 41.97506,
+   "lon": 2.82455,
+   "desde": "2026-12-22T08:26:36.542362+00:00",
+   "hasta": "2026-12-22T20:26:36.542446+00:00"
+  },
   {
    "id": "meteo-Costa - Melilla-costero-2026-12-22",
    "tipo": "meteo",
@@ -21,10 +33,22 @@
    "titulo": "🌊 Costero en Costa - Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Menorca",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "desde": "2026-12-22T15:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
+  },
+  {
+   "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Norte y nordeste de Mallorca",
+   "desde": "2026-12-22T18:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 36.6178891,
+   "lon": -4.5107078
   },
   {
    "id": "meteo-Costa - Poniente y Almería Capital-costero-2026-12-22",
@@ -63,6 +87,18 @@
    "lon": 0.478997
   },
   {
+   "id": "meteo-Costa granadina-viento-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Costa granadina",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa granadina",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T18:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Nacimiento y Campo de Tabernas-viento-2026-12-21",
    "tipo": "meteo",
    "severidad": "alta",
@@ -87,16 +123,28 @@
    "lon": -2.1347686
   },
   {
-   "id": "caudal-081419-003-2026122207",
-   "tipo": "caudal",
+   "id": "meteo-Norte y nordeste de Mallorca-tormenta-2026-12-22",
+   "tipo": "meteo",
    "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 1.56 a 2.91 m³/s (+86 %) en la estación Q sortida Embassament de La Llosa del Cavall (Cardener).",
-   "zona": "Catalunya",
-   "lat": 42.09778,
-   "lon": 1.58286,
-   "desde": "2026-12-22T07:56:26.696360+00:00",
-   "hasta": "2026-12-22T19:56:26.696444+00:00"
+   "titulo": "⛈️ Tormenta en Norte y nordeste de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Norte y nordeste de Mallorca",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 39.7667887,
+   "lon": 3.1519194
+  },
+  {
+   "id": "meteo-Sierra Tramontana-tormenta-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "⛈️ Tormenta en Sierra Tramontana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierra Tramontana",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 41.9370583,
+   "lon": -3.0413238
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
@@ -213,8 +261,8 @@
    "titulo": "🌊 Costero en Costa - Ibiza y Formentera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ibiza y Formentera",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T10:59:59+00:00",
+   "desde": "2026-12-22T04:00:00+00:00",
+   "hasta": "2026-12-22T12:59:59+00:00",
    "lat": 36.5466993,
    "lon": -4.6304506
   },
@@ -225,8 +273,8 @@
    "titulo": "🌊 Costero en Costa - Levante mallorquín",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Levante mallorquín",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T18:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -363,18 +411,6 @@
    "lon": -6.3534794
   },
   {
-   "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Norte y nordeste de Mallorca",
-   "desde": "2026-12-23T15:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
-   "lat": 36.6178891,
-   "lon": -4.5107078
-  },
-  {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -393,8 +429,8 @@
    "titulo": "🌊 Costero en Costa - Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sierra Tramontana",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T16:59:59+00:00",
+   "desde": "2026-12-22T08:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -531,6 +567,18 @@
    "lon": -3.7045635
   },
   {
+   "id": "meteo-Norte y nordeste de Mallorca-lluvia-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Norte y nordeste de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Norte y nordeste de Mallorca",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 39.7667887,
+   "lon": 3.1519194
+  },
+  {
    "id": "meteo-Pirineo navarro-lluvia-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -541,6 +589,18 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
+  },
+  {
+   "id": "meteo-Sierra Tramontana-lluvia-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Sierra Tramontana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierra Tramontana",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
+   "lat": 41.9370583,
+   "lon": -3.0413238
   },
   {
    "id": "meteo-Vertiente cantábrica de Navarra-lluvia-2026-12-21",
@@ -711,14 +771,14 @@
    "lon": -0.4827308
   },
   {
-   "id": "meteo-Altiplano de Murcia-viento-2026-12-21",
+   "id": "meteo-Altiplano de Murcia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Altiplano de Murcia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Altiplano de Murcia",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T13:59:59+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
+   "hasta": "2026-12-22T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -783,18 +843,6 @@
    "lon": -4.8479957
   },
   {
-   "id": "meteo-Costa granadina-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Costa granadina",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa granadina",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Depresión central de Tarragona-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -849,8 +897,8 @@
    "titulo": "💨 Viento en Ibiza y Formentera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibiza y Formentera",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T08:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 38.9124347,
    "lon": 1.4352466
   },
@@ -1041,8 +1089,8 @@
    "titulo": "💨 Viento en Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Menorca",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "desde": "2026-12-22T15:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.9492572,
    "lon": 4.0499642
   },
@@ -1077,8 +1125,8 @@
    "titulo": "💨 Viento en Norte y nordeste de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Norte y nordeste de Mallorca",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T13:59:59+00:00",
+   "desde": "2026-12-22T18:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.7667887,
    "lon": 3.1519194
   },
@@ -1185,8 +1233,8 @@
    "titulo": "💨 Viento en Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra Tramontana",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T10:59:59+00:00",
+   "desde": "2026-12-22T08:00:00+00:00",
+   "hasta": "2026-12-22T13:59:59+00:00",
    "lat": 41.9370583,
    "lon": -3.0413238
   },
