@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T16:31:57.778383+00:00",
- "total": 98,
+ "generado": "2026-12-22T17:02:07.750377+00:00",
+ "total": 78,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -375,30 +375,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Bizkaia interior-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Bizkaia interior",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bizkaia interior",
-   "desde": "2026-12-21T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Bizkaia litoral-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Bizkaia litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bizkaia litoral",
-   "desde": "2026-12-21T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.238482,
-   "lon": -2.8516316
-  },
-  {
    "id": "meteo-Centro y valle de Villaverde-lluvia-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -409,18 +385,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 43.2445841,
    "lon": -3.2608562
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Burgos-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Cordillera Cantábrica de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Burgos",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.2000527,
-   "lon": -4.8479957
   },
   {
    "id": "meteo-Cordillera y Picos de Europa-lluvia-2026-12-21",
@@ -435,30 +399,6 @@
    "lon": -4.8527288
   },
   {
-   "id": "meteo-Gipuzkoa interior-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Gipuzkoa interior",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Gipuzkoa interior",
-   "desde": "2026-12-21T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.3241892,
-   "lon": -1.9736604
-  },
-  {
-   "id": "meteo-Gipuzkoa litoral-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Gipuzkoa litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Gipuzkoa litoral",
-   "desde": "2026-12-21T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.2946173,
-   "lon": -2.3301709
-  },
-  {
    "id": "meteo-Liébana-lluvia-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -469,18 +409,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 43.1429735,
    "lon": -4.655646
-  },
-  {
-   "id": "meteo-Norte de Burgos-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Norte de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte de Burgos",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 42.3407344,
-   "lon": -3.7045635
   },
   {
    "id": "meteo-Norte y nordeste de Mallorca-lluvia-2026-12-22",
@@ -519,18 +447,6 @@
    "lon": -3.0413238
   },
   {
-   "id": "meteo-Vertiente cantábrica de Navarra-lluvia-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Vertiente cantábrica de Navarra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vertiente cantábrica de Navarra",
-   "desde": "2026-12-21T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.3997214,
-   "lon": -3.8222986
-  },
-  {
    "id": "meteo-Albarracín y Jiloca-nieve-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -541,42 +457,6 @@
    "hasta": "2026-12-22T20:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Burgos-nieve-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Cordillera Cantábrica de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Burgos",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.2000527,
-   "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de Palencia-nieve-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Cordillera Cantábrica de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de Palencia",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Cordillera y Picos de Europa-nieve-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Cordillera y Picos de Europa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera y Picos de Europa",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.1955559,
-   "lon": -4.8527288
   },
   {
    "id": "meteo-Gúdar y Maestrazgo-nieve-2026-12-22",
@@ -651,18 +531,6 @@
    "lon": 0.4202897
   },
   {
-   "id": "meteo-Sierra de Madrid-nieve-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Sierra de Madrid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra de Madrid",
-   "desde": "2026-12-22T08:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 40.8137532,
-   "lon": -3.7667236
-  },
-  {
    "id": "meteo-Altiplano de Murcia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -711,18 +579,6 @@
    "lon": -0.0990654
   },
   {
-   "id": "meteo-Bizkaia litoral-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Bizkaia litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bizkaia litoral",
-   "desde": "2026-12-21T19:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.238482,
-   "lon": -2.8516316
-  },
-  {
    "id": "meteo-Campo de Cartagena y Mazarrón-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -733,42 +589,6 @@
    "hasta": "2026-12-23T02:59:59+00:00",
    "lat": 37.6479217,
    "lon": -1.1499523
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de León-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera Cantábrica de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de León",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.2000527,
-   "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Depresión central de Tarragona-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Depresión central de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Depresión central de Tarragona",
-   "desde": "2026-12-22T05:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Gipuzkoa litoral-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Gipuzkoa litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Gipuzkoa litoral",
-   "desde": "2026-12-21T19:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 43.2946173,
-   "lon": -2.3301709
   },
   {
    "id": "meteo-Gúdar y Maestrazgo-viento-2026-12-22",
@@ -793,18 +613,6 @@
    "hasta": "2026-12-23T01:59:59+00:00",
    "lat": 38.9124347,
    "lon": 1.4352466
-  },
-  {
-   "id": "meteo-Interior de Alicante-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior de Alicante",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Alicante",
-   "desde": "2026-12-22T07:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 39.3419025,
-   "lon": -0.4289621
   },
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-22",
@@ -865,18 +673,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.9868408,
    "lon": 0.0253423
-  },
-  {
-   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral sur de Tarragona",
-   "desde": "2026-12-22T05:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 41.0648726,
-   "lon": 1.078918
   },
   {
    "id": "meteo-Litoral sur de Valencia-viento-2026-12-22",
@@ -1035,30 +831,6 @@
    "lon": 2.192971
   },
   {
-   "id": "meteo-Ribera del Ebro de Zaragoza-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ribera del Ebro de Zaragoza",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ribera del Ebro de Zaragoza",
-   "desde": "2026-12-22T05:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 41.8012866,
-   "lon": -1.221153
-  },
-  {
-   "id": "meteo-Sanabria-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sanabria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sanabria",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Sierra Tramontana-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -1117,18 +889,6 @@
    "hasta": "2026-12-22T18:59:59+00:00",
    "lat": 36.7074823,
    "lon": -4.4928844
-  },
-  {
-   "id": "meteo-Sur de Huesca-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Huesca",
-   "desde": "2026-12-22T05:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
-   "lat": 42.6307304,
-   "lon": 0.4266166
   },
   {
    "id": "meteo-Valle de Arán-viento-2026-12-22",
