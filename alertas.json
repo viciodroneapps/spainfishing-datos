@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T07:26:07.774591+00:00",
- "total": 105,
+ "generado": "2026-12-22T07:56:27.894599+00:00",
+ "total": 106,
  "alertas": [
   {
    "id": "meteo-Costa - Melilla-costero-2026-12-22",
@@ -85,6 +85,18 @@
    "hasta": "2026-12-22T10:59:59+00:00",
    "lat": 37.3788641,
    "lon": -2.1347686
+  },
+  {
+   "id": "caudal-081419-003-2026122207",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 1.56 a 2.91 m³/s (+86 %) en la estación Q sortida Embassament de La Llosa del Cavall (Cardener).",
+   "zona": "Catalunya",
+   "lat": 42.09778,
+   "lon": 1.58286,
+   "desde": "2026-12-22T07:56:26.696360+00:00",
+   "hasta": "2026-12-22T19:56:26.696444+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-21",
@@ -717,8 +729,8 @@
    "titulo": "💨 Viento en Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ampurdán",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 41.9465681,
    "lon": 3.0858988
   },
@@ -843,13 +855,13 @@
    "lon": 1.4352466
   },
   {
-   "id": "meteo-Interior de Alicante-viento-2026-12-21",
+   "id": "meteo-Interior de Alicante-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Interior de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior de Alicante",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T16:59:59+00:00",
    "lat": 39.3419025,
    "lon": -0.4289621
@@ -867,13 +879,13 @@
    "lon": 0.0208627
   },
   {
-   "id": "meteo-Interior norte de Valencia-viento-2026-12-21",
+   "id": "meteo-Interior norte de Valencia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Interior norte de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior norte de Valencia",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T10:59:59+00:00",
    "lat": 39.4719265,
    "lon": -0.3696245
@@ -891,13 +903,13 @@
    "lon": null
   },
   {
-   "id": "meteo-Interior sur de Valencia-viento-2026-12-21",
+   "id": "meteo-Interior sur de Valencia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Interior sur de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior sur de Valencia",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T10:59:59+00:00",
    "lat": 39.4719265,
    "lon": -0.3696245
@@ -927,13 +939,13 @@
    "lon": -4.158401
   },
   {
-   "id": "meteo-Litoral norte de Alicante-viento-2026-12-21",
+   "id": "meteo-Litoral norte de Alicante-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral norte de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Alicante",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
@@ -945,31 +957,31 @@
    "titulo": "💨 Viento en Litoral norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Castellón",
-   "desde": "2026-12-22T05:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.9868408,
    "lon": 0.0253423
   },
   {
-   "id": "meteo-Litoral norte de Valencia-viento-2026-12-21",
+   "id": "meteo-Litoral norte de Valencia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral norte de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Valencia",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
   },
   {
-   "id": "meteo-Litoral sur de Alicante-viento-2026-12-21",
+   "id": "meteo-Litoral sur de Alicante-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral sur de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Alicante",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T10:59:59+00:00",
    "lat": 38.1094725,
    "lon": -0.6505381
@@ -982,7 +994,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Castellón",
    "desde": "2026-12-22T08:00:00+00:00",
-   "hasta": "2026-12-22T16:59:59+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.9868408,
    "lon": 0.0253423
   },
@@ -999,13 +1011,13 @@
    "lon": 1.078918
   },
   {
-   "id": "meteo-Litoral sur de Valencia-viento-2026-12-21",
+   "id": "meteo-Litoral sur de Valencia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral sur de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Valencia",
-   "desde": "2026-12-21T23:00:00+00:00",
+   "desde": "2026-12-22T07:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
@@ -1137,8 +1149,8 @@
    "titulo": "💨 Viento en Prepirineo de Barcelona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prepirineo de Barcelona",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T11:00:00+00:00",
+   "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 41.3793285,
    "lon": 2.192971
   },
