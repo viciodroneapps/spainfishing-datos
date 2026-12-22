@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-22T08:26:37.742381+00:00",
- "total": 110,
+ "generado": "2026-12-22T08:57:07.754119+00:00",
+ "total": 109,
  "alertas": [
-  {
-   "id": "caudal-170792-003-2026122208",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU ONYAR",
-   "detalle": "De 0.31 a 0.89 m³/s (+187 %) en la estación Girona (Onyar).",
-   "zona": "Catalunya",
-   "lat": 41.97506,
-   "lon": 2.82455,
-   "desde": "2026-12-22T08:26:36.542362+00:00",
-   "hasta": "2026-12-22T20:26:36.542446+00:00"
-  },
   {
    "id": "meteo-Costa - Melilla-costero-2026-12-22",
    "tipo": "meteo",
