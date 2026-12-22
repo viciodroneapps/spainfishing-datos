@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T17:32:27.792380+00:00",
- "total": 78,
+ "generado": "2026-12-22T18:02:38.002875+00:00",
+ "total": 77,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -225,7 +225,7 @@
    "titulo": "🌊 Costero en Costa - Litoral norte de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Valencia",
-   "desde": "2026-12-22T11:00:00+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 40.5169928,
    "lon": 0.5047937
@@ -261,7 +261,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Castellón",
-   "desde": "2026-12-22T11:00:00+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -297,7 +297,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Valencia",
-   "desde": "2026-12-22T11:00:00+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -375,14 +375,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Centro y valle de Villaverde-lluvia-2026-12-21",
+   "id": "meteo-Centro y valle de Villaverde-lluvia-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Centro y valle de Villaverde",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro y valle de Villaverde",
-   "desde": "2026-12-21T09:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T02:59:59+00:00",
    "lat": 43.2445841,
    "lon": -3.2608562
   },
@@ -531,14 +531,26 @@
    "lon": 0.4202897
   },
   {
+   "id": "meteo-Centro de Lugo-niebla-2026-12-23",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Centro de Lugo",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Lugo",
+   "desde": "2026-12-23T21:00:00+00:00",
+   "hasta": "2026-12-23T22:59:59+00:00",
+   "lat": 43.012483,
+   "lon": -7.5693139
+  },
+  {
    "id": "meteo-Altiplano de Murcia-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Altiplano de Murcia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Altiplano de Murcia",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -585,10 +597,22 @@
    "titulo": "💨 Viento en Campo de Cartagena y Mazarrón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Campo de Cartagena y Mazarrón",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 37.6479217,
    "lon": -1.1499523
+  },
+  {
+   "id": "meteo-Centro de Huesca-viento-2026-12-22",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Centro de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Centro de Huesca",
+   "desde": "2026-12-22T23:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
+   "lat": 42.1493572,
+   "lon": -0.4251169
   },
   {
    "id": "meteo-Gúdar y Maestrazgo-viento-2026-12-22",
@@ -597,8 +621,8 @@
    "titulo": "💨 Viento en Gúdar y Maestrazgo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Gúdar y Maestrazgo",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 41.6686078,
    "lon": -4.7113905
   },
@@ -621,8 +645,8 @@
    "titulo": "💨 Viento en Interior norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior norte de Castellón",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 39.9713787,
    "lon": 0.0208627
   },
@@ -717,8 +741,8 @@
    "titulo": "💨 Viento en Nacimiento y Campo de Tabernas",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Nacimiento y Campo de Tabernas",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -741,8 +765,8 @@
    "titulo": "💨 Viento en Noroeste de Murcia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Noroeste de Murcia",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 38.1046979,
    "lon": -1.861118
   },
@@ -765,8 +789,8 @@
    "titulo": "💨 Viento en Pirineo de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Girona",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 42.2629678,
    "lon": 2.95868
   },
@@ -777,8 +801,8 @@
    "titulo": "💨 Viento en Pirineo de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Lleida",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 41.6036632,
    "lon": 0.6434464
   },
@@ -789,8 +813,8 @@
    "titulo": "💨 Viento en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
   },
@@ -801,8 +825,8 @@
    "titulo": "💨 Viento en Poniente y Almería Capital",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Poniente y Almería Capital",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 36.7522872,
    "lon": -2.685278
   },
@@ -813,8 +837,8 @@
    "titulo": "💨 Viento en Prelitoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
   },
@@ -825,8 +849,8 @@
    "titulo": "💨 Viento en Prepirineo de Barcelona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prepirineo de Barcelona",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 41.3793285,
    "lon": 2.192971
   },
@@ -841,42 +865,6 @@
    "hasta": "2026-12-23T10:59:59+00:00",
    "lat": 41.9370583,
    "lon": -3.0413238
-  },
-  {
-   "id": "meteo-Sierra de Madrid-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sierra de Madrid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra de Madrid",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T17:59:59+00:00",
-   "lat": 40.8137532,
-   "lon": -3.7667236
-  },
-  {
-   "id": "meteo-Sistema Central de Segovia-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sistema Central de Segovia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Segovia",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T17:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Sistema Central de Ávila-viento-2026-12-21",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sistema Central de Ávila",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sistema Central de Ávila",
-   "desde": "2026-12-21T23:00:00+00:00",
-   "hasta": "2026-12-22T17:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Sol y Guadalhorce-viento-2026-12-22",
@@ -897,8 +885,8 @@
    "titulo": "💨 Viento en Valle de Arán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle de Arán",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
   },
@@ -909,8 +897,8 @@
    "titulo": "💨 Viento en Valle del Almanzora y Los Vélez",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Almanzora y Los Vélez",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 37.3788641,
    "lon": -2.1347686
   },
@@ -921,8 +909,8 @@
    "titulo": "💨 Viento en Valle del Guadalentín, Lorca y Águilas",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Guadalentín, Lorca y Águilas",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 37.6278508,
    "lon": -1.6732707
   },
@@ -933,8 +921,8 @@
    "titulo": "💨 Viento en Vega del Segura",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Vega del Segura",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T02:59:59+00:00",
+   "desde": "2026-12-22T17:00:00+00:00",
+   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 38.0899985,
    "lon": -0.65381
   }
