@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T20:34:27.807379+00:00",
- "total": 73,
+ "generado": "2026-12-22T21:04:37.804401+00:00",
+ "total": 64,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-22",
@@ -61,66 +61,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
-  },
-  {
-   "id": "meteo-Interior de Mallorca-tormenta-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Interior de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Mallorca",
-   "desde": "2026-12-22T18:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 39.5707476,
-   "lon": 2.6446984
-  },
-  {
-   "id": "meteo-Levante mallorquín-tormenta-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Levante mallorquín",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Levante mallorquín",
-   "desde": "2026-12-22T18:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 36.7597001,
-   "lon": -4.5574633
-  },
-  {
-   "id": "meteo-Norte y nordeste de Mallorca-tormenta-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Norte y nordeste de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte y nordeste de Mallorca",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 39.7667887,
-   "lon": 3.1519194
-  },
-  {
-   "id": "meteo-Sierra Tramontana-tormenta-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Sierra Tramontana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra Tramontana",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 41.9370583,
-   "lon": -3.0413238
-  },
-  {
-   "id": "meteo-Sur de Mallorca-tormenta-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "⛈️ Tormenta en Sur de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Mallorca",
-   "desde": "2026-12-22T18:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 40.3319092,
-   "lon": -3.7752099
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-22",
@@ -411,18 +351,6 @@
    "lon": -4.655646
   },
   {
-   "id": "meteo-Norte y nordeste de Mallorca-lluvia-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Norte y nordeste de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte y nordeste de Mallorca",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 39.7667887,
-   "lon": 3.1519194
-  },
-  {
    "id": "meteo-Pirineo navarro-lluvia-2026-12-21",
    "tipo": "meteo",
    "severidad": "media",
@@ -433,42 +361,6 @@
    "hasta": "2026-12-22T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
-  },
-  {
-   "id": "meteo-Sierra Tramontana-lluvia-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Sierra Tramontana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra Tramontana",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-22T22:59:59+00:00",
-   "lat": 41.9370583,
-   "lon": -3.0413238
-  },
-  {
-   "id": "meteo-Albarracín y Jiloca-nieve-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Albarracín y Jiloca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Albarracín y Jiloca",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-22T20:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Gúdar y Maestrazgo-nieve-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Gúdar y Maestrazgo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Gúdar y Maestrazgo",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-22T20:59:59+00:00",
-   "lat": 41.6686078,
-   "lon": -4.7113905
   },
   {
    "id": "meteo-Ibérica de Burgos-nieve-2026-12-22",
