@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-22T08:57:07.754119+00:00",
- "total": 109,
+ "generado": "2026-12-22T09:27:27.718040+00:00",
+ "total": 110,
  "alertas": [
+  {
+   "id": "caudal-170561-001-2026122209",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU TERRI",
+   "detalle": "De 0.24 a 0.70 m³/s (+191 %) en la estación Cornellà de Terri (Terri).",
+   "zona": "Catalunya",
+   "lat": 42.10085,
+   "lon": 2.79899,
+   "desde": "2026-12-22T09:27:26.509776+00:00",
+   "hasta": "2026-12-22T21:27:26.509858+00:00"
+  },
   {
    "id": "meteo-Costa - Melilla-costero-2026-12-22",
    "tipo": "meteo",
