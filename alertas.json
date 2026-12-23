@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-23T06:40:37.592564+00:00",
- "total": 29,
+ "generado": "2026-12-23T07:11:07.587804+00:00",
+ "total": 19,
  "alertas": [
-  {
-   "id": "caudal-080478-006-2026122306",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 1.03 a 3.86 m³/s (+274 %) en la estación Cardona (Cardener).",
-   "zona": "Catalunya",
-   "lat": 41.92067,
-   "lon": 1.69608,
-   "desde": "2026-12-23T06:40:36.526556+00:00",
-   "hasta": "2026-12-23T18:40:36.526627+00:00"
-  },
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
    "tipo": "meteo",
@@ -207,42 +195,6 @@
    "lon": 3.0858988
   },
   {
-   "id": "meteo-Centro de Huesca-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Centro de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Huesca",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 42.1493572,
-   "lon": -0.4251169
-  },
-  {
-   "id": "meteo-Gúdar y Maestrazgo-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Gúdar y Maestrazgo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Gúdar y Maestrazgo",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 41.6686078,
-   "lon": -4.7113905
-  },
-  {
-   "id": "meteo-Interior norte de Castellón-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior norte de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior norte de Castellón",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 39.9713787,
-   "lon": 0.0208627
-  },
-  {
    "id": "meteo-Menorca-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -267,66 +219,6 @@
    "lon": 3.1519194
   },
   {
-   "id": "meteo-Pirineo de Girona-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Pirineo de Girona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Pirineo de Girona",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 42.2629678,
-   "lon": 2.95868
-  },
-  {
-   "id": "meteo-Pirineo de Lleida-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Pirineo de Lleida",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Pirineo de Lleida",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 41.6036632,
-   "lon": 0.6434464
-  },
-  {
-   "id": "meteo-Pirineo oscense-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Pirineo oscense",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Pirineo oscense",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 42.6687275,
-   "lon": 0.4202897
-  },
-  {
-   "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 37.3760269,
-   "lon": -5.9862631
-  },
-  {
-   "id": "meteo-Prepirineo de Barcelona-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Prepirineo de Barcelona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prepirineo de Barcelona",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 41.3793285,
-   "lon": 2.192971
-  },
-  {
    "id": "meteo-Sierra Tramontana-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -337,18 +229,6 @@
    "hasta": "2026-12-23T10:59:59+00:00",
    "lat": 41.9370583,
    "lon": -3.0413238
-  },
-  {
-   "id": "meteo-Valle de Arán-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle de Arán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle de Arán",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T06:59:59+00:00",
-   "lat": 41.9633132,
-   "lon": 0.478997
   }
  ]
 }
