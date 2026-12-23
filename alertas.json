@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-23T22:50:57.601573+00:00",
- "total": 21,
+ "generado": "2026-12-23T23:21:18.978358+00:00",
+ "total": 27,
  "alertas": [
+  {
+   "id": "meteo-El Hierro-viento-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en El Hierro",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "El Hierro",
+   "desde": "2026-12-25T06:00:00+00:00",
+   "hasta": "2026-12-25T15:59:59+00:00",
+   "lat": 27.7435084,
+   "lon": -18.0381796
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
    "tipo": "meteo",
@@ -15,14 +27,14 @@
    "lon": -7.6662939
   },
   {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
-   "desde": "2026-12-23T23:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-25T16:00:00+00:00",
+   "hasta": "2026-12-25T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -33,8 +45,8 @@
    "titulo": "🌊 Costero en Costa - Estrecho",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Estrecho",
-   "desde": "2026-12-24T03:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T08:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -45,8 +57,8 @@
    "titulo": "🌊 Costero en Costa - Litoral gaditano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral gaditano",
-   "desde": "2026-12-24T03:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T08:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
   },
@@ -141,8 +153,8 @@
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
   },
@@ -159,26 +171,26 @@
    "lon": null
   },
   {
-   "id": "meteo-Meseta de León-niebla-2026-12-23",
+   "id": "meteo-Meseta de León-niebla-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de León",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de León",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-24T10:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
   },
   {
-   "id": "meteo-Meseta de Palencia-niebla-2026-12-23",
+   "id": "meteo-Meseta de Palencia-niebla-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-24T10:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
   },
@@ -189,8 +201,8 @@
    "titulo": "🌫️ Niebla en Meseta de Salamanca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Salamanca",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -213,8 +225,8 @@
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
   },
@@ -225,8 +237,8 @@
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
   },
@@ -237,10 +249,58 @@
    "titulo": "🌫️ Niebla en Sur de Huesca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Huesca",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-24T23:00:00+00:00",
+   "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
+  },
+  {
+   "id": "meteo-Este de La Palma-viento-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Este de La Palma",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Este de La Palma",
+   "desde": "2026-12-25T08:00:00+00:00",
+   "hasta": "2026-12-25T13:59:59+00:00",
+   "lat": 37.3823747,
+   "lon": -5.9115413
+  },
+  {
+   "id": "meteo-Fuerteventura-viento-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Fuerteventura",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Fuerteventura",
+   "desde": "2026-12-25T03:00:00+00:00",
+   "hasta": "2026-12-25T13:59:59+00:00",
+   "lat": 28.4003769,
+   "lon": -14.0048697
+  },
+  {
+   "id": "meteo-La Gomera-viento-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en La Gomera",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Gomera",
+   "desde": "2026-12-25T06:00:00+00:00",
+   "hasta": "2026-12-25T14:59:59+00:00",
+   "lat": 28.1192356,
+   "lon": -17.2257471
+  },
+  {
+   "id": "meteo-Lanzarote-viento-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Lanzarote",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Lanzarote",
+   "desde": "2026-12-25T03:00:00+00:00",
+   "hasta": "2026-12-25T13:59:59+00:00",
+   "lat": 29.0397081,
+   "lon": -13.6362916
   },
   {
    "id": "meteo-Menorca-viento-2026-12-23",
@@ -253,6 +313,18 @@
    "hasta": "2026-12-24T01:59:59+00:00",
    "lat": 39.9492572,
    "lon": 4.0499642
+  },
+  {
+   "id": "meteo-Área metropolitana de Tenerife-viento-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Área metropolitana de Tenerife",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Área metropolitana de Tenerife",
+   "desde": "2026-12-25T06:00:00+00:00",
+   "hasta": "2026-12-25T14:59:59+00:00",
+   "lat": 37.984994,
+   "lon": -1.1545398
   }
  ]
 }
