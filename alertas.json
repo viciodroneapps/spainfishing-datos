@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-23T05:40:07.524244+00:00",
+ "generado": "2026-12-23T06:10:27.757180+00:00",
  "total": 29,
  "alertas": [
-  {
-   "id": "caudal-170600-002-2026122305",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.27 a 0.80 m³/s (+196 %) en la estación Boadella d'Empordà (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.33474,
-   "lon": 2.85969,
-   "desde": "2026-12-23T05:40:06.457225+00:00",
-   "hasta": "2026-12-23T17:40:06.457299+00:00"
-  },
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
    "tipo": "meteo",
@@ -37,6 +25,18 @@
    "hasta": "2026-12-24T07:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
+  },
+  {
+   "id": "caudal-170600-002-2026122306",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.80 a 1.59 m³/s (+98 %) en la estación Boadella d'Empordà (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.33474,
+   "lon": 2.85969,
+   "desde": "2026-12-23T06:10:26.666850+00:00",
+   "hasta": "2026-12-23T18:10:26.666945+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
