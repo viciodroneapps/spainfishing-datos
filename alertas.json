@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-23T09:42:37.639001+00:00",
- "total": 22,
+ "generado": "2026-12-23T10:12:57.619144+00:00",
+ "total": 25,
  "alertas": [
-  {
-   "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Levante mallorquín",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Levante mallorquín",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T09:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
   {
    "id": "meteo-Costa - Menorca-costero-2026-12-23",
    "tipo": "meteo",
@@ -27,16 +15,16 @@
    "lon": 3.8818957
   },
   {
-   "id": "caudal-080615-009-2026122309",
-   "tipo": "caudal",
+   "id": "meteo-Costa - A Mariña-costero-2026-12-24",
+   "tipo": "meteo",
    "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 2.03 a 3.95 m³/s (+94 %) en la estación Castellgalí.",
-   "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2026-12-23T09:42:36.515340+00:00",
-   "hasta": "2026-12-23T21:42:36.515421+00:00"
+   "titulo": "🌊 Costero en Costa - A Mariña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - A Mariña",
+   "desde": "2026-12-24T03:00:00+00:00",
+   "hasta": "2026-12-24T12:59:59+00:00",
+   "lat": 42.6401242,
+   "lon": -7.6662939
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
@@ -75,6 +63,18 @@
    "lon": -4.6304506
   },
   {
+   "id": "meteo-Costa - Levante mallorquín-costero-2026-12-23",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Levante mallorquín",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Levante mallorquín",
+   "desde": "2026-12-23T10:00:00+00:00",
+   "hasta": "2026-12-23T18:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa - Litoral gaditano-costero-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
@@ -99,6 +99,18 @@
    "lon": -4.7034784
   },
   {
+   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Noroeste de A Coruña",
+   "desde": "2026-12-24T03:00:00+00:00",
+   "hasta": "2026-12-24T12:59:59+00:00",
+   "lat": 36.7761393,
+   "lon": -6.3534794
+  },
+  {
    "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
@@ -111,6 +123,18 @@
    "lon": -4.5107078
   },
   {
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Oeste de A Coruña",
+   "desde": "2026-12-24T03:00:00+00:00",
+   "hasta": "2026-12-24T12:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
@@ -121,6 +145,18 @@
    "hasta": "2026-12-23T16:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Suroeste de A Coruña-costero-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Suroeste de A Coruña",
+   "desde": "2026-12-24T03:00:00+00:00",
+   "hasta": "2026-12-24T12:59:59+00:00",
+   "lat": 43.3145384,
+   "lon": -8.2492666
   },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-23",
@@ -142,7 +178,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
    "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "hasta": "2026-12-24T08:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
   },
