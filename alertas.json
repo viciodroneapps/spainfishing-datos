@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T10:43:17.685380+00:00",
- "total": 27,
+ "generado": "2026-12-23T11:13:37.839467+00:00",
+ "total": 25,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
@@ -37,18 +37,6 @@
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Ibiza y Formentera-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Ibiza y Formentera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Ibiza y Formentera",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T10:59:59+00:00",
-   "lat": 36.5466993,
-   "lon": -4.6304506
   },
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-23",
@@ -313,18 +301,6 @@
    "hasta": "2026-12-23T13:59:59+00:00",
    "lat": 39.7667887,
    "lon": 3.1519194
-  },
-  {
-   "id": "meteo-Sierra Tramontana-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sierra Tramontana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sierra Tramontana",
-   "desde": "2026-12-22T23:00:00+00:00",
-   "hasta": "2026-12-23T10:59:59+00:00",
-   "lat": 41.9370583,
-   "lon": -3.0413238
   }
  ]
 }
