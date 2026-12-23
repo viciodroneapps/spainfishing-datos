@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T09:12:27.607644+00:00",
- "total": 21,
+ "generado": "2026-12-23T09:42:37.639001+00:00",
+ "total": 22,
  "alertas": [
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
@@ -27,6 +27,18 @@
    "lon": 3.8818957
   },
   {
+   "id": "caudal-080615-009-2026122309",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 2.03 a 3.95 m³/s (+94 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-23T09:42:36.515340+00:00",
+   "hasta": "2026-12-23T21:42:36.515421+00:00"
+  },
+  {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
@@ -45,7 +57,7 @@
    "titulo": "🌊 Costero en Costa - Estrecho",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Estrecho",
-   "desde": "2026-12-24T05:00:00+00:00",
+   "desde": "2026-12-24T03:00:00+00:00",
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -69,7 +81,7 @@
    "titulo": "🌊 Costero en Costa - Litoral gaditano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral gaditano",
-   "desde": "2026-12-24T05:00:00+00:00",
+   "desde": "2026-12-24T03:00:00+00:00",
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
