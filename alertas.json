@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T01:07:17.973106+00:00",
- "total": 46,
+ "generado": "2026-12-23T01:37:37.605829+00:00",
+ "total": 47,
  "alertas": [
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
@@ -25,6 +25,18 @@
    "hasta": "2026-12-24T07:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
+  },
+  {
+   "id": "caudal-080615-009-2026122301",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 0.80 a 1.32 m³/s (+65 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2026-12-23T01:37:36.576767+00:00",
+   "hasta": "2026-12-23T13:37:36.576845+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
