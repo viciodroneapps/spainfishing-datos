@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T13:45:18.014751+00:00",
- "total": 24,
+ "generado": "2026-12-23T14:15:37.804051+00:00",
+ "total": 22,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
@@ -61,18 +61,6 @@
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
-  },
-  {
-   "id": "meteo-Costa - Litoral sur de Girona-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral sur de Girona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral sur de Girona",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T13:59:59+00:00",
-   "lat": 36.4905837,
-   "lon": -4.7034784
   },
   {
    "id": "meteo-Costa - Menorca-costero-2026-12-24",
@@ -277,18 +265,6 @@
    "hasta": "2026-12-24T01:59:59+00:00",
    "lat": 39.9492572,
    "lon": 4.0499642
-  },
-  {
-   "id": "meteo-Norte y nordeste de Mallorca-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Norte y nordeste de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Norte y nordeste de Mallorca",
-   "desde": "2026-12-22T18:00:00+00:00",
-   "hasta": "2026-12-23T13:59:59+00:00",
-   "lat": 39.7667887,
-   "lon": 3.1519194
   }
  ]
 }
