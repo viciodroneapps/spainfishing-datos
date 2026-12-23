@@ -1,7 +1,43 @@
 {
- "generado": "2026-12-23T03:38:37.551559+00:00",
- "total": 38,
+ "generado": "2026-12-23T04:09:07.640038+00:00",
+ "total": 42,
  "alertas": [
+  {
+   "id": "caudal-AN540-2026122304",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en CIDACOS",
+   "detalle": "De 0.97 a 2.40 m³/s (+147 %) en la estación CIDACOS EN OLITE.",
+   "zona": "Navarra",
+   "lat": 42.48331,
+   "lon": -1.64074,
+   "desde": "2026-12-23T04:09:06.858293+00:00",
+   "hasta": "2026-12-23T16:09:06.858379+00:00"
+  },
+  {
+   "id": "caudal-AN331-2026122304",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en IRANZU",
+   "detalle": "De 0.69 a 1.39 m³/s (+101 %) en la estación IRANZU EN GROCIN.",
+   "zona": "Navarra",
+   "lat": 42.67624,
+   "lon": -1.99365,
+   "desde": "2026-12-23T04:09:06.858719+00:00",
+   "hasta": "2026-12-23T16:09:06.858734+00:00"
+  },
+  {
+   "id": "caudal-AN200-2026122304",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en LINARES",
+   "detalle": "De 0.17 a 0.48 m³/s (+182 %) en la estación LINARES EN TORRES DEL RIO.",
+   "zona": "Navarra",
+   "lat": 42.52895,
+   "lon": -2.26602,
+   "desde": "2026-12-23T04:09:06.858813+00:00",
+   "hasta": "2026-12-23T16:09:06.858827+00:00"
+  },
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
    "tipo": "meteo",
@@ -25,6 +61,18 @@
    "hasta": "2026-12-24T07:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
+  },
+  {
+   "id": "caudal-AN311-2026122304",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en EGA",
+   "detalle": "De 10.83 a 19.63 m³/s (+81 %) en la estación EGA EN ARQUIJAS.",
+   "zona": "Navarra",
+   "lat": 42.68192,
+   "lon": -2.28455,
+   "desde": "2026-12-23T04:09:06.858514+00:00",
+   "hasta": "2026-12-23T16:09:06.858531+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
