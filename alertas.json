@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T01:37:37.605829+00:00",
- "total": 47,
+ "generado": "2026-12-23T02:07:57.677487+00:00",
+ "total": 39,
  "alertas": [
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
@@ -27,18 +27,6 @@
    "lon": 3.8818957
   },
   {
-   "id": "caudal-080615-009-2026122301",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 0.80 a 1.32 m³/s (+65 %) en la estación Castellgalí.",
-   "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2026-12-23T01:37:36.576767+00:00",
-   "hasta": "2026-12-23T13:37:36.576845+00:00"
-  },
-  {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
@@ -49,18 +37,6 @@
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Bizkaia litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Bizkaia litoral",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
   },
   {
    "id": "meteo-Costa - Estrecho-costero-2026-12-24",
@@ -75,18 +51,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Gipuzkoa litoral-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Gipuzkoa litoral",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
-  },
-  {
    "id": "meteo-Costa - Ibiza y Formentera-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -97,18 +61,6 @@
    "hasta": "2026-12-23T10:59:59+00:00",
    "lat": 36.5466993,
    "lon": -4.6304506
-  },
-  {
-   "id": "meteo-Costa - Litoral cántabro-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral cántabro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral cántabro",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Litoral gaditano-costero-2026-12-24",
@@ -131,30 +83,6 @@
    "zona": "Costa - Litoral norte de Alicante",
    "desde": "2026-12-22T14:00:00+00:00",
    "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-22T10:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -195,14 +123,14 @@
    "lon": -4.5107078
   },
   {
-   "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-22",
+   "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sierra Tramontana",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
+   "desde": "2026-12-23T10:00:00+00:00",
+   "hasta": "2026-12-23T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -217,18 +145,6 @@
    "hasta": "2026-12-23T02:59:59+00:00",
    "lat": 43.2445841,
    "lon": -3.2608562
-  },
-  {
-   "id": "meteo-Ibérica riojana-nieve-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌨️ Nieve en Ibérica riojana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica riojana",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
-   "lat": 43.3449418,
-   "lon": -3.8501864
   },
   {
    "id": "meteo-Bierzo de León-niebla-2026-12-23",
@@ -361,18 +277,6 @@
    "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 41.6686078,
    "lon": -4.7113905
-  },
-  {
-   "id": "meteo-Ibiza y Formentera-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibiza y Formentera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibiza y Formentera",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T01:59:59+00:00",
-   "lat": 38.9124347,
-   "lon": 1.4352466
   },
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-22",
