@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T17:17:27.719987+00:00",
- "total": 21,
+ "generado": "2026-12-23T17:47:37.696450+00:00",
+ "total": 22,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
@@ -241,6 +241,18 @@
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
+  },
+  {
+   "id": "meteo-Sur de Huesca-niebla-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Huesca",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-24T22:59:59+00:00",
+   "lat": 42.6307304,
+   "lon": 0.4266166
   },
   {
    "id": "meteo-Menorca-viento-2026-12-23",
