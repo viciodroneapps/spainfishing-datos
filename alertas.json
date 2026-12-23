@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T16:47:07.740550+00:00",
- "total": 22,
+ "generado": "2026-12-23T17:17:27.719987+00:00",
+ "total": 21,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
@@ -107,18 +107,6 @@
    "zona": "Costa - Oeste de A Coruña",
    "desde": "2026-12-24T03:00:00+00:00",
    "hasta": "2026-12-24T12:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Sierra Tramontana-costero-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Sierra Tramontana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Sierra Tramontana",
-   "desde": "2026-12-23T10:00:00+00:00",
-   "hasta": "2026-12-23T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
