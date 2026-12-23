@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-23T12:44:37.717170+00:00",
+ "generado": "2026-12-23T13:14:57.629625+00:00",
  "total": 25,
  "alertas": [
+  {
+   "id": "caudal-082747-007-2026122313",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 1.72 a 2.58 m³/s (+50 %) en la estación Súria (Cardener).",
+   "zona": "Catalunya",
+   "lat": 41.81351,
+   "lon": 1.76273,
+   "desde": "2026-12-23T13:14:56.479118+00:00",
+   "hasta": "2026-12-24T01:14:56.479202+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
    "tipo": "meteo",
@@ -265,18 +277,6 @@
    "hasta": "2026-12-24T22:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
-  },
-  {
-   "id": "meteo-Ampurdán-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ampurdán",
-   "desde": "2026-12-22T11:00:00+00:00",
-   "hasta": "2026-12-23T12:59:59+00:00",
-   "lat": 41.9465681,
-   "lon": 3.0858988
   },
   {
    "id": "meteo-Menorca-viento-2026-12-23",
