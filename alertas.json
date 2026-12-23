@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-23T10:12:57.619144+00:00",
- "total": 25,
+ "generado": "2026-12-23T10:43:17.685380+00:00",
+ "total": 27,
  "alertas": [
-  {
-   "id": "meteo-Costa - Menorca-costero-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Menorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Menorca",
-   "desde": "2026-12-23T23:00:00+00:00",
-   "hasta": "2026-12-24T07:59:59+00:00",
-   "lat": 40.0256036,
-   "lon": 3.8818957
-  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
    "tipo": "meteo",
@@ -99,6 +87,18 @@
    "lon": -4.7034784
   },
   {
+   "id": "meteo-Costa - Menorca-costero-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Menorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Menorca",
+   "desde": "2026-12-24T08:00:00+00:00",
+   "hasta": "2026-12-24T10:59:59+00:00",
+   "lat": 40.0256036,
+   "lon": 3.8818957
+  },
+  {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
@@ -117,7 +117,7 @@
    "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Norte y nordeste de Mallorca",
-   "desde": "2026-12-23T23:00:00+00:00",
+   "desde": "2026-12-23T15:00:00+00:00",
    "hasta": "2026-12-24T07:59:59+00:00",
    "lat": 36.6178891,
    "lon": -4.5107078
@@ -166,7 +166,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bierzo de León",
    "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "hasta": "2026-12-24T10:59:59+00:00",
    "lat": 42.5102886,
    "lon": -6.6723942
   },
@@ -183,6 +183,18 @@
    "lon": -7.5693139
   },
   {
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Depresión central de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Lleida",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-24T22:59:59+00:00",
+   "lat": 42.5793188,
+   "lon": 1.0835264
+  },
+  {
    "id": "meteo-Meseta de Burgos-niebla-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
@@ -190,7 +202,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Burgos",
    "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "hasta": "2026-12-24T10:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -202,7 +214,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de León",
    "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "hasta": "2026-12-24T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
   },
@@ -214,9 +226,21 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
    "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "hasta": "2026-12-24T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
+  },
+  {
+   "id": "meteo-Meseta de Salamanca-niebla-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de Salamanca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Salamanca",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-24T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Meseta de Soria-niebla-2026-12-23",
@@ -226,31 +250,31 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Soria",
    "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "hasta": "2026-12-24T10:59:59+00:00",
    "lat": 41.1553053,
    "lon": -2.3308056
   },
   {
-   "id": "meteo-Meseta de Valladolid-niebla-2026-12-23",
+   "id": "meteo-Meseta de Valladolid-niebla-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-24T22:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
   },
   {
-   "id": "meteo-Meseta de Zamora-niebla-2026-12-23",
+   "id": "meteo-Meseta de Zamora-niebla-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-24T22:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
   },
@@ -267,14 +291,14 @@
    "lon": 3.0858988
   },
   {
-   "id": "meteo-Menorca-viento-2026-12-22",
+   "id": "meteo-Menorca-viento-2026-12-23",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Menorca",
-   "desde": "2026-12-22T15:00:00+00:00",
-   "hasta": "2026-12-23T22:59:59+00:00",
+   "desde": "2026-12-23T10:00:00+00:00",
+   "hasta": "2026-12-24T01:59:59+00:00",
    "lat": 39.9492572,
    "lon": 4.0499642
   },
