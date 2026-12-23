@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-23T04:39:27.595658+00:00",
- "total": 39,
+ "generado": "2026-12-23T05:09:37.624762+00:00",
+ "total": 28,
  "alertas": [
-  {
-   "id": "caudal-170600-001_1-2026122304",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.24 a 1.71 m³/s (+612 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-23T04:39:26.514033+00:00",
-   "hasta": "2026-12-23T16:39:26.514105+00:00"
-  },
   {
    "id": "meteo-Costa - Levante mallorquín-costero-2026-12-22",
    "tipo": "meteo",
@@ -87,18 +75,6 @@
    "lon": -16.4551419
   },
   {
-   "id": "meteo-Costa - Litoral norte de Alicante-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral norte de Alicante",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral norte de Alicante",
-   "desde": "2026-12-22T14:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Costa - Litoral sur de Girona-costero-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -107,18 +83,6 @@
    "zona": "Costa - Litoral sur de Girona",
    "desde": "2026-12-22T17:00:00+00:00",
    "hasta": "2026-12-23T13:59:59+00:00",
-   "lat": 36.4905837,
-   "lon": -4.7034784
-  },
-  {
-   "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral sur de Tarragona",
-   "desde": "2026-12-22T09:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
   },
@@ -219,18 +183,6 @@
    "lon": -5.7546723
   },
   {
-   "id": "meteo-Altiplano de Murcia-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Altiplano de Murcia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Altiplano de Murcia",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Ampurdán-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -241,18 +193,6 @@
    "hasta": "2026-12-23T12:59:59+00:00",
    "lat": 41.9465681,
    "lon": 3.0858988
-  },
-  {
-   "id": "meteo-Campo de Cartagena y Mazarrón-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Campo de Cartagena y Mazarrón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Campo de Cartagena y Mazarrón",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": 37.6479217,
-   "lon": -1.1499523
   },
   {
    "id": "meteo-Centro de Huesca-viento-2026-12-22",
@@ -303,30 +243,6 @@
    "lon": 4.0499642
   },
   {
-   "id": "meteo-Nacimiento y Campo de Tabernas-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Nacimiento y Campo de Tabernas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Nacimiento y Campo de Tabernas",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Noroeste de Murcia-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Noroeste de Murcia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de Murcia",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": 38.1046979,
-   "lon": -1.861118
-  },
-  {
    "id": "meteo-Norte y nordeste de Mallorca-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -375,18 +291,6 @@
    "lon": 0.4202897
   },
   {
-   "id": "meteo-Poniente y Almería Capital-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Poniente y Almería Capital",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Poniente y Almería Capital",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": 36.7522872,
-   "lon": -2.685278
-  },
-  {
    "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-22",
    "tipo": "meteo",
    "severidad": "media",
@@ -433,42 +337,6 @@
    "hasta": "2026-12-23T06:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
-  },
-  {
-   "id": "meteo-Valle del Almanzora y Los Vélez-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle del Almanzora y Los Vélez",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Almanzora y Los Vélez",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": 37.3788641,
-   "lon": -2.1347686
-  },
-  {
-   "id": "meteo-Valle del Guadalentín, Lorca y Águilas-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Valle del Guadalentín, Lorca y Águilas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valle del Guadalentín, Lorca y Águilas",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": 37.6278508,
-   "lon": -1.6732707
-  },
-  {
-   "id": "meteo-Vega del Segura-viento-2026-12-22",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Vega del Segura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vega del Segura",
-   "desde": "2026-12-22T17:00:00+00:00",
-   "hasta": "2026-12-23T04:59:59+00:00",
-   "lat": 38.0899985,
-   "lon": -0.65381
   }
  ]
 }
