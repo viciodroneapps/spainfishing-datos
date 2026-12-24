@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-24T02:53:27.474847+00:00",
- "total": 27,
+ "generado": "2026-12-24T03:23:37.405830+00:00",
+ "total": 26,
  "alertas": [
   {
    "id": "meteo-El Hierro-viento-2026-12-25",
@@ -13,18 +13,6 @@
    "hasta": "2026-12-25T15:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
-  },
-  {
-   "id": "caudal-081580-004-2026122402",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIERA DE RUBÍ",
-   "detalle": "De 0.73 a 1.15 m³/s (+57 %) en la estación El Papiol (riera de Rubí).",
-   "zona": "Catalunya",
-   "lat": 41.44886,
-   "lon": 1.99566,
-   "desde": "2026-12-24T02:53:26.467977+00:00",
-   "hasta": "2026-12-24T14:53:26.468059+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-24",
