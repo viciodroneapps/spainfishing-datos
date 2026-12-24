@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-24T21:35:17.469691+00:00",
- "total": 27,
+ "generado": "2026-12-24T22:05:37.536303+00:00",
+ "total": 28,
  "alertas": [
+  {
+   "id": "caudal-251116-004-2026122422",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIERA AIGUA DE VALLS",
+   "detalle": "De 0.35 a 0.77 m³/s (+120 %) en la estación Guixers (Aigua de Valls).",
+   "zona": "Catalunya",
+   "lat": 42.13594,
+   "lon": 1.67311,
+   "desde": "2026-12-24T22:05:36.611642+00:00",
+   "hasta": "2026-12-25T10:05:36.611721+00:00"
+  },
   {
    "id": "meteo-El Hierro-viento-2026-12-25",
    "tipo": "meteo",
