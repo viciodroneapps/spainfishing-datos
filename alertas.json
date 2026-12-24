@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-24T07:56:37.504439+00:00",
- "total": 26,
+ "generado": "2026-12-24T08:26:57.648240+00:00",
+ "total": 25,
  "alertas": [
   {
    "id": "meteo-Costa - Estrecho-costero-2026-12-24",
@@ -85,18 +85,6 @@
    "hasta": "2026-12-24T12:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
-  },
-  {
-   "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Norte y nordeste de Mallorca",
-   "desde": "2026-12-23T15:00:00+00:00",
-   "hasta": "2026-12-24T07:59:59+00:00",
-   "lat": 36.6178891,
-   "lon": -4.5107078
   },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-24",
