@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-24T12:59:57.512854+00:00",
- "total": 24,
+ "generado": "2026-12-24T13:30:17.434053+00:00",
+ "total": 20,
  "alertas": [
   {
    "id": "meteo-El Hierro-viento-2026-12-25",
@@ -13,18 +13,6 @@
    "hasta": "2026-12-25T15:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
-  },
-  {
-   "id": "meteo-Costa - A Mariña-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - A Mariña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - A Mariña",
-   "desde": "2026-12-24T03:00:00+00:00",
-   "hasta": "2026-12-24T12:59:59+00:00",
-   "lat": 42.6401242,
-   "lon": -7.6662939
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-24",
@@ -85,42 +73,6 @@
    "hasta": "2026-12-25T08:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
-  },
-  {
-   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Noroeste de A Coruña",
-   "desde": "2026-12-24T03:00:00+00:00",
-   "hasta": "2026-12-24T12:59:59+00:00",
-   "lat": 36.7761393,
-   "lon": -6.3534794
-  },
-  {
-   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Oeste de A Coruña",
-   "desde": "2026-12-24T03:00:00+00:00",
-   "hasta": "2026-12-24T12:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Suroeste de A Coruña-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Suroeste de A Coruña",
-   "desde": "2026-12-24T03:00:00+00:00",
-   "hasta": "2026-12-24T12:59:59+00:00",
-   "lat": 43.3145384,
-   "lon": -8.2492666
   },
   {
    "id": "meteo-Centro de Lugo-niebla-2026-12-24",
