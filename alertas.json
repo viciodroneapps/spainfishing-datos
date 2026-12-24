@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-24T10:58:37.512426+00:00",
- "total": 27,
+ "generado": "2026-12-24T11:28:57.522345+00:00",
+ "total": 24,
  "alertas": [
   {
    "id": "meteo-El Hierro-viento-2026-12-25",
@@ -87,18 +87,6 @@
    "lon": -16.4551419
   },
   {
-   "id": "meteo-Costa - Menorca-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Menorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Menorca",
-   "desde": "2026-12-24T08:00:00+00:00",
-   "hasta": "2026-12-24T10:59:59+00:00",
-   "lat": 40.0256036,
-   "lon": 3.8818957
-  },
-  {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
@@ -133,18 +121,6 @@
    "hasta": "2026-12-24T12:59:59+00:00",
    "lat": 43.3145384,
    "lon": -8.2492666
-  },
-  {
-   "id": "meteo-Bierzo de León-niebla-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Bierzo de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bierzo de León",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-24T10:59:59+00:00",
-   "lat": 42.5102886,
-   "lon": -6.6723942
   },
   {
    "id": "meteo-Centro de Lugo-niebla-2026-12-24",
@@ -217,18 +193,6 @@
    "hasta": "2026-12-25T10:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Meseta de Soria-niebla-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Soria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Soria",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-24T10:59:59+00:00",
-   "lat": 41.1553053,
-   "lon": -2.3308056
   },
   {
    "id": "meteo-Meseta de Valladolid-niebla-2026-12-24",
