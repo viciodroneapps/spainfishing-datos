@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-24T08:57:17.503425+00:00",
+ "generado": "2026-12-24T09:57:57.509521+00:00",
  "total": 25,
  "alertas": [
-  {
-   "id": "meteo-Costa - Estrecho-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Estrecho",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Estrecho",
-   "desde": "2026-12-24T15:00:00+00:00",
-   "hasta": "2026-12-24T20:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
   {
    "id": "meteo-El Hierro-viento-2026-12-25",
    "tipo": "meteo",
@@ -51,6 +39,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Costa - Estrecho-costero-2026-12-24",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Estrecho",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Estrecho",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-25T08:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa - Litoral gaditano-costero-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
@@ -58,7 +58,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral gaditano",
    "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "hasta": "2026-12-25T08:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
   },
@@ -123,14 +123,14 @@
    "lon": -6.6723942
   },
   {
-   "id": "meteo-Centro de Lugo-niebla-2026-12-23",
+   "id": "meteo-Centro de Lugo-niebla-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Centro de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
-   "desde": "2026-12-23T21:00:00+00:00",
-   "hasta": "2026-12-24T08:59:59+00:00",
+   "desde": "2026-12-24T21:00:00+00:00",
+   "hasta": "2026-12-25T08:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
   },
