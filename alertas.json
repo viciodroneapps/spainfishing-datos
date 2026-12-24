@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-24T01:52:47.558357+00:00",
- "total": 27,
+ "generado": "2026-12-24T02:23:07.341456+00:00",
+ "total": 26,
  "alertas": [
   {
    "id": "meteo-El Hierro-viento-2026-12-25",
@@ -301,18 +301,6 @@
    "hasta": "2026-12-25T13:59:59+00:00",
    "lat": 29.0397081,
    "lon": -13.6362916
-  },
-  {
-   "id": "meteo-Menorca-viento-2026-12-23",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Menorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Menorca",
-   "desde": "2026-12-23T10:00:00+00:00",
-   "hasta": "2026-12-24T01:59:59+00:00",
-   "lat": 39.9492572,
-   "lon": 4.0499642
   },
   {
    "id": "meteo-Área metropolitana de Tenerife-viento-2026-12-25",
