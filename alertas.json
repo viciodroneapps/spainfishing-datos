@@ -1,54 +1,18 @@
 {
- "generado": "2026-12-24T22:35:57.482939+00:00",
- "total": 27,
+ "generado": "2026-12-24T23:06:17.428835+00:00",
+ "total": 20,
  "alertas": [
   {
-   "id": "meteo-El Hierro-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en El Hierro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "El Hierro",
-   "desde": "2026-12-25T06:00:00+00:00",
-   "hasta": "2026-12-25T15:59:59+00:00",
-   "lat": 27.7435084,
-   "lon": -18.0381796
-  },
-  {
-   "id": "meteo-Costa - A Mariña-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - A Mariña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - A Mariña",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": 42.6401242,
-   "lon": -7.6662939
-  },
-  {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-24",
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
-   "desde": "2026-12-24T10:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
+   "desde": "2026-12-25T14:00:00+00:00",
+   "hasta": "2026-12-25T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Bizkaia litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Bizkaia litoral",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
   },
   {
    "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-25",
@@ -75,18 +39,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Gipuzkoa litoral-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Gipuzkoa litoral",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
-  },
-  {
    "id": "meteo-Costa - La Gomera-costero-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
@@ -99,18 +51,6 @@
    "lon": -13.4893018
   },
   {
-   "id": "meteo-Costa - Litoral cántabro-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral cántabro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral cántabro",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Costa - Litoral gaditano-costero-2026-12-24",
    "tipo": "meteo",
    "severidad": "media",
@@ -121,42 +61,6 @@
    "hasta": "2026-12-25T08:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
-  },
-  {
-   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Noroeste de A Coruña",
-   "desde": "2026-12-24T17:00:00+00:00",
-   "hasta": "2026-12-24T22:59:59+00:00",
-   "lat": 36.7761393,
-   "lon": -6.3534794
   },
   {
    "id": "meteo-Centro de Lugo-niebla-2026-12-24",
@@ -265,6 +169,18 @@
    "hasta": "2026-12-25T10:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
+  },
+  {
+   "id": "meteo-El Hierro-viento-2026-12-26",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en El Hierro",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "El Hierro",
+   "desde": "2026-12-26T00:00:00+00:00",
+   "hasta": "2026-12-26T18:59:59+00:00",
+   "lat": 27.7435084,
+   "lon": -18.0381796
   },
   {
    "id": "meteo-Este de La Palma-viento-2026-12-25",
