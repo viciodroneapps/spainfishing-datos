@@ -1,18 +1,54 @@
 {
- "generado": "2026-12-25T22:51:17.315463+00:00",
- "total": 7,
+ "generado": "2026-12-25T23:21:28.407748+00:00",
+ "total": 20,
  "alertas": [
   {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
    "tipo": "meteo",
-   "severidad": "media",
+   "severidad": "alta",
    "titulo": "🌊 Costero en Costa - Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Ampurdán",
-   "desde": "2026-12-25T11:00:00+00:00",
-   "hasta": "2026-12-26T00:59:59+00:00",
+   "desde": "2026-12-27T08:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral sur de Tarragona",
+   "desde": "2026-12-27T14:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 36.4905837,
+   "lon": -4.7034784
+  },
+  {
+   "id": "meteo-Costa - Menorca-costero-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Menorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Menorca",
+   "desde": "2026-12-27T17:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 40.0256036,
+   "lon": 3.8818957
+  },
+  {
+   "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Norte y nordeste de Mallorca",
+   "desde": "2026-12-27T17:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 36.6178891,
+   "lon": -4.5107078
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-25",
@@ -63,6 +99,18 @@
    "lon": -5.7546723
   },
   {
+   "id": "meteo-Bajo Aragón de Teruel-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Bajo Aragón de Teruel",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bajo Aragón de Teruel",
+   "desde": "2026-12-27T11:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 40.8659417,
+   "lon": -0.0990654
+  },
+  {
    "id": "meteo-Cumbres de La Palma-viento-2026-12-26",
    "tipo": "meteo",
    "severidad": "media",
@@ -75,6 +123,18 @@
    "lon": -15.6474429
   },
   {
+   "id": "meteo-Depresión central de Tarragona-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Depresión central de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Tarragona",
+   "desde": "2026-12-27T11:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-El Hierro-viento-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
@@ -85,6 +145,102 @@
    "hasta": "2026-12-26T18:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
+  },
+  {
+   "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Interior norte de Castellón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Interior norte de Castellón",
+   "desde": "2026-12-27T17:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 39.9713787,
+   "lon": 0.0208627
+  },
+  {
+   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral sur de Tarragona",
+   "desde": "2026-12-27T05:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 41.0648726,
+   "lon": 1.078918
+  },
+  {
+   "id": "meteo-Pirineo de Girona-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Pirineo de Girona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Pirineo de Girona",
+   "desde": "2026-12-27T08:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 42.2629678,
+   "lon": 2.95868
+  },
+  {
+   "id": "meteo-Pirineo de Lleida-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Pirineo de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Pirineo de Lleida",
+   "desde": "2026-12-27T08:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 41.6036632,
+   "lon": 0.6434464
+  },
+  {
+   "id": "meteo-Pirineo oscense-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Pirineo oscense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Pirineo oscense",
+   "desde": "2026-12-27T08:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 42.6687275,
+   "lon": 0.4202897
+  },
+  {
+   "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Prelitoral sur de Tarragona",
+   "desde": "2026-12-27T17:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 37.3760269,
+   "lon": -5.9862631
+  },
+  {
+   "id": "meteo-Ribera del Ebro de Zaragoza-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ribera del Ebro de Zaragoza",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ribera del Ebro de Zaragoza",
+   "desde": "2026-12-27T11:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 41.8012866,
+   "lon": -1.221153
+  },
+  {
+   "id": "meteo-Sur de Huesca-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sur de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Huesca",
+   "desde": "2026-12-27T11:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 42.6307304,
+   "lon": 0.4266166
   }
  ]
 }
