@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T15:46:37.381432+00:00",
- "total": 8,
+ "generado": "2026-12-25T16:17:07.400207+00:00",
+ "total": 6,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -13,30 +13,6 @@
    "hasta": "2026-12-26T00:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Este, sur y oeste de Tenerife-costero-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Este, sur y oeste de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Este, sur y oeste de Tenerife",
-   "desde": "2026-12-25T04:00:00+00:00",
-   "hasta": "2026-12-25T15:59:59+00:00",
-   "lat": 28.4595135,
-   "lon": -16.2782677
-  },
-  {
-   "id": "meteo-Costa - La Gomera-costero-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - La Gomera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - La Gomera",
-   "desde": "2026-12-25T04:00:00+00:00",
-   "hasta": "2026-12-25T15:59:59+00:00",
-   "lat": 29.0021078,
-   "lon": -13.4893018
   },
   {
    "id": "meteo-Meseta de Palencia-niebla-2026-12-25",
