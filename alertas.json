@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T10:13:17.394121+00:00",
- "total": 17,
+ "generado": "2026-12-25T10:43:37.278855+00:00",
+ "total": 18,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -10,7 +10,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
    "desde": "2026-12-25T11:00:00+00:00",
-   "hasta": "2026-12-25T22:59:59+00:00",
+   "hasta": "2026-12-26T00:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -75,14 +75,14 @@
    "lon": -4.5100396
   },
   {
-   "id": "meteo-Meseta de Palencia-niebla-2026-12-24",
+   "id": "meteo-Meseta de Palencia-niebla-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
+   "desde": "2026-12-25T21:00:00+00:00",
+   "hasta": "2026-12-26T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
   },
@@ -99,14 +99,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Meseta de Valladolid-niebla-2026-12-24",
+   "id": "meteo-Meseta de Valladolid-niebla-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
+   "desde": "2026-12-25T21:00:00+00:00",
+   "hasta": "2026-12-26T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
   },
@@ -118,7 +118,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
    "desde": "2026-12-25T21:00:00+00:00",
-   "hasta": "2026-12-25T22:59:59+00:00",
+   "hasta": "2026-12-26T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
   },
@@ -135,13 +135,25 @@
    "lon": 0.4266166
   },
   {
-   "id": "meteo-El Hierro-viento-2026-12-26",
+   "id": "meteo-Cumbres de La Palma-viento-2026-12-26",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Cumbres de La Palma",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cumbres de La Palma",
+   "desde": "2026-12-26T19:00:00+00:00",
+   "hasta": "2026-12-26T23:59:59+00:00",
+   "lat": 28.022993,
+   "lon": -15.6474429
+  },
+  {
+   "id": "meteo-El Hierro-viento-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en El Hierro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "El Hierro",
-   "desde": "2026-12-26T00:00:00+00:00",
+   "desde": "2026-12-25T16:00:00+00:00",
    "hasta": "2026-12-26T18:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
