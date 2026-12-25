@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T14:46:07.404701+00:00",
- "total": 10,
+ "generado": "2026-12-25T15:16:27.427261+00:00",
+ "total": 8,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -97,30 +97,6 @@
    "hasta": "2026-12-26T18:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
-  },
-  {
-   "id": "meteo-La Gomera-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en La Gomera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "La Gomera",
-   "desde": "2026-12-25T06:00:00+00:00",
-   "hasta": "2026-12-25T14:59:59+00:00",
-   "lat": 28.1192356,
-   "lon": -17.2257471
-  },
-  {
-   "id": "meteo-Área metropolitana de Tenerife-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Área metropolitana de Tenerife",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Área metropolitana de Tenerife",
-   "desde": "2026-12-25T06:00:00+00:00",
-   "hasta": "2026-12-25T14:59:59+00:00",
-   "lat": 37.984994,
-   "lon": -1.1545398
   }
  ]
 }
