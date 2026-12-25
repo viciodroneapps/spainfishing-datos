@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T13:45:27.292032+00:00",
- "total": 13,
+ "generado": "2026-12-25T14:15:37.411526+00:00",
+ "total": 10,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -99,30 +99,6 @@
    "lon": -18.0381796
   },
   {
-   "id": "meteo-Este de La Palma-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Este de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Este de La Palma",
-   "desde": "2026-12-25T08:00:00+00:00",
-   "hasta": "2026-12-25T13:59:59+00:00",
-   "lat": 37.3823747,
-   "lon": -5.9115413
-  },
-  {
-   "id": "meteo-Fuerteventura-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Fuerteventura",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Fuerteventura",
-   "desde": "2026-12-25T03:00:00+00:00",
-   "hasta": "2026-12-25T13:59:59+00:00",
-   "lat": 28.4003769,
-   "lon": -14.0048697
-  },
-  {
    "id": "meteo-La Gomera-viento-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
@@ -133,18 +109,6 @@
    "hasta": "2026-12-25T14:59:59+00:00",
    "lat": 28.1192356,
    "lon": -17.2257471
-  },
-  {
-   "id": "meteo-Lanzarote-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Lanzarote",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Lanzarote",
-   "desde": "2026-12-25T03:00:00+00:00",
-   "hasta": "2026-12-25T13:59:59+00:00",
-   "lat": 29.0397081,
-   "lon": -13.6362916
   },
   {
    "id": "meteo-Área metropolitana de Tenerife-viento-2026-12-25",
