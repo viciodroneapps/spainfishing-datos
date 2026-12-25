@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T17:47:57.261356+00:00",
- "total": 6,
+ "generado": "2026-12-25T18:18:17.581233+00:00",
+ "total": 7,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -13,6 +13,18 @@
    "hasta": "2026-12-26T00:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-25",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Depresión central de Lleida",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Depresión central de Lleida",
+   "desde": "2026-12-25T21:00:00+00:00",
+   "hasta": "2026-12-26T10:59:59+00:00",
+   "lat": 42.5793188,
+   "lon": 1.0835264
   },
   {
    "id": "meteo-Meseta de Palencia-niebla-2026-12-25",
