@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T10:43:37.278855+00:00",
- "total": 18,
+ "generado": "2026-12-25T11:13:57.334360+00:00",
+ "total": 13,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -39,42 +39,6 @@
    "lon": -13.4893018
   },
   {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Depresión central de Lleida",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Depresión central de Lleida",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
-   "lat": 42.5793188,
-   "lon": 1.0835264
-  },
-  {
-   "id": "meteo-Meseta de Burgos-niebla-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Burgos",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Meseta de León-niebla-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de León",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
    "id": "meteo-Meseta de Palencia-niebla-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
@@ -85,18 +49,6 @@
    "hasta": "2026-12-26T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Salamanca-niebla-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Salamanca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Salamanca",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Meseta de Valladolid-niebla-2026-12-25",
@@ -121,18 +73,6 @@
    "hasta": "2026-12-26T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
-  },
-  {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Huesca",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T10:59:59+00:00",
-   "lat": 42.6307304,
-   "lon": 0.4266166
   },
   {
    "id": "meteo-Cumbres de La Palma-viento-2026-12-26",
