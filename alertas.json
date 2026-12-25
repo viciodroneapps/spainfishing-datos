@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T08:42:17.334920+00:00",
- "total": 20,
+ "generado": "2026-12-25T09:12:37.529620+00:00",
+ "total": 17,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-25",
@@ -27,18 +27,6 @@
    "lon": -16.2782677
   },
   {
-   "id": "meteo-Costa - Estrecho-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Estrecho",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Estrecho",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T08:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Costa - La Gomera-costero-2026-12-25",
    "tipo": "meteo",
    "severidad": "media",
@@ -49,30 +37,6 @@
    "hasta": "2026-12-25T15:59:59+00:00",
    "lat": 29.0021078,
    "lon": -13.4893018
-  },
-  {
-   "id": "meteo-Costa - Litoral gaditano-costero-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral gaditano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral gaditano",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T08:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
-  },
-  {
-   "id": "meteo-Centro de Lugo-niebla-2026-12-24",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Centro de Lugo",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Centro de Lugo",
-   "desde": "2026-12-24T21:00:00+00:00",
-   "hasta": "2026-12-25T08:59:59+00:00",
-   "lat": 43.012483,
-   "lon": -7.5693139
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-24",
