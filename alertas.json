@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-26T17:02:37.283377+00:00",
- "total": 22,
+ "generado": "2026-12-26T17:32:57.445834+00:00",
+ "total": 23,
  "alertas": [
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
@@ -69,7 +69,7 @@
    "titulo": "🌫️ Niebla en Meseta de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
-   "desde": "2026-12-26T23:00:00+00:00",
+   "desde": "2026-12-26T21:00:00+00:00",
    "hasta": "2026-12-27T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
@@ -93,7 +93,7 @@
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-26T23:00:00+00:00",
+   "desde": "2026-12-26T21:00:00+00:00",
    "hasta": "2026-12-27T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
@@ -105,7 +105,7 @@
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-26T23:00:00+00:00",
+   "desde": "2026-12-26T21:00:00+00:00",
    "hasta": "2026-12-27T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
@@ -141,7 +141,7 @@
    "titulo": "💨 Viento en Bajo Aragón de Teruel",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Bajo Aragón de Teruel",
-   "desde": "2026-12-27T11:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 40.8659417,
    "lon": -0.0990654
@@ -165,7 +165,7 @@
    "titulo": "💨 Viento en Depresión central de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Tarragona",
-   "desde": "2026-12-27T11:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -181,6 +181,18 @@
    "hasta": "2026-12-26T18:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
+  },
+  {
+   "id": "meteo-Litoral norte de Castellón-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral norte de Castellón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral norte de Castellón",
+   "desde": "2026-12-27T05:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 39.9868408,
+   "lon": 0.0253423
   },
   {
    "id": "meteo-Litoral sur de Tarragona-viento-2026-12-27",
@@ -249,7 +261,7 @@
    "titulo": "💨 Viento en Ribera del Ebro de Zaragoza",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ribera del Ebro de Zaragoza",
-   "desde": "2026-12-27T11:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 41.8012866,
    "lon": -1.221153
@@ -261,7 +273,7 @@
    "titulo": "💨 Viento en Sur de Huesca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Huesca",
-   "desde": "2026-12-27T11:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
