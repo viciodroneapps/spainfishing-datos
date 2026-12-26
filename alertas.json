@@ -1,16 +1,28 @@
 {
- "generado": "2026-12-26T10:28:37.487687+00:00",
+ "generado": "2026-12-26T10:58:57.354825+00:00",
  "total": 22,
  "alertas": [
   {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
+   "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
    "tipo": "meteo",
    "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Ampurdán",
+   "titulo": "💨 Viento en Interior norte de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Interior norte de Castellón",
+   "desde": "2026-12-27T05:00:00+00:00",
+   "hasta": "2026-12-27T16:59:59+00:00",
+   "lat": 39.9713787,
+   "lon": 0.0208627
+  },
+  {
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
-   "desde": "2026-12-27T08:00:00+00:00",
-   "hasta": "2026-12-27T22:59:59+00:00",
+   "desde": "2026-12-27T01:00:00+00:00",
+   "hasta": "2026-12-27T07:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -33,32 +45,20 @@
    "titulo": "🌊 Costero en Costa - Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Menorca",
-   "desde": "2026-12-27T17:00:00+00:00",
+   "desde": "2026-12-27T16:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
   },
   {
-   "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Norte y nordeste de Mallorca",
-   "desde": "2026-12-27T17:00:00+00:00",
-   "hasta": "2026-12-27T22:59:59+00:00",
-   "lat": 36.6178891,
-   "lon": -4.5107078
-  },
-  {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-25",
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-26",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-25T21:00:00+00:00",
-   "hasta": "2026-12-26T10:59:59+00:00",
+   "desde": "2026-12-26T23:00:00+00:00",
+   "hasta": "2026-12-27T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
   },
@@ -123,6 +123,18 @@
    "lon": -5.6401978
   },
   {
+   "id": "meteo-Ampurdán-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ampurdán",
+   "desde": "2026-12-27T05:00:00+00:00",
+   "hasta": "2026-12-27T16:59:59+00:00",
+   "lat": 41.9465681,
+   "lon": 3.0858988
+  },
+  {
    "id": "meteo-Bajo Aragón de Teruel-viento-2026-12-27",
    "tipo": "meteo",
    "severidad": "media",
@@ -142,7 +154,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cumbres de La Palma",
    "desde": "2026-12-26T19:00:00+00:00",
-   "hasta": "2026-12-26T23:59:59+00:00",
+   "hasta": "2026-12-27T05:59:59+00:00",
    "lat": 28.022993,
    "lon": -15.6474429
   },
@@ -169,18 +181,6 @@
    "hasta": "2026-12-26T18:59:59+00:00",
    "lat": 27.7435084,
    "lon": -18.0381796
-  },
-  {
-   "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Interior norte de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior norte de Castellón",
-   "desde": "2026-12-27T17:00:00+00:00",
-   "hasta": "2026-12-27T22:59:59+00:00",
-   "lat": 39.9713787,
-   "lon": 0.0208627
   },
   {
    "id": "meteo-Litoral sur de Tarragona-viento-2026-12-27",
