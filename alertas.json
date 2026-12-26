@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T18:03:17.436449+00:00",
+ "generado": "2026-12-26T18:33:37.328103+00:00",
  "total": 23,
  "alertas": [
   {
@@ -154,7 +154,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cumbres de La Palma",
    "desde": "2026-12-26T19:00:00+00:00",
-   "hasta": "2026-12-27T05:59:59+00:00",
+   "hasta": "2026-12-27T07:59:59+00:00",
    "lat": 28.022993,
    "lon": -15.6474429
   },
