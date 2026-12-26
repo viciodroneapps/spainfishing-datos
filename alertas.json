@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-26T18:33:37.328103+00:00",
+ "generado": "2026-12-26T19:03:57.443297+00:00",
  "total": 23,
  "alertas": [
+  {
+   "id": "caudal-251116-004-2026122619",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIERA AIGUA DE VALLS",
+   "detalle": "De 0.35 a 0.73 m³/s (+108 %) en la estación Guixers (Aigua de Valls).",
+   "zona": "Catalunya",
+   "lat": 42.13594,
+   "lon": 1.67311,
+   "desde": "2026-12-26T19:03:56.526662+00:00",
+   "hasta": "2026-12-27T07:03:56.526744+00:00"
+  },
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
    "tipo": "meteo",
@@ -169,18 +181,6 @@
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-El Hierro-viento-2026-12-25",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en El Hierro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "El Hierro",
-   "desde": "2026-12-25T16:00:00+00:00",
-   "hasta": "2026-12-26T18:59:59+00:00",
-   "lat": 27.7435084,
-   "lon": -18.0381796
   },
   {
    "id": "meteo-Litoral norte de Castellón-viento-2026-12-27",
