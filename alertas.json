@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-26T21:05:17.351334+00:00",
- "total": 23,
+ "generado": "2026-12-26T21:35:37.590655+00:00",
+ "total": 22,
  "alertas": [
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
@@ -13,18 +13,6 @@
    "hasta": "2026-12-27T16:59:59+00:00",
    "lat": 39.9713787,
    "lon": 0.0208627
-  },
-  {
-   "id": "caudal-081167-001-2026122621",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 1.98 a 3.33 m³/s (+68 %) en la estación Masies de Roda (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.98436,
-   "lon": 2.28952,
-   "desde": "2026-12-26T21:05:16.534133+00:00",
-   "hasta": "2026-12-27T09:05:16.534207+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
