@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-27T09:43:17.295727+00:00",
- "total": 22,
+ "generado": "2026-12-27T10:13:37.403696+00:00",
+ "total": 23,
  "alertas": [
+  {
+   "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Ampurdán",
+   "desde": "2026-12-27T09:00:00+00:00",
+   "hasta": "2026-12-28T07:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
    "tipo": "meteo",
@@ -13,18 +25,6 @@
    "hasta": "2026-12-27T16:59:59+00:00",
    "lat": 39.9713787,
    "lon": 0.0208627
-  },
-  {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-28",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Ampurdán",
-   "desde": "2026-12-28T08:00:00+00:00",
-   "hasta": "2026-12-28T22:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-27",
@@ -51,14 +51,14 @@
    "lon": 3.8818957
   },
   {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-26",
+   "id": "meteo-Depresión central de Lleida-niebla-2026-12-27",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Depresión central de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Depresión central de Lleida",
-   "desde": "2026-12-26T23:00:00+00:00",
-   "hasta": "2026-12-27T10:59:59+00:00",
+   "desde": "2026-12-27T21:00:00+00:00",
+   "hasta": "2026-12-28T10:59:59+00:00",
    "lat": 42.5793188,
    "lon": 1.0835264
   },
@@ -121,6 +121,18 @@
    "hasta": "2026-12-28T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
+  },
+  {
+   "id": "meteo-Sur de Huesca-niebla-2026-12-28",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Sur de Huesca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sur de Huesca",
+   "desde": "2026-12-28T21:00:00+00:00",
+   "hasta": "2026-12-28T22:59:59+00:00",
+   "lat": 42.6307304,
+   "lon": 0.4266166
   },
   {
    "id": "meteo-Ampurdán-viento-2026-12-27",
@@ -201,7 +213,7 @@
    "titulo": "💨 Viento en Pirineo de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Girona",
-   "desde": "2026-12-27T23:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-28T04:59:59+00:00",
    "lat": 42.2629678,
    "lon": 2.95868
@@ -213,7 +225,7 @@
    "titulo": "💨 Viento en Pirineo de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Lleida",
-   "desde": "2026-12-27T23:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-28T04:59:59+00:00",
    "lat": 41.6036632,
    "lon": 0.6434464
@@ -225,7 +237,7 @@
    "titulo": "💨 Viento en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-27T23:00:00+00:00",
+   "desde": "2026-12-27T09:00:00+00:00",
    "hasta": "2026-12-28T04:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
