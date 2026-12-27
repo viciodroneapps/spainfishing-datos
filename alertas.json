@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-27T16:47:37.293074+00:00",
- "total": 24,
+ "generado": "2026-12-27T17:17:57.641161+00:00",
+ "total": 23,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
@@ -133,18 +133,6 @@
    "hasta": "2026-12-28T22:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
-  },
-  {
-   "id": "meteo-Ampurdán-viento-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ampurdán",
-   "desde": "2026-12-27T05:00:00+00:00",
-   "hasta": "2026-12-27T16:59:59+00:00",
-   "lat": 41.9465681,
-   "lon": 3.0858988
   },
   {
    "id": "meteo-Bajo Aragón de Teruel-viento-2026-12-27",
