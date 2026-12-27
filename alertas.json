@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-27T04:39:57.355626+00:00",
- "total": 24,
+ "generado": "2026-12-27T05:10:17.333522+00:00",
+ "total": 23,
  "alertas": [
-  {
-   "id": "caudal-170600-001_1-2026122704",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.24 a 1.65 m³/s (+587 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-27T04:39:56.518075+00:00",
-   "hasta": "2026-12-27T16:39:56.518155+00:00"
-  },
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
    "tipo": "meteo",
