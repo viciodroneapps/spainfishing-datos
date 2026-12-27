@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T15:16:37.394278+00:00",
+ "generado": "2026-12-27T15:46:57.503896+00:00",
  "total": 24,
  "alertas": [
   {
@@ -13,18 +13,6 @@
    "hasta": "2026-12-28T07:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en Interior norte de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Interior norte de Castellón",
-   "desde": "2026-12-27T05:00:00+00:00",
-   "hasta": "2026-12-27T16:59:59+00:00",
-   "lat": 39.9713787,
-   "lon": 0.0208627
   },
   {
    "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-27",
@@ -183,6 +171,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Interior norte de Castellón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Interior norte de Castellón",
+   "desde": "2026-12-27T15:00:00+00:00",
+   "hasta": "2026-12-27T22:59:59+00:00",
+   "lat": 39.9713787,
+   "lon": 0.0208627
+  },
+  {
    "id": "meteo-Litoral norte de Castellón-viento-2026-12-27",
    "tipo": "meteo",
    "severidad": "media",
@@ -261,7 +261,7 @@
    "titulo": "💨 Viento en Prelitoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-27T17:00:00+00:00",
+   "desde": "2026-12-27T15:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
