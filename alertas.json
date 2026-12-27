@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-27T04:09:37.339779+00:00",
+ "generado": "2026-12-27T04:39:57.355626+00:00",
  "total": 24,
  "alertas": [
+  {
+   "id": "caudal-170600-001_1-2026122704",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU MUGA",
+   "detalle": "De 0.24 a 1.65 m³/s (+587 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
+   "zona": "Catalunya",
+   "lat": 42.34059,
+   "lon": 2.83523,
+   "desde": "2026-12-27T04:39:56.518075+00:00",
+   "hasta": "2026-12-27T16:39:56.518155+00:00"
+  },
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
    "tipo": "meteo",
@@ -13,18 +25,6 @@
    "hasta": "2026-12-27T16:59:59+00:00",
    "lat": 39.9713787,
    "lon": 0.0208627
-  },
-  {
-   "id": "caudal-251116-004-2026122704",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIERA AIGUA DE VALLS",
-   "detalle": "De 0.35 a 0.68 m³/s (+94 %) en la estación Guixers (Aigua de Valls).",
-   "zona": "Catalunya",
-   "lat": 42.13594,
-   "lon": 1.67311,
-   "desde": "2026-12-27T04:09:36.505159+00:00",
-   "hasta": "2026-12-27T16:09:36.505233+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-28",
