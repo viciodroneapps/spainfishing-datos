@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-27T07:41:57.359548+00:00",
- "total": 23,
+ "generado": "2026-12-27T08:12:17.415100+00:00",
+ "total": 22,
  "alertas": [
   {
    "id": "meteo-Interior norte de Castellón-viento-2026-12-27",
@@ -33,7 +33,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Tarragona",
-   "desde": "2026-12-27T14:00:00+00:00",
+   "desde": "2026-12-27T11:00:00+00:00",
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -145,18 +145,6 @@
    "hasta": "2026-12-27T22:59:59+00:00",
    "lat": 40.8659417,
    "lon": -0.0990654
-  },
-  {
-   "id": "meteo-Cumbres de La Palma-viento-2026-12-26",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cumbres de La Palma",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cumbres de La Palma",
-   "desde": "2026-12-26T19:00:00+00:00",
-   "hasta": "2026-12-27T07:59:59+00:00",
-   "lat": 28.022993,
-   "lon": -15.6474429
   },
   {
    "id": "meteo-Depresión central de Tarragona-viento-2026-12-27",
