@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-27T10:13:37.403696+00:00",
- "total": 23,
+ "generado": "2026-12-27T10:43:47.422430+00:00",
+ "total": 24,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-27",
@@ -45,8 +45,8 @@
    "titulo": "🌊 Costero en Costa - Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Menorca",
-   "desde": "2026-12-27T23:00:00+00:00",
-   "hasta": "2026-12-28T13:59:59+00:00",
+   "desde": "2026-12-27T16:00:00+00:00",
+   "hasta": "2026-12-28T18:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
   },
@@ -63,14 +63,26 @@
    "lon": 1.0835264
   },
   {
-   "id": "meteo-Meseta de Palencia-niebla-2026-12-26",
+   "id": "meteo-Meseta de León-niebla-2026-12-28",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de León",
+   "desde": "2026-12-28T21:00:00+00:00",
+   "hasta": "2026-12-28T22:59:59+00:00",
+   "lat": 42.0026626,
+   "lon": -4.5100396
+  },
+  {
+   "id": "meteo-Meseta de Palencia-niebla-2026-12-27",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Palencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Palencia",
-   "desde": "2026-12-26T21:00:00+00:00",
-   "hasta": "2026-12-27T10:59:59+00:00",
+   "desde": "2026-12-27T21:00:00+00:00",
+   "hasta": "2026-12-28T10:59:59+00:00",
    "lat": 42.0026626,
    "lon": -4.5100396
   },
@@ -81,20 +93,20 @@
    "titulo": "🌫️ Niebla en Meseta de Segovia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Segovia",
-   "desde": "2026-12-27T23:00:00+00:00",
+   "desde": "2026-12-27T21:00:00+00:00",
    "hasta": "2026-12-28T10:59:59+00:00",
    "lat": 41.011302,
    "lon": -4.2906577
   },
   {
-   "id": "meteo-Meseta de Valladolid-niebla-2026-12-28",
+   "id": "meteo-Meseta de Valladolid-niebla-2026-12-27",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-28T21:00:00+00:00",
-   "hasta": "2026-12-28T22:59:59+00:00",
+   "desde": "2026-12-27T21:00:00+00:00",
+   "hasta": "2026-12-28T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
   },
@@ -117,7 +129,7 @@
    "titulo": "🌫️ Niebla en Meseta de Ávila",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Ávila",
-   "desde": "2026-12-27T23:00:00+00:00",
+   "desde": "2026-12-27T21:00:00+00:00",
    "hasta": "2026-12-28T10:59:59+00:00",
    "lat": 40.5307637,
    "lon": -5.6401978
@@ -195,14 +207,14 @@
    "lon": 1.078918
   },
   {
-   "id": "meteo-Menorca-viento-2026-12-27",
+   "id": "meteo-Menorca-viento-2026-12-28",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Menorca",
-   "desde": "2026-12-27T23:00:00+00:00",
-   "hasta": "2026-12-28T08:59:59+00:00",
+   "desde": "2026-12-28T02:00:00+00:00",
+   "hasta": "2026-12-28T12:59:59+00:00",
    "lat": 39.9492572,
    "lon": 4.0499642
   },
