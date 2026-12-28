@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-28T10:28:37.274970+00:00",
+ "generado": "2026-12-28T10:59:07.296792+00:00",
  "total": 8,
  "alertas": [
+  {
+   "id": "caudal-081167-001-2026122810",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 2.22 a 5.64 m³/s (+154 %) en la estación Masies de Roda (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.98436,
+   "lon": 2.28952,
+   "desde": "2026-12-28T10:59:06.590880+00:00",
+   "hasta": "2026-12-28T22:59:06.590971+00:00"
+  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-28",
    "tipo": "meteo",
@@ -39,38 +51,26 @@
    "lon": 1.0835264
   },
   {
-   "id": "meteo-Meseta de León-niebla-2026-12-28",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de León",
-   "desde": "2026-12-28T23:00:00+00:00",
-   "hasta": "2026-12-29T10:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Valladolid-niebla-2026-12-28",
+   "id": "meteo-Meseta de Valladolid-niebla-2026-12-29",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-28T23:00:00+00:00",
-   "hasta": "2026-12-29T10:59:59+00:00",
+   "desde": "2026-12-29T21:00:00+00:00",
+   "hasta": "2026-12-29T22:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
   },
   {
-   "id": "meteo-Meseta de Zamora-niebla-2026-12-28",
+   "id": "meteo-Meseta de Zamora-niebla-2026-12-29",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-28T23:00:00+00:00",
-   "hasta": "2026-12-29T10:59:59+00:00",
+   "desde": "2026-12-29T21:00:00+00:00",
+   "hasta": "2026-12-29T22:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
   },
