@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-28T10:59:07.296792+00:00",
- "total": 8,
+ "generado": "2026-12-28T11:29:27.352316+00:00",
+ "total": 7,
  "alertas": [
-  {
-   "id": "caudal-081167-001-2026122810",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU TER",
-   "detalle": "De 2.22 a 5.64 m³/s (+154 %) en la estación Masies de Roda (Ter).",
-   "zona": "Catalunya",
-   "lat": 41.98436,
-   "lon": 2.28952,
-   "desde": "2026-12-28T10:59:06.590880+00:00",
-   "hasta": "2026-12-28T22:59:06.590971+00:00"
-  },
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-28",
    "tipo": "meteo",
