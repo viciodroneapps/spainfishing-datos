@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-28T07:26:37.267197+00:00",
- "total": 11,
+ "generado": "2026-12-28T07:57:07.443031+00:00",
+ "total": 8,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2026-12-28",
@@ -51,30 +51,6 @@
    "lon": -4.5100396
   },
   {
-   "id": "meteo-Meseta de Palencia-niebla-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Palencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Palencia",
-   "desde": "2026-12-27T21:00:00+00:00",
-   "hasta": "2026-12-28T10:59:59+00:00",
-   "lat": 42.0026626,
-   "lon": -4.5100396
-  },
-  {
-   "id": "meteo-Meseta de Segovia-niebla-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Segovia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Segovia",
-   "desde": "2026-12-27T21:00:00+00:00",
-   "hasta": "2026-12-28T10:59:59+00:00",
-   "lat": 41.011302,
-   "lon": -4.2906577
-  },
-  {
    "id": "meteo-Meseta de Valladolid-niebla-2026-12-28",
    "tipo": "meteo",
    "severidad": "media",
@@ -97,18 +73,6 @@
    "hasta": "2026-12-29T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
-  },
-  {
-   "id": "meteo-Meseta de Ávila-niebla-2026-12-27",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Ávila",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Ávila",
-   "desde": "2026-12-27T21:00:00+00:00",
-   "hasta": "2026-12-28T10:59:59+00:00",
-   "lat": 40.5307637,
-   "lon": -5.6401978
   },
   {
    "id": "meteo-Sur de Huesca-niebla-2026-12-28",
