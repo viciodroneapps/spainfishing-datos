@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T12:45:57.163129+00:00",
- "total": 16,
+ "generado": "2026-12-29T13:16:17.232198+00:00",
+ "total": 15,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -13,18 +13,6 @@
    "hasta": "2026-12-30T22:59:59+00:00",
    "lat": 42.6401242,
    "lon": -7.6662939
-  },
-  {
-   "id": "meteo-Costa - Ampurdán-costero-2026-12-28",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Ampurdán",
-   "desde": "2026-12-28T09:00:00+00:00",
-   "hasta": "2026-12-29T12:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Bizkaia litoral-costero-2026-12-30",
