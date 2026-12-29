@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T13:46:37.129817+00:00",
- "total": 15,
+ "generado": "2026-12-29T14:16:57.378569+00:00",
+ "total": 14,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -73,18 +73,6 @@
    "hasta": "2026-12-30T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Menorca-costero-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Menorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Menorca",
-   "desde": "2026-12-29T10:00:00+00:00",
-   "hasta": "2026-12-29T13:59:59+00:00",
-   "lat": 40.0256036,
-   "lon": 3.8818957
   },
   {
    "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-30",
