@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T17:49:07.197667+00:00",
- "total": 14,
+ "generado": "2026-12-29T18:19:27.147613+00:00",
+ "total": 15,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -85,6 +85,18 @@
    "hasta": "2026-12-30T22:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
+  },
+  {
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-30",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Oeste de A Coruña",
+   "desde": "2026-12-30T20:00:00+00:00",
+   "hasta": "2026-12-30T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Depresión central de Lleida-niebla-2026-12-29",
