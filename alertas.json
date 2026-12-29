@@ -1,19 +1,7 @@
 {
- "generado": "2026-12-29T21:51:37.198660+00:00",
- "total": 16,
+ "generado": "2026-12-29T22:21:57.139331+00:00",
+ "total": 15,
  "alertas": [
-  {
-   "id": "caudal-170600-001_1-2026122921",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en RIU MUGA",
-   "detalle": "De 0.23 a 1.37 m³/s (+495 %) en la estación Q sortida Embassament de Darnius Boadella (Muga).",
-   "zona": "Catalunya",
-   "lat": 42.34059,
-   "lon": 2.83523,
-   "desde": "2026-12-29T21:51:36.537185+00:00",
-   "hasta": "2026-12-30T09:51:36.537265+00:00"
-  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
    "tipo": "meteo",
