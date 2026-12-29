@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T10:14:17.264038+00:00",
- "total": 15,
+ "generado": "2026-12-29T10:44:37.279674+00:00",
+ "total": 16,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -93,7 +93,7 @@
    "titulo": "🌊 Costero en Costa - Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Menorca",
-   "desde": "2026-12-29T05:00:00+00:00",
+   "desde": "2026-12-29T10:00:00+00:00",
    "hasta": "2026-12-29T13:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
@@ -123,13 +123,25 @@
    "lon": 1.0835264
   },
   {
+   "id": "meteo-Meseta cacereña-niebla-2026-12-29",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌫️ Niebla en Meseta cacereña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta cacereña",
+   "desde": "2026-12-29T23:00:00+00:00",
+   "hasta": "2026-12-30T08:59:59+00:00",
+   "lat": 42.4040585,
+   "lon": -4.3877632
+  },
+  {
    "id": "meteo-Meseta de Valladolid-niebla-2026-12-29",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌫️ Niebla en Meseta de Valladolid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Valladolid",
-   "desde": "2026-12-29T23:00:00+00:00",
+   "desde": "2026-12-29T21:00:00+00:00",
    "hasta": "2026-12-30T10:59:59+00:00",
    "lat": 41.6511304,
    "lon": -4.725082
@@ -141,7 +153,7 @@
    "titulo": "🌫️ Niebla en Meseta de Zamora",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Meseta de Zamora",
-   "desde": "2026-12-29T23:00:00+00:00",
+   "desde": "2026-12-29T21:00:00+00:00",
    "hasta": "2026-12-30T10:59:59+00:00",
    "lat": 41.4991169,
    "lon": -5.7546723
