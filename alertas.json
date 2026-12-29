@@ -1,7 +1,19 @@
 {
- "generado": "2026-12-29T18:19:27.147613+00:00",
- "total": 15,
+ "generado": "2026-12-29T18:49:37.257335+00:00",
+ "total": 16,
  "alertas": [
+  {
+   "id": "caudal-083036-001_1-2026122918",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU TER",
+   "detalle": "De 23.08 a 34.77 m³/s (+50 %) en la estación Q sortida - Embassament de Sau (Ter).",
+   "zona": "Catalunya",
+   "lat": 41.96662,
+   "lon": 2.41355,
+   "desde": "2026-12-29T18:49:36.586057+00:00",
+   "hasta": "2026-12-30T06:49:36.586139+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
    "tipo": "meteo",
