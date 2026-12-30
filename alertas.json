@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30T09:28:57.342465+00:00",
- "total": 25,
+ "generado": "2026-12-30T09:59:17.339453+00:00",
+ "total": 26,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -121,6 +121,18 @@
    "hasta": "2026-12-31T22:59:59+00:00",
    "lat": 43.3145384,
    "lon": -8.2492666
+  },
+  {
+   "id": "caudal-251116-004-2026123009",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIERA AIGUA DE VALLS",
+   "detalle": "De 0.76 a 1.23 m³/s (+61 %) en la estación Guixers (Aigua de Valls).",
+   "zona": "Catalunya",
+   "lat": 42.13594,
+   "lon": 1.67311,
+   "desde": "2026-12-30T09:59:16.570236+00:00",
+   "hasta": "2026-12-30T21:59:16.570320+00:00"
   },
   {
    "id": "meteo-Costa - Litoral norte de Tarragona-costero-2026-12-31",
