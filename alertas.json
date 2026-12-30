@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30T10:59:57.294676+00:00",
- "total": 27,
+ "generado": "2026-12-30T11:30:17.694826+00:00",
+ "total": 23,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -241,54 +241,6 @@
    "hasta": "2026-12-31T22:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
-  },
-  {
-   "id": "meteo-Depresión central de Lleida-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Depresión central de Lleida",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Depresión central de Lleida",
-   "desde": "2026-12-29T21:00:00+00:00",
-   "hasta": "2026-12-30T10:59:59+00:00",
-   "lat": 42.5793188,
-   "lon": 1.0835264
-  },
-  {
-   "id": "meteo-Meseta de Valladolid-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Valladolid",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Valladolid",
-   "desde": "2026-12-29T21:00:00+00:00",
-   "hasta": "2026-12-30T10:59:59+00:00",
-   "lat": 41.6511304,
-   "lon": -4.725082
-  },
-  {
-   "id": "meteo-Meseta de Zamora-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta de Zamora",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta de Zamora",
-   "desde": "2026-12-29T21:00:00+00:00",
-   "hasta": "2026-12-30T10:59:59+00:00",
-   "lat": 41.4991169,
-   "lon": -5.7546723
-  },
-  {
-   "id": "meteo-Sur de Huesca-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Sur de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Huesca",
-   "desde": "2026-12-29T21:00:00+00:00",
-   "hasta": "2026-12-30T10:59:59+00:00",
-   "lat": 42.6307304,
-   "lon": 0.4266166
   },
   {
    "id": "meteo-Litoral cántabro-viento-2026-12-30",
