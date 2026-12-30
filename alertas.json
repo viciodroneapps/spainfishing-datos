@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30T08:58:37.339555+00:00",
- "total": 28,
+ "generado": "2026-12-30T09:28:57.342465+00:00",
+ "total": 25,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-30",
@@ -255,18 +255,6 @@
    "lon": 1.0835264
   },
   {
-   "id": "meteo-Meseta cacereña-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Meseta cacereña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Meseta cacereña",
-   "desde": "2026-12-29T23:00:00+00:00",
-   "hasta": "2026-12-30T08:59:59+00:00",
-   "lat": 42.4040585,
-   "lon": -4.3877632
-  },
-  {
    "id": "meteo-Meseta de Valladolid-niebla-2026-12-29",
    "tipo": "meteo",
    "severidad": "media",
@@ -301,30 +289,6 @@
    "hasta": "2026-12-30T10:59:59+00:00",
    "lat": 42.6307304,
    "lon": 0.4266166
-  },
-  {
-   "id": "meteo-Tajo y Alagón-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Tajo y Alagón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Tajo y Alagón",
-   "desde": "2026-12-29T23:00:00+00:00",
-   "hasta": "2026-12-30T08:59:59+00:00",
-   "lat": 40.0712047,
-   "lon": -3.5034049
-  },
-  {
-   "id": "meteo-Vegas del Guadiana-niebla-2026-12-29",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌫️ Niebla en Vegas del Guadiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Vegas del Guadiana",
-   "desde": "2026-12-29T23:00:00+00:00",
-   "hasta": "2026-12-30T08:59:59+00:00",
-   "lat": 38.9729216,
-   "lon": -5.8063303
   },
   {
    "id": "meteo-Litoral cántabro-viento-2026-12-30",
