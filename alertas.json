@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T09:13:57.325334+00:00",
- "total": 35,
+ "generado": "2026-12-31T10:14:37.439976+00:00",
+ "total": 37,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
@@ -117,10 +117,22 @@
    "titulo": "🌊 Costero en Costa - Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ampurdán",
-   "desde": "2027-01-01T15:00:00+00:00",
+   "desde": "2027-01-01T14:00:00+00:00",
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Ibiza y Formentera-costero-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Ibiza y Formentera",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Ibiza y Formentera",
+   "desde": "2027-01-01T17:00:00+00:00",
+   "hasta": "2027-01-01T22:59:59+00:00",
+   "lat": 36.5466993,
+   "lon": -4.6304506
   },
   {
    "id": "meteo-Costa - Lanzarote-costero-2027-01-01",
@@ -141,7 +153,7 @@
    "titulo": "🌊 Costero en Costa - Litoral norte de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Tarragona",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T11:00:00+00:00",
    "hasta": "2027-01-01T04:59:59+00:00",
    "lat": 41.2840754,
    "lon": 1.2474677
@@ -153,7 +165,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Girona",
-   "desde": "2027-01-01T15:00:00+00:00",
+   "desde": "2027-01-01T11:00:00+00:00",
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -165,7 +177,7 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Tarragona",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T11:00:00+00:00",
    "hasta": "2027-01-01T04:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
@@ -309,7 +321,7 @@
    "titulo": "🌨️ Nieve en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T09:00:00+00:00",
    "hasta": "2027-01-01T10:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
@@ -333,7 +345,7 @@
    "titulo": "🌨️ Nieve en Valle de Arán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle de Arán",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T11:00:00+00:00",
    "hasta": "2027-01-01T04:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
@@ -351,13 +363,25 @@
    "lon": -7.4155197
   },
   {
+   "id": "meteo-Ibérica zaragozana-viento-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ibérica zaragozana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ibérica zaragozana",
+   "desde": "2027-01-01T11:00:00+00:00",
+   "hasta": "2027-01-01T22:59:59+00:00",
+   "lat": 43.3449418,
+   "lon": -3.8501864
+  },
+  {
    "id": "meteo-Litoral norte de Tarragona-viento-2026-12-31",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral norte de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral norte de Tarragona",
-   "desde": "2026-12-31T05:00:00+00:00",
+   "desde": "2026-12-31T09:00:00+00:00",
    "hasta": "2026-12-31T16:59:59+00:00",
    "lat": null,
    "lon": null
@@ -369,7 +393,7 @@
    "titulo": "💨 Viento en Litoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Tarragona",
-   "desde": "2026-12-31T05:00:00+00:00",
+   "desde": "2026-12-31T09:00:00+00:00",
    "hasta": "2026-12-31T16:59:59+00:00",
    "lat": 41.0648726,
    "lon": 1.078918
@@ -393,7 +417,7 @@
    "titulo": "💨 Viento en Prelitoral de Barcelona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral de Barcelona",
-   "desde": "2026-12-31T05:00:00+00:00",
+   "desde": "2026-12-31T09:00:00+00:00",
    "hasta": "2026-12-31T16:59:59+00:00",
    "lat": 41.3793285,
    "lon": 2.192971
@@ -405,7 +429,7 @@
    "titulo": "💨 Viento en Prelitoral norte de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral norte de Tarragona",
-   "desde": "2026-12-31T05:00:00+00:00",
+   "desde": "2026-12-31T09:00:00+00:00",
    "hasta": "2026-12-31T16:59:59+00:00",
    "lat": null,
    "lon": null
@@ -417,7 +441,7 @@
    "titulo": "💨 Viento en Prelitoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-31T05:00:00+00:00",
+   "desde": "2026-12-31T09:00:00+00:00",
    "hasta": "2026-12-31T16:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
