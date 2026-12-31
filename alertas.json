@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T06:42:17.470005+00:00",
- "total": 36,
+ "generado": "2026-12-31T07:12:37.496511+00:00",
+ "total": 35,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
@@ -349,18 +349,6 @@
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": 43.5230131,
    "lon": -7.4155197
-  },
-  {
-   "id": "meteo-Litoral cántabro-viento-2026-12-30",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral cántabro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral cántabro",
-   "desde": "2026-12-30T23:00:00+00:00",
-   "hasta": "2026-12-31T06:59:59+00:00",
-   "lat": 42.8873491,
-   "lon": -4.158401
   },
   {
    "id": "meteo-Litoral norte de Tarragona-viento-2026-12-31",
