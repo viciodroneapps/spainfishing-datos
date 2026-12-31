@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T16:48:37.497414+00:00",
- "total": 52,
+ "generado": "2026-12-31T17:19:07.404264+00:00",
+ "total": 47,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
@@ -507,18 +507,6 @@
    "lon": -3.8501864
   },
   {
-   "id": "meteo-Litoral norte de Tarragona-viento-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral norte de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral norte de Tarragona",
-   "desde": "2026-12-31T09:00:00+00:00",
-   "hasta": "2026-12-31T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Litoral occidental asturiano-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -529,18 +517,6 @@
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": 36.6205507,
    "lon": -4.5126664
-  },
-  {
-   "id": "meteo-Litoral sur de Tarragona-viento-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral sur de Tarragona",
-   "desde": "2026-12-31T09:00:00+00:00",
-   "hasta": "2026-12-31T16:59:59+00:00",
-   "lat": 41.0648726,
-   "lon": 1.078918
   },
   {
    "id": "meteo-Liébana-viento-2027-01-01",
@@ -577,42 +553,6 @@
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": 42.3407344,
    "lon": -3.7045635
-  },
-  {
-   "id": "meteo-Prelitoral de Barcelona-viento-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Prelitoral de Barcelona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral de Barcelona",
-   "desde": "2026-12-31T09:00:00+00:00",
-   "hasta": "2026-12-31T16:59:59+00:00",
-   "lat": 41.3793285,
-   "lon": 2.192971
-  },
-  {
-   "id": "meteo-Prelitoral norte de Tarragona-viento-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Prelitoral norte de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral norte de Tarragona",
-   "desde": "2026-12-31T09:00:00+00:00",
-   "hasta": "2026-12-31T16:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Prelitoral sur de Tarragona-viento-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Prelitoral sur de Tarragona",
-   "desde": "2026-12-31T09:00:00+00:00",
-   "hasta": "2026-12-31T16:59:59+00:00",
-   "lat": 37.3760269,
-   "lon": -5.9862631
   },
   {
    "id": "meteo-Suroccidental asturiana-viento-2027-01-01",
