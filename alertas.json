@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T10:44:57.523131+00:00",
- "total": 51,
+ "generado": "2026-12-31T11:15:17.383445+00:00",
+ "total": 52,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
@@ -21,7 +21,7 @@
    "titulo": "🌊 Costero en Costa - Bizkaia litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Bizkaia litoral",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T10:00:00+00:00",
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
@@ -33,7 +33,7 @@
    "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Gipuzkoa litoral",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T10:00:00+00:00",
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
@@ -45,7 +45,7 @@
    "titulo": "🌊 Costero en Costa - Litoral cántabro",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Litoral cántabro",
-   "desde": "2026-12-31T23:00:00+00:00",
+   "desde": "2026-12-31T10:00:00+00:00",
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -541,6 +541,18 @@
    "hasta": "2026-12-31T16:59:59+00:00",
    "lat": 41.0648726,
    "lon": 1.078918
+  },
+  {
+   "id": "meteo-Liébana-viento-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Liébana",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Liébana",
+   "desde": "2027-01-01T08:00:00+00:00",
+   "hasta": "2027-01-01T22:59:59+00:00",
+   "lat": 43.1429735,
+   "lon": -4.655646
   },
   {
    "id": "meteo-Noroeste de A Coruña-viento-2027-01-01",
