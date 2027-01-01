@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T04:56:27.690449+00:00",
- "total": 108,
+ "generado": "2027-01-01T05:26:37.697986+00:00",
+ "total": 106,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
@@ -219,18 +219,6 @@
    "lon": 0.5047937
   },
   {
-   "id": "meteo-Costa - Litoral norte de Tarragona-costero-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral norte de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral norte de Tarragona",
-   "desde": "2026-12-31T11:00:00+00:00",
-   "hasta": "2027-01-01T04:59:59+00:00",
-   "lat": 41.2840754,
-   "lon": 1.2474677
-  },
-  {
    "id": "meteo-Costa - Litoral norte de Valencia-costero-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -263,18 +251,6 @@
    "zona": "Costa - Litoral sur de Girona",
    "desde": "2027-01-01T23:00:00+00:00",
    "hasta": "2027-01-02T12:59:59+00:00",
-   "lat": 36.4905837,
-   "lon": -4.7034784
-  },
-  {
-   "id": "meteo-Costa - Litoral sur de Tarragona-costero-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral sur de Tarragona",
-   "desde": "2026-12-31T11:00:00+00:00",
-   "hasta": "2027-01-01T04:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
   },
