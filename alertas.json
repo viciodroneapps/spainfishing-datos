@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T18:04:37.714202+00:00",
- "total": 133,
+ "generado": "2027-01-01T18:34:57.734973+00:00",
+ "total": 135,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2027-01-01",
@@ -147,6 +147,18 @@
    "lon": -0.2591314
   },
   {
+   "id": "meteo-Costa - Axarquía-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Axarquía",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Axarquía",
+   "desde": "2027-01-02T03:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa - Bizkaia litoral-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -157,6 +169,18 @@
    "hasta": "2027-01-02T19:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
+  },
+  {
+   "id": "meteo-Costa - Campo de Cartagena y Mazarrón-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Campo de Cartagena y Mazarrón",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Campo de Cartagena y Mazarrón",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 37.6282494,
+   "lon": -1.038098
   },
   {
    "id": "meteo-Costa - Ibiza y Formentera-costero-2027-01-01",
@@ -442,7 +466,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Valle del Guadalentín, Lorca y Águilas",
    "desde": "2027-01-02T05:00:00+00:00",
-   "hasta": "2027-01-02T16:59:59+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
