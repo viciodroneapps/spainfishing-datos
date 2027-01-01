@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T07:27:57.644601+00:00",
- "total": 106,
+ "generado": "2027-01-01T07:58:17.759742+00:00",
+ "total": 107,
  "alertas": [
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
@@ -109,6 +109,30 @@
    "hasta": "2027-01-01T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Rias Baixas-costero-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Rias Baixas",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Rias Baixas",
+   "desde": "2027-01-01T11:00:00+00:00",
+   "hasta": "2027-01-01T22:59:59+00:00",
+   "lat": 42.2016466,
+   "lon": -8.2817906
+  },
+  {
+   "id": "meteo-Costa - Suroeste de A Coruña-costero-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Suroeste de A Coruña",
+   "desde": "2027-01-01T08:00:00+00:00",
+   "hasta": "2027-01-01T22:59:59+00:00",
+   "lat": 43.3145384,
+   "lon": -8.2492666
   },
   {
    "id": "meteo-Prelitoral sur de Tarragona-viento-2027-01-02",
@@ -297,8 +321,8 @@
    "titulo": "🌊 Costero en Costa - Miño de Pontevedra",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Miño de Pontevedra",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T18:59:59+00:00",
+   "desde": "2027-01-01T07:00:00+00:00",
+   "hasta": "2027-01-01T10:59:59+00:00",
    "lat": 41.9326018,
    "lon": -8.8057455
   },
@@ -313,18 +337,6 @@
    "hasta": "2027-01-02T08:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Rias Baixas-costero-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Rias Baixas",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T18:59:59+00:00",
-   "lat": 42.2016466,
-   "lon": -8.2817906
   },
   {
    "id": "meteo-Costa - Sierra Tramontana-costero-2027-01-02",
@@ -349,18 +361,6 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Costa - Suroeste de A Coruña-costero-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Suroeste de A Coruña",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T18:59:59+00:00",
-   "lat": 43.3145384,
-   "lon": -8.2492666
   },
   {
    "id": "meteo-A Mariña-lluvia-2027-01-01",
@@ -721,6 +721,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Cuenca del Nervión-viento-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Cuenca del Nervión",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cuenca del Nervión",
+   "desde": "2027-01-01T08:00:00+00:00",
+   "hasta": "2027-01-01T22:59:59+00:00",
+   "lat": 42.9389175,
+   "lon": -2.9809318
   },
   {
    "id": "meteo-Depresión central de Tarragona-viento-2027-01-02",
