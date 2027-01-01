@@ -1,30 +1,30 @@
 {
- "generado": "2027-01-01T10:29:57.733437+00:00",
- "total": 113,
+ "generado": "2027-01-01T11:00:15.583979+00:00",
+ "total": 125,
  "alertas": [
   {
-   "id": "meteo-Costa - A Mariña-costero-2026-12-31",
+   "id": "meteo-Costa - A Mariña-costero-2027-01-01",
    "tipo": "meteo",
    "severidad": "alta",
    "titulo": "🌊 Costero en Costa - A Mariña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - A Mariña",
-   "desde": "2026-12-31T10:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
+   "hasta": "2027-01-02T10:59:59+00:00",
    "lat": 42.6401242,
    "lon": -7.6662939
   },
   {
-   "id": "meteo-Costa - Bizkaia litoral-costero-2027-01-01",
+   "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Bizkaia litoral",
+   "titulo": "🌊 Costero en Costa - Ampurdán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Bizkaia litoral",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T10:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
+   "zona": "Costa - Ampurdán",
+   "desde": "2027-01-02T19:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Costa - Costa granadina-costero-2027-01-02",
@@ -51,112 +51,76 @@
    "lon": -16.4551419
   },
   {
-   "id": "meteo-Costa - Litoral cántabro-costero-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral cántabro",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Litoral cántabro",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T10:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral occidental asturiano-costero-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Litoral occidental asturiano",
-   "desde": "2026-12-31T10:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Litoral oriental asturiano-costero-2026-12-31",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Litoral oriental asturiano",
-   "desde": "2026-12-31T10:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Noroeste de A Coruña-costero-2026-12-31",
+   "id": "meteo-Costa - Noroeste de A Coruña-costero-2027-01-01",
    "tipo": "meteo",
    "severidad": "alta",
    "titulo": "🌊 Costero en Costa - Noroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
    "zona": "Costa - Noroeste de A Coruña",
-   "desde": "2026-12-31T10:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
+   "hasta": "2027-01-02T10:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
   },
   {
-   "id": "meteo-Costa - Oeste de A Coruña-costero-2026-12-31",
+   "id": "meteo-Costa - Poniente y Almería Capital-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
+   "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Oeste de A Coruña",
-   "desde": "2026-12-31T10:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Rias Baixas-costero-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Rias Baixas",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Rias Baixas",
-   "desde": "2027-01-01T11:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
-   "lat": 42.2016466,
-   "lon": -8.2817906
-  },
-  {
-   "id": "meteo-Costa - Suroeste de A Coruña-costero-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Suroeste de A Coruña",
-   "desde": "2027-01-01T08:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
-   "lat": 43.3145384,
-   "lon": -8.2492666
-  },
-  {
-   "id": "meteo-Prelitoral sur de Tarragona-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Prelitoral sur de Tarragona",
-   "desde": "2027-01-02T11:00:00+00:00",
-   "hasta": "2027-01-02T16:59:59+00:00",
-   "lat": 37.3760269,
-   "lon": -5.9862631
-  },
-  {
-   "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Ampurdán",
-   "desde": "2027-01-02T14:00:00+00:00",
+   "zona": "Costa - Poniente y Almería Capital",
+   "desde": "2027-01-02T09:00:00+00:00",
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Interior de Pontevedra-lluvia-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌧️ Lluvia en Interior de Pontevedra",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Interior de Pontevedra",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
+   "lat": 42.4066046,
+   "lon": -8.5803165
+  },
+  {
+   "id": "meteo-Litoral norte de Alicante-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Litoral norte de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Litoral norte de Alicante",
+   "desde": "2027-01-02T03:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
+   "lat": 38.1094725,
+   "lon": -0.6505381
+  },
+  {
+   "id": "meteo-Litoral sur de Alicante-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "💨 Viento en Litoral sur de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Litoral sur de Alicante",
+   "desde": "2027-01-02T03:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
+   "lat": 38.1094725,
+   "lon": -0.6505381
+  },
+  {
+   "id": "meteo-Costa - Bizkaia litoral-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Bizkaia litoral",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Bizkaia litoral",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T19:59:59+00:00",
+   "lat": 28.4689894,
+   "lon": -16.4551419
   },
   {
    "id": "meteo-Costa - Ibiza y Formentera-costero-2027-01-01",
@@ -207,6 +171,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Costa - Litoral cántabro-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral cántabro",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral cántabro",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T19:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Costa - Litoral de Barcelona-costero-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -225,8 +201,8 @@
    "titulo": "🌊 Costero en Costa - Litoral norte de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral norte de Alicante",
-   "desde": "2027-01-02T08:00:00+00:00",
-   "hasta": "2027-01-02T18:59:59+00:00",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -255,26 +231,62 @@
    "lon": 0.5047937
   },
   {
-   "id": "meteo-Costa - Litoral sur de Castellón-costero-2027-01-02",
+   "id": "meteo-Costa - Litoral occidental asturiano-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral occidental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral occidental asturiano",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral oriental asturiano-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral oriental asturiano",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral oriental asturiano",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Alicante-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral sur de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral sur de Alicante",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T19:59:59+00:00",
+   "lat": 36.4905837,
+   "lon": -4.7034784
+  },
+  {
+   "id": "meteo-Costa - Litoral sur de Castellón-costero-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Litoral sur de Castellón",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Castellón",
-   "desde": "2027-01-02T09:00:00+00:00",
+   "desde": "2027-01-01T23:00:00+00:00",
    "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
   },
   {
-   "id": "meteo-Costa - Litoral sur de Girona-costero-2027-01-01",
+   "id": "meteo-Costa - Litoral sur de Girona-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Litoral sur de Girona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Girona",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T12:59:59+00:00",
+   "desde": "2027-01-02T19:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
   },
@@ -315,28 +327,40 @@
    "lon": 3.8818957
   },
   {
-   "id": "meteo-Costa - Miño de Pontevedra-costero-2027-01-01",
+   "id": "meteo-Costa - Miño de Pontevedra-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Miño de Pontevedra",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Miño de Pontevedra",
-   "desde": "2027-01-01T07:00:00+00:00",
-   "hasta": "2027-01-01T10:59:59+00:00",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T18:59:59+00:00",
    "lat": 41.9326018,
    "lon": -8.8057455
   },
   {
-   "id": "meteo-Costa - Poniente y Almería Capital-costero-2027-01-02",
+   "id": "meteo-Costa - Oeste de A Coruña-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Poniente y Almería Capital",
+   "titulo": "🌊 Costero en Costa - Oeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Poniente y Almería Capital",
-   "desde": "2027-01-02T05:00:00+00:00",
-   "hasta": "2027-01-02T08:59:59+00:00",
+   "zona": "Costa - Oeste de A Coruña",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T18:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Costa - Rias Baixas-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Rias Baixas",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Rias Baixas",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T18:59:59+00:00",
+   "lat": 42.2016466,
+   "lon": -8.2817906
   },
   {
    "id": "meteo-Costa - Sierra Tramontana-costero-2027-01-02",
@@ -363,13 +387,37 @@
    "lon": null
   },
   {
+   "id": "meteo-Costa - Suroeste de A Coruña-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Suroeste de A Coruña",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Suroeste de A Coruña",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T18:59:59+00:00",
+   "lat": 43.3145384,
+   "lon": -8.2492666
+  },
+  {
+   "id": "meteo-Costa - Valle del Guadalentín, Lorca y Águilas-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Valle del Guadalentín, Lorca y Águilas",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Valle del Guadalentín, Lorca y Águilas",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-A Mariña-lluvia-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en A Mariña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "A Mariña",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 43.5230131,
    "lon": -7.4155197
@@ -405,7 +453,7 @@
    "titulo": "🌧️ Lluvia en Centro de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Centro de Lugo",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 43.012483,
    "lon": -7.5693139
@@ -454,21 +502,9 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior de A Coruña",
    "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
+   "hasta": "2027-01-02T10:59:59+00:00",
    "lat": 43.367321,
    "lon": -8.421372
-  },
-  {
-   "id": "meteo-Interior de Pontevedra-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Interior de Pontevedra",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Interior de Pontevedra",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 42.4066046,
-   "lon": -8.5803165
   },
   {
    "id": "meteo-Litoral occidental asturiano-lluvia-2027-01-01",
@@ -501,7 +537,7 @@
    "titulo": "🌧️ Lluvia en Miño de Pontevedra",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Miño de Pontevedra",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": null,
    "lon": null
@@ -513,10 +549,22 @@
    "titulo": "🌧️ Lluvia en Montaña de Lugo",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Montaña de Lugo",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 42.8795994,
    "lon": -7.1418786
+  },
+  {
+   "id": "meteo-Montaña de Ourense-lluvia-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Montaña de Ourense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Montaña de Ourense",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
+   "lat": 42.2725094,
+   "lon": -7.2880567
   },
   {
    "id": "meteo-Noroeste de A Coruña-lluvia-2027-01-01",
@@ -525,7 +573,7 @@
    "titulo": "🌧️ Lluvia en Noroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Noroeste de A Coruña",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 42.8477831,
    "lon": -8.905227
@@ -537,7 +585,7 @@
    "titulo": "🌧️ Lluvia en Oeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Oeste de A Coruña",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 40.3708542,
    "lon": -3.539764
@@ -549,7 +597,7 @@
    "titulo": "🌧️ Lluvia en Rias Baixas",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Rias Baixas",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 42.4104957,
    "lon": -8.6490535
@@ -565,6 +613,18 @@
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Sierra de Madrid-lluvia-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Sierra de Madrid",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sierra de Madrid",
+   "desde": "2027-01-02T09:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 40.8137532,
+   "lon": -3.7667236
   },
   {
    "id": "meteo-Sistema Central de Segovia-lluvia-2027-01-02",
@@ -597,10 +657,34 @@
    "titulo": "🌧️ Lluvia en Suroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Suroeste de A Coruña",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T20:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 43.3525198,
    "lon": -8.4099507
+  },
+  {
+   "id": "meteo-Valdeorras-lluvia-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Valdeorras",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Valdeorras",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
+   "lat": 42.3483416,
+   "lon": -6.9659982
+  },
+  {
+   "id": "meteo-Vertiente cantábrica de Navarra-lluvia-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Vertiente cantábrica de Navarra",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Vertiente cantábrica de Navarra",
+   "desde": "2027-01-02T02:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 43.3997214,
+   "lon": -3.8222986
   },
   {
    "id": "meteo-Pirineo de Lleida-nieve-2027-01-02",
@@ -609,20 +693,20 @@
    "titulo": "🌨️ Nieve en Pirineo de Lleida",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo de Lleida",
-   "desde": "2027-01-02T11:00:00+00:00",
+   "desde": "2027-01-02T15:00:00+00:00",
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 41.6036632,
    "lon": 0.6434464
   },
   {
-   "id": "meteo-Pirineo oscense-nieve-2026-12-31",
+   "id": "meteo-Pirineo oscense-nieve-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌨️ Nieve en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2026-12-31T17:00:00+00:00",
-   "hasta": "2027-01-01T16:59:59+00:00",
+   "desde": "2027-01-02T15:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
   },
@@ -633,7 +717,7 @@
    "titulo": "🌨️ Nieve en Valle de Arán",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle de Arán",
-   "desde": "2027-01-02T11:00:00+00:00",
+   "desde": "2027-01-02T15:00:00+00:00",
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 41.9633132,
    "lon": 0.478997
@@ -645,7 +729,7 @@
    "titulo": "💨 Viento en A Mariña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "A Mariña",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T04:59:59+00:00",
    "lat": 43.5230131,
    "lon": -7.4155197
@@ -687,6 +771,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Ampurdán-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ampurdán",
+   "desde": "2027-01-02T17:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 41.9465681,
+   "lon": 3.0858988
+  },
+  {
    "id": "meteo-Bajo Aragón de Teruel-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -717,7 +813,7 @@
    "titulo": "💨 Viento en Central y Valles Mineros",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Central y Valles Mineros",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T07:59:59+00:00",
    "lat": 40.980868,
    "lon": -5.6671483
@@ -741,7 +837,7 @@
    "titulo": "💨 Viento en Cordillera y Picos de Europa",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera y Picos de Europa",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T07:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
@@ -779,6 +875,18 @@
    "zona": "Depresión central de Tarragona",
    "desde": "2027-01-02T09:00:00+00:00",
    "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Guadix y Baza-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Guadix y Baza",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Guadix y Baza",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -861,19 +969,19 @@
    "titulo": "💨 Viento en Ibérica zaragozana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibérica zaragozana",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T11:00:00+00:00",
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 43.3449418,
    "lon": -3.8501864
   },
   {
-   "id": "meteo-Interior de Alicante-viento-2027-01-01",
+   "id": "meteo-Interior de Alicante-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Interior de Alicante",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior de Alicante",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-02T15:00:00+00:00",
    "hasta": "2027-01-02T19:59:59+00:00",
    "lat": 39.3419025,
    "lon": -0.4289621
@@ -915,14 +1023,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Interior sur de Valencia-viento-2027-01-01",
+   "id": "meteo-Interior sur de Valencia-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Interior sur de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Interior sur de Valencia",
-   "desde": "2027-01-01T14:00:00+00:00",
-   "hasta": "2027-01-01T22:59:59+00:00",
+   "desde": "2027-01-02T17:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 39.4719265,
    "lon": -0.3696245
   },
@@ -937,6 +1045,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 39.0291334,
    "lon": -1.8901905
+  },
+  {
+   "id": "meteo-La Mancha conquense-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en La Mancha conquense",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "La Mancha conquense",
+   "desde": "2027-01-02T08:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": 39.6517815,
+   "lon": -2.5072441
   },
   {
    "id": "meteo-Levante almeriense-viento-2027-01-02",
@@ -969,22 +1089,10 @@
    "titulo": "💨 Viento en Litoral de Barcelona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral de Barcelona",
-   "desde": "2027-01-02T11:00:00+00:00",
+   "desde": "2027-01-02T05:00:00+00:00",
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 41.4470128,
    "lon": 2.2029328
-  },
-  {
-   "id": "meteo-Litoral norte de Alicante-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral norte de Alicante",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral norte de Alicante",
-   "desde": "2027-01-02T07:00:00+00:00",
-   "hasta": "2027-01-02T19:59:59+00:00",
-   "lat": 38.1094725,
-   "lon": -0.6505381
   },
   {
    "id": "meteo-Litoral norte de Valencia-viento-2027-01-02",
@@ -1005,7 +1113,7 @@
    "titulo": "💨 Viento en Litoral occidental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral occidental asturiano",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T07:59:59+00:00",
    "lat": 36.6205507,
    "lon": -4.5126664
@@ -1017,32 +1125,32 @@
    "titulo": "💨 Viento en Litoral oriental asturiano",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral oriental asturiano",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T07:59:59+00:00",
    "lat": 41.549541,
    "lon": 2.3310441
   },
   {
-   "id": "meteo-Litoral sur de Alicante-viento-2027-01-01",
+   "id": "meteo-Litoral sur de Tarragona-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
-   "titulo": "💨 Viento en Litoral sur de Alicante",
+   "titulo": "💨 Viento en Litoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral sur de Alicante",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T19:59:59+00:00",
-   "lat": 38.1094725,
-   "lon": -0.6505381
+   "zona": "Litoral sur de Tarragona",
+   "desde": "2027-01-02T09:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 41.0648726,
+   "lon": 1.078918
   },
   {
-   "id": "meteo-Litoral sur de Valencia-viento-2027-01-02",
+   "id": "meteo-Litoral sur de Valencia-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Litoral sur de Valencia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Litoral sur de Valencia",
-   "desde": "2027-01-02T17:00:00+00:00",
-   "hasta": "2027-01-02T22:59:59+00:00",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T04:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
   },
@@ -1053,7 +1161,7 @@
    "titulo": "💨 Viento en Liébana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Liébana",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T07:59:59+00:00",
    "lat": 43.1429735,
    "lon": -4.655646
@@ -1113,7 +1221,7 @@
    "titulo": "💨 Viento en Noroeste de A Coruña",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Noroeste de A Coruña",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T04:59:59+00:00",
    "lat": 42.8477831,
    "lon": -8.905227
@@ -1173,7 +1281,7 @@
    "titulo": "💨 Viento en Prelitoral de Barcelona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Prelitoral de Barcelona",
-   "desde": "2027-01-02T11:00:00+00:00",
+   "desde": "2027-01-02T05:00:00+00:00",
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 41.3793285,
    "lon": 2.192971
@@ -1189,6 +1297,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Prelitoral sur de Tarragona-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Prelitoral sur de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Prelitoral sur de Tarragona",
+   "desde": "2027-01-02T09:00:00+00:00",
+   "hasta": "2027-01-02T10:59:59+00:00",
+   "lat": 37.3760269,
+   "lon": -5.9862631
   },
   {
    "id": "meteo-Ribera del Ebro de La Rioja-viento-2027-01-01",
@@ -1234,6 +1354,18 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Serranía de Cuenca",
    "desde": "2027-01-02T08:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Serranía de Guadalajara-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Serranía de Guadalajara",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Serranía de Guadalajara",
+   "desde": "2027-01-02T02:00:00+00:00",
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": null,
    "lon": null
@@ -1329,20 +1461,20 @@
    "titulo": "💨 Viento en Suroccidental asturiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Suroccidental asturiana",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T10:00:00+00:00",
    "hasta": "2027-01-02T07:59:59+00:00",
    "lat": 43.5835393,
    "lon": -5.9334882
   },
   {
-   "id": "meteo-Valle del Almanzora y Los Vélez-viento-2027-01-02",
+   "id": "meteo-Valle del Almanzora y Los Vélez-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Valle del Almanzora y Los Vélez",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Valle del Almanzora y Los Vélez",
-   "desde": "2027-01-02T05:00:00+00:00",
-   "hasta": "2027-01-02T22:59:59+00:00",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T04:59:59+00:00",
    "lat": 37.3788641,
    "lon": -2.1347686
   },
@@ -1357,6 +1489,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 37.6278508,
    "lon": -1.6732707
+  },
+  {
+   "id": "meteo-Vega del Segura-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Vega del Segura",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Vega del Segura",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 38.0899985,
+   "lon": -0.65381
   }
  ]
 }
