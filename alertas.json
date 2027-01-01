@@ -1,7 +1,19 @@
 {
- "generado": "2027-01-01T09:29:17.652497+00:00",
- "total": 107,
+ "generado": "2027-01-01T09:59:37.828972+00:00",
+ "total": 115,
  "alertas": [
+  {
+   "id": "caudal-AN944-2027010109",
+   "tipo": "caudal",
+   "severidad": "alta",
+   "titulo": "Subida de caudal en BAZTAN",
+   "detalle": "De 0.93 a 2.12 m³/s (+127 %) en la estación BAZTAN EN ERRATZU.",
+   "zona": "Navarra",
+   "lat": 43.18028,
+   "lon": -1.45706,
+   "desde": "2027-01-01T09:59:36.966742+00:00",
+   "hasta": "2027-01-01T21:59:36.966821+00:00"
+  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
    "tipo": "meteo",
@@ -145,6 +157,18 @@
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 37.3760269,
    "lon": -5.9862631
+  },
+  {
+   "id": "caudal-AN942-2027010109",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en EZKURRA",
+   "detalle": "De 3.23 a 5.22 m³/s (+61 %) en la estación EZCURRA EN ELGORRIAGA.",
+   "zona": "Navarra",
+   "lat": 43.13301,
+   "lon": -1.6922,
+   "desde": "2027-01-01T09:59:36.967169+00:00",
+   "hasta": "2027-01-01T21:59:36.967185+00:00"
   },
   {
    "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
@@ -375,6 +399,18 @@
    "lon": -7.4155197
   },
   {
+   "id": "meteo-Bierzo de León-lluvia-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Bierzo de León",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bierzo de León",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
+   "lat": 42.5102886,
+   "lon": -6.6723942
+  },
+  {
    "id": "meteo-Central y Valles Mineros-lluvia-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -418,7 +454,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera Cantábrica de León",
    "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T12:59:59+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 43.2000527,
    "lon": -4.8479957
   },
@@ -541,6 +577,30 @@
    "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 42.4104957,
    "lon": -8.6490535
+  },
+  {
+   "id": "meteo-Sanabria-lluvia-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Sanabria",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sanabria",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Sistema Central de Segovia-lluvia-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Sistema Central de Segovia",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sistema Central de Segovia",
+   "desde": "2027-01-02T09:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "meteo-Suroccidental asturiana-lluvia-2027-01-01",
@@ -789,7 +849,7 @@
    "titulo": "💨 Viento en Ibérica de Burgos",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibérica de Burgos",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T09:00:00+00:00",
    "hasta": "2027-01-02T10:59:59+00:00",
    "lat": null,
    "lon": null
@@ -801,7 +861,7 @@
    "titulo": "💨 Viento en Ibérica de Soria",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibérica de Soria",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T09:00:00+00:00",
    "hasta": "2027-01-02T10:59:59+00:00",
    "lat": null,
    "lon": null
@@ -813,7 +873,7 @@
    "titulo": "💨 Viento en Ibérica riojana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibérica riojana",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T09:00:00+00:00",
    "hasta": "2027-01-02T10:59:59+00:00",
    "lat": 43.3449418,
    "lon": -3.8501864
@@ -1035,6 +1095,18 @@
    "lon": null
   },
   {
+   "id": "meteo-Meseta de Soria-viento-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Meseta de Soria",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Meseta de Soria",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T10:59:59+00:00",
+   "lat": 41.1553053,
+   "lon": -2.3308056
+  },
+  {
    "id": "meteo-Nacimiento y Campo de Tabernas-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1089,7 +1161,7 @@
    "titulo": "💨 Viento en Norte de Burgos",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Norte de Burgos",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T09:00:00+00:00",
    "hasta": "2027-01-02T10:59:59+00:00",
    "lat": 42.3407344,
    "lon": -3.7045635
@@ -1141,6 +1213,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Ribera del Ebro de La Rioja-viento-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Ribera del Ebro de La Rioja",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Ribera del Ebro de La Rioja",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T10:59:59+00:00",
+   "lat": 41.8012866,
+   "lon": -1.221153
   },
   {
    "id": "meteo-Ribera del Ebro de Zaragoza-viento-2027-01-02",
@@ -1203,13 +1287,25 @@
    "lon": -3.7667236
   },
   {
-   "id": "meteo-Sistema Central de Segovia-viento-2027-01-02",
+   "id": "meteo-Sistema Central de Segovia-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Sistema Central de Segovia",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sistema Central de Segovia",
-   "desde": "2027-01-02T02:00:00+00:00",
+   "desde": "2027-01-01T23:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Sistema Central de Soria-viento-2027-01-01",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Sistema Central de Soria",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Sistema Central de Soria",
+   "desde": "2027-01-01T23:00:00+00:00",
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": null,
    "lon": null
