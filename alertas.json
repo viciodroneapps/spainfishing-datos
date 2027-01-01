@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T16:03:27.669684+00:00",
+ "generado": "2027-01-01T16:33:37.785337+00:00",
  "total": 125,
  "alertas": [
   {
@@ -699,14 +699,14 @@
    "lon": 0.6434464
   },
   {
-   "id": "meteo-Pirineo oscense-nieve-2027-01-02",
+   "id": "meteo-Pirineo oscense-nieve-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌨️ Nieve en Pirineo oscense",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Pirineo oscense",
-   "desde": "2027-01-02T15:00:00+00:00",
-   "hasta": "2027-01-02T22:59:59+00:00",
+   "desde": "2027-01-01T16:00:00+00:00",
+   "hasta": "2027-01-01T18:59:59+00:00",
    "lat": 42.6687275,
    "lon": 0.4202897
   },
