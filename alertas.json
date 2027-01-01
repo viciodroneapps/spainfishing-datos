@@ -1,19 +1,7 @@
 {
- "generado": "2027-01-01T09:59:37.828972+00:00",
- "total": 115,
+ "generado": "2027-01-01T10:29:57.733437+00:00",
+ "total": 113,
  "alertas": [
-  {
-   "id": "caudal-AN944-2027010109",
-   "tipo": "caudal",
-   "severidad": "alta",
-   "titulo": "Subida de caudal en BAZTAN",
-   "detalle": "De 0.93 a 2.12 m³/s (+127 %) en la estación BAZTAN EN ERRATZU.",
-   "zona": "Navarra",
-   "lat": 43.18028,
-   "lon": -1.45706,
-   "desde": "2027-01-01T09:59:36.966742+00:00",
-   "hasta": "2027-01-01T21:59:36.966821+00:00"
-  },
   {
    "id": "meteo-Costa - A Mariña-costero-2026-12-31",
    "tipo": "meteo",
@@ -159,18 +147,6 @@
    "lon": -5.9862631
   },
   {
-   "id": "caudal-AN942-2027010109",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en EZKURRA",
-   "detalle": "De 3.23 a 5.22 m³/s (+61 %) en la estación EZCURRA EN ELGORRIAGA.",
-   "zona": "Navarra",
-   "lat": 43.13301,
-   "lon": -1.6922,
-   "desde": "2027-01-01T09:59:36.967169+00:00",
-   "hasta": "2027-01-01T21:59:36.967185+00:00"
-  },
-  {
    "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -189,7 +165,7 @@
    "titulo": "🌊 Costero en Costa - Ibiza y Formentera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ibiza y Formentera",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-01T17:00:00+00:00",
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 36.5466993,
    "lon": -4.6304506
@@ -202,7 +178,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Lanzarote",
    "desde": "2027-01-01T12:00:00+00:00",
-   "hasta": "2027-01-01T23:59:59+00:00",
+   "hasta": "2027-01-02T01:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -369,7 +345,7 @@
    "titulo": "🌊 Costero en Costa - Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sierra Tramontana",
-   "desde": "2027-01-02T09:00:00+00:00",
+   "desde": "2027-01-02T05:00:00+00:00",
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -837,8 +813,8 @@
    "titulo": "💨 Viento en Ibiza y Formentera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibiza y Formentera",
-   "desde": "2027-01-02T09:00:00+00:00",
-   "hasta": "2027-01-02T20:59:59+00:00",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 38.9124347,
    "lon": 1.4352466
   },
@@ -1269,8 +1245,8 @@
    "titulo": "💨 Viento en Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra Tramontana",
-   "desde": "2027-01-02T09:00:00+00:00",
-   "hasta": "2027-01-02T22:59:59+00:00",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 41.9370583,
    "lon": -3.0413238
   },
@@ -1341,8 +1317,8 @@
    "titulo": "💨 Viento en Sur de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Mallorca",
-   "desde": "2027-01-02T09:00:00+00:00",
-   "hasta": "2027-01-02T20:59:59+00:00",
+   "desde": "2027-01-02T05:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 40.3319092,
    "lon": -3.7752099
   },
