@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T13:47:07.922269+00:00",
- "total": 138,
+ "generado": "2027-01-02T14:17:28.012385+00:00",
+ "total": 127,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
@@ -97,6 +97,18 @@
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
+  },
+  {
+   "id": "caudal-080615-009-2027010214",
+   "tipo": "caudal",
+   "severidad": "media",
+   "titulo": "Subida de caudal en RIU CARDENER",
+   "detalle": "De 1.62 a 2.73 m³/s (+68 %) en la estación Castellgalí.",
+   "zona": "Catalunya",
+   "lat": 41.68452,
+   "lon": 1.83724,
+   "desde": "2027-01-02T14:17:26.727011+00:00",
+   "hasta": "2027-01-03T02:17:26.727093+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2027-01-03",
@@ -483,18 +495,6 @@
    "lon": null
   },
   {
-   "id": "meteo-A Mariña-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en A Mariña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "A Mariña",
-   "desde": "2027-01-01T20:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 43.5230131,
-   "lon": -7.4155197
-  },
-  {
    "id": "meteo-Bierzo de León-lluvia-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
@@ -517,18 +517,6 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Central y Valles Mineros-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Central y Valles Mineros",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Central y Valles Mineros",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 40.980868,
-   "lon": -5.6671483
   },
   {
    "id": "meteo-Centro de Lugo-lluvia-2027-01-03",
@@ -603,30 +591,6 @@
    "lon": -2.9809318
   },
   {
-   "id": "meteo-Ibérica de Burgos-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Ibérica de Burgos",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica de Burgos",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Ibérica de Soria-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Ibérica de Soria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica de Soria",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Interior de A Coruña-lluvia-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
@@ -649,18 +613,6 @@
    "hasta": "2027-01-03T22:59:59+00:00",
    "lat": 42.4066046,
    "lon": -8.5803165
-  },
-  {
-   "id": "meteo-Litoral occidental asturiano-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral occidental asturiano",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 36.6205507,
-   "lon": -4.5126664
   },
   {
    "id": "meteo-Liébana-lluvia-2027-01-03",
@@ -709,30 +661,6 @@
    "hasta": "2027-01-03T22:59:59+00:00",
    "lat": 42.2725094,
    "lon": -7.2880567
-  },
-  {
-   "id": "meteo-Noroeste de A Coruña-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de A Coruña",
-   "desde": "2027-01-01T20:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 42.8477831,
-   "lon": -8.905227
-  },
-  {
-   "id": "meteo-Oeste de A Coruña-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Oeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Oeste de A Coruña",
-   "desde": "2027-01-01T20:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 40.3708542,
-   "lon": -3.539764
   },
   {
    "id": "meteo-Rias Baixas-lluvia-2027-01-03",
@@ -805,18 +733,6 @@
    "hasta": "2027-01-03T22:59:59+00:00",
    "lat": 43.3525198,
    "lon": -8.4099507
-  },
-  {
-   "id": "meteo-Valdeorras-lluvia-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌧️ Lluvia en Valdeorras",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Valdeorras",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 42.3483416,
-   "lon": -6.9659982
   },
   {
    "id": "meteo-Vertiente cantábrica de Navarra-lluvia-2027-01-02",
@@ -1107,18 +1023,6 @@
    "lon": 3.0858988
   },
   {
-   "id": "meteo-Bajo Aragón de Teruel-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Bajo Aragón de Teruel",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Bajo Aragón de Teruel",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 40.8659417,
-   "lon": -0.0990654
-  },
-  {
    "id": "meteo-Cazorla y Segura-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1225,18 +1129,6 @@
    "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 38.9124347,
    "lon": 1.4352466
-  },
-  {
-   "id": "meteo-Ibérica zaragozana-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibérica zaragozana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibérica zaragozana",
-   "desde": "2027-01-01T11:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 43.3449418,
-   "lon": -3.8501864
   },
   {
    "id": "meteo-Interior de Alicante-viento-2027-01-02",
@@ -1491,18 +1383,6 @@
    "lon": -5.9862631
   },
   {
-   "id": "meteo-Ribera del Ebro de Zaragoza-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ribera del Ebro de Zaragoza",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ribera del Ebro de Zaragoza",
-   "desde": "2027-01-02T05:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 41.8012866,
-   "lon": -1.221153
-  },
-  {
    "id": "meteo-Sanabria-viento-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
@@ -1597,18 +1477,6 @@
    "hasta": "2027-01-03T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Sur de Huesca-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sur de Huesca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sur de Huesca",
-   "desde": "2027-01-02T05:00:00+00:00",
-   "hasta": "2027-01-02T13:59:59+00:00",
-   "lat": 42.6307304,
-   "lon": 0.4266166
   },
   {
    "id": "meteo-Sur de Mallorca-viento-2027-01-02",
