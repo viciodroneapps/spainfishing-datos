@@ -1,7 +1,31 @@
 {
- "generado": "2027-01-02T07:43:17.729153+00:00",
- "total": 144,
+ "generado": "2027-01-02T08:13:37.934881+00:00",
+ "total": 140,
  "alertas": [
+  {
+   "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Ampurdán",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Ampurdán",
+   "desde": "2027-01-02T12:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "meteo-Costa - Sur de Mallorca-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "alta",
+   "titulo": "🌊 Costero en Costa - Sur de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
+   "zona": "Costa - Sur de Mallorca",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
   {
    "id": "meteo-Interior norte de Castellón-viento-2027-01-02",
    "tipo": "meteo",
@@ -87,18 +111,6 @@
    "lon": -7.6662939
   },
   {
-   "id": "meteo-Costa - Ampurdán-costero-2027-01-03",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Ampurdán",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Ampurdán",
-   "desde": "2027-01-03T01:00:00+00:00",
-   "hasta": "2027-01-03T18:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Costa - Axarquía-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -165,8 +177,8 @@
    "titulo": "🌊 Costero en Costa - Ibiza y Formentera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Ibiza y Formentera",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T10:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 36.5466993,
    "lon": -4.6304506
   },
@@ -183,13 +195,13 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Levante mallorquín-costero-2027-01-01",
+   "id": "meteo-Costa - Levante mallorquín-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌊 Costero en Costa - Levante mallorquín",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Levante mallorquín",
-   "desde": "2027-01-01T23:00:00+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
@@ -241,6 +253,18 @@
    "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 40.5169928,
    "lon": 0.5047937
+  },
+  {
+   "id": "meteo-Costa - Litoral norte de Tarragona-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Litoral norte de Tarragona",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Litoral norte de Tarragona",
+   "desde": "2027-01-02T09:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
+   "lat": 41.2840754,
+   "lon": 1.2474677
   },
   {
    "id": "meteo-Costa - Litoral norte de Valencia-costero-2027-01-01",
@@ -321,8 +345,8 @@
    "titulo": "🌊 Costero en Costa - Litoral sur de Tarragona",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral sur de Tarragona",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T10:59:59+00:00",
+   "desde": "2027-01-02T16:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
   },
@@ -357,8 +381,8 @@
    "titulo": "🌊 Costero en Costa - Menorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Menorca",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T18:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 40.0256036,
    "lon": 3.8818957
   },
@@ -385,6 +409,18 @@
    "hasta": "2027-01-03T19:59:59+00:00",
    "lat": 36.7761393,
    "lon": -6.3534794
+  },
+  {
+   "id": "meteo-Costa - Norte y nordeste de Mallorca-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Norte y nordeste de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Norte y nordeste de Mallorca",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 36.6178891,
+   "lon": -4.5107078
   },
   {
    "id": "meteo-Costa - Oeste de A Coruña-costero-2027-01-02",
@@ -429,20 +465,8 @@
    "titulo": "🌊 Costero en Costa - Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Sierra Tramontana",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T10:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
-   "id": "meteo-Costa - Sur de Mallorca-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Sur de Mallorca",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Sur de Mallorca",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T10:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -1047,42 +1071,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Central y Valles Mineros-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Central y Valles Mineros",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Central y Valles Mineros",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 40.980868,
-   "lon": -5.6671483
-  },
-  {
-   "id": "meteo-Cordillera Cantábrica de León-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera Cantábrica de León",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera Cantábrica de León",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 43.2000527,
-   "lon": -4.8479957
-  },
-  {
-   "id": "meteo-Cordillera y Picos de Europa-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Cordillera y Picos de Europa",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Cordillera y Picos de Europa",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 43.1955559,
-   "lon": -4.8527288
-  },
-  {
    "id": "meteo-Costa granadina-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1149,7 +1137,7 @@
    "titulo": "💨 Viento en Ibiza y Formentera",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Ibiza y Formentera",
-   "desde": "2027-01-02T05:00:00+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
    "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 38.9124347,
    "lon": 1.4352466
@@ -1311,30 +1299,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Litoral occidental asturiano-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral occidental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral occidental asturiano",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 36.6205507,
-   "lon": -4.5126664
-  },
-  {
-   "id": "meteo-Litoral oriental asturiano-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Litoral oriental asturiano",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Litoral oriental asturiano",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 41.549541,
-   "lon": 2.3310441
-  },
-  {
    "id": "meteo-Litoral sur de Girona-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -1359,18 +1323,6 @@
    "lon": 1.078918
   },
   {
-   "id": "meteo-Liébana-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Liébana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Liébana",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 43.1429735,
-   "lon": -4.655646
-  },
-  {
    "id": "meteo-Melilla-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1381,6 +1333,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Menorca-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Menorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Menorca",
+   "desde": "2027-01-02T15:00:00+00:00",
+   "hasta": "2027-01-02T21:59:59+00:00",
+   "lat": 39.9492572,
+   "lon": 4.0499642
   },
   {
    "id": "meteo-Meseta de Burgos-viento-2027-01-01",
@@ -1453,6 +1417,18 @@
    "hasta": "2027-01-02T10:59:59+00:00",
    "lat": 42.3407344,
    "lon": -3.7045635
+  },
+  {
+   "id": "meteo-Norte y nordeste de Mallorca-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Norte y nordeste de Mallorca",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Norte y nordeste de Mallorca",
+   "desde": "2027-01-02T15:00:00+00:00",
+   "hasta": "2027-01-02T21:59:59+00:00",
+   "lat": 39.7667887,
+   "lon": 3.1519194
   },
   {
    "id": "meteo-Parameras de Molina-viento-2027-01-02",
@@ -1563,18 +1539,6 @@
    "lon": -2.8377416
   },
   {
-   "id": "meteo-Sanabria-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Sanabria",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Sanabria",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": null,
-   "lon": null
-  },
-  {
    "id": "meteo-Serranía de Cuenca-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1605,8 +1569,8 @@
    "titulo": "💨 Viento en Sierra Tramontana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra Tramontana",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T04:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 41.9370583,
    "lon": -3.0413238
   },
@@ -1677,22 +1641,10 @@
    "titulo": "💨 Viento en Sur de Mallorca",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sur de Mallorca",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T04:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T14:59:59+00:00",
    "lat": 40.3319092,
    "lon": -3.7752099
-  },
-  {
-   "id": "meteo-Suroccidental asturiana-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Suroccidental asturiana",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Suroccidental asturiana",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T07:59:59+00:00",
-   "lat": 43.5835393,
-   "lon": -5.9334882
   },
   {
    "id": "meteo-Valle del Almanzora y Los Vélez-viento-2027-01-02",
