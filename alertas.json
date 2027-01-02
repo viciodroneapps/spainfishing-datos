@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T09:44:37.767654+00:00",
+ "generado": "2027-01-02T10:14:47.782924+00:00",
  "total": 140,
  "alertas": [
   {
@@ -759,14 +759,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Sierra de Madrid-lluvia-2027-01-02",
+   "id": "meteo-Sierra de Madrid-lluvia-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Sierra de Madrid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra de Madrid",
-   "desde": "2027-01-02T09:00:00+00:00",
-   "hasta": "2027-01-02T22:59:59+00:00",
+   "desde": "2027-01-03T14:00:00+00:00",
+   "hasta": "2027-01-03T22:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
   },
@@ -999,14 +999,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Alcaraz y Segura-viento-2027-01-02",
+   "id": "meteo-Alcaraz y Segura-viento-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Alcaraz y Segura",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Alcaraz y Segura",
-   "desde": "2027-01-02T23:00:00+00:00",
-   "hasta": "2027-01-03T07:59:59+00:00",
+   "desde": "2027-01-03T17:00:00+00:00",
+   "hasta": "2027-01-03T22:59:59+00:00",
    "lat": 38.3929964,
    "lon": -0.4827308
   },
@@ -1575,14 +1575,14 @@
    "lon": -3.0413238
   },
   {
-   "id": "meteo-Sierra de Madrid-viento-2027-01-02",
+   "id": "meteo-Sierra de Madrid-viento-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "💨 Viento en Sierra de Madrid",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Sierra de Madrid",
-   "desde": "2027-01-02T02:00:00+00:00",
-   "hasta": "2027-01-02T16:59:59+00:00",
+   "desde": "2027-01-03T17:00:00+00:00",
+   "hasta": "2027-01-03T22:59:59+00:00",
    "lat": 40.8137532,
    "lon": -3.7667236
   },
