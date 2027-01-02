@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T14:17:28.012385+00:00",
- "total": 127,
+ "generado": "2027-01-02T14:47:37.942397+00:00",
+ "total": 126,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
@@ -97,18 +97,6 @@
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
-  },
-  {
-   "id": "caudal-080615-009-2027010214",
-   "tipo": "caudal",
-   "severidad": "media",
-   "titulo": "Subida de caudal en RIU CARDENER",
-   "detalle": "De 1.62 a 2.73 m³/s (+68 %) en la estación Castellgalí.",
-   "zona": "Catalunya",
-   "lat": 41.68452,
-   "lon": 1.83724,
-   "desde": "2027-01-02T14:17:26.727011+00:00",
-   "hasta": "2027-01-03T02:17:26.727093+00:00"
   },
   {
    "id": "meteo-Costa - A Mariña-costero-2027-01-03",
