@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T04:41:17.798297+00:00",
- "total": 144,
+ "generado": "2027-01-02T05:11:37.832158+00:00",
+ "total": 142,
  "alertas": [
   {
    "id": "meteo-Costa - Gipuzkoa litoral-costero-2027-01-01",
@@ -939,18 +939,6 @@
    "lon": 0.478997
   },
   {
-   "id": "meteo-A Mariña-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en A Mariña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "A Mariña",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T04:59:59+00:00",
-   "lat": 43.5230131,
-   "lon": -7.4155197
-  },
-  {
    "id": "meteo-Albarracín y Jiloca-viento-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -1417,18 +1405,6 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
-  },
-  {
-   "id": "meteo-Noroeste de A Coruña-viento-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Noroeste de A Coruña",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Noroeste de A Coruña",
-   "desde": "2027-01-01T10:00:00+00:00",
-   "hasta": "2027-01-02T04:59:59+00:00",
-   "lat": 42.8477831,
-   "lon": -8.905227
   },
   {
    "id": "meteo-Noroeste de Murcia-viento-2027-01-02",
