@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T14:47:37.942397+00:00",
- "total": 126,
+ "generado": "2027-01-02T15:18:07.848377+00:00",
+ "total": 120,
  "alertas": [
   {
    "id": "meteo-Costa - Ampurdán-costero-2027-01-02",
@@ -51,18 +51,6 @@
    "lon": -0.3696245
   },
   {
-   "id": "meteo-Litoral norte de Alicante-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en Litoral norte de Alicante",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Litoral norte de Alicante",
-   "desde": "2027-01-02T03:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 38.1094725,
-   "lon": -0.6505381
-  },
-  {
    "id": "meteo-Litoral norte de Valencia-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "alta",
@@ -73,18 +61,6 @@
    "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 39.1654539,
    "lon": -0.2591314
-  },
-  {
-   "id": "meteo-Litoral sur de Alicante-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "💨 Viento en Litoral sur de Alicante",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Litoral sur de Alicante",
-   "desde": "2027-01-02T03:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 38.1094725,
-   "lon": -0.6505381
   },
   {
    "id": "meteo-Litoral sur de Valencia-viento-2027-01-02",
@@ -231,42 +207,6 @@
    "lon": null
   },
   {
-   "id": "meteo-Costa - Litoral norte de Castellón-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral norte de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral norte de Castellón",
-   "desde": "2027-01-02T09:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 40.5169928,
-   "lon": 0.5047937
-  },
-  {
-   "id": "meteo-Costa - Litoral norte de Tarragona-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral norte de Tarragona",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral norte de Tarragona",
-   "desde": "2027-01-02T09:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 41.2840754,
-   "lon": 1.2474677
-  },
-  {
-   "id": "meteo-Costa - Litoral norte de Valencia-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral norte de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral norte de Valencia",
-   "desde": "2027-01-02T10:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 40.5169928,
-   "lon": 0.5047937
-  },
-  {
    "id": "meteo-Costa - Litoral occidental asturiano-costero-2027-01-03",
    "tipo": "meteo",
    "severidad": "media",
@@ -303,18 +243,6 @@
    "lon": -4.7034784
   },
   {
-   "id": "meteo-Costa - Litoral sur de Castellón-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral sur de Castellón",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral sur de Castellón",
-   "desde": "2027-01-02T10:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 36.4905837,
-   "lon": -4.7034784
-  },
-  {
    "id": "meteo-Costa - Litoral sur de Girona-costero-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -337,18 +265,6 @@
    "hasta": "2027-01-03T07:59:59+00:00",
    "lat": 36.4905837,
    "lon": -4.7034784
-  },
-  {
-   "id": "meteo-Costa - Litoral sur de Valencia-costero-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "🌊 Costero en Costa - Litoral sur de Valencia",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Costa - Litoral sur de Valencia",
-   "desde": "2027-01-02T10:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": null,
-   "lon": null
   },
   {
    "id": "meteo-Costa - Melilla-costero-2027-01-02",
@@ -1107,18 +1023,6 @@
    "lon": -1.5980952
   },
   {
-   "id": "meteo-Ibiza y Formentera-viento-2027-01-02",
-   "tipo": "meteo",
-   "severidad": "media",
-   "titulo": "💨 Viento en Ibiza y Formentera",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
-   "zona": "Ibiza y Formentera",
-   "desde": "2027-01-02T07:00:00+00:00",
-   "hasta": "2027-01-02T14:59:59+00:00",
-   "lat": 38.9124347,
-   "lon": 1.4352466
-  },
-  {
    "id": "meteo-Interior de Alicante-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1215,6 +1119,18 @@
    "lon": 2.2029328
   },
   {
+   "id": "meteo-Litoral norte de Alicante-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral norte de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral norte de Alicante",
+   "desde": "2027-01-02T15:00:00+00:00",
+   "hasta": "2027-01-02T19:59:59+00:00",
+   "lat": 38.1094725,
+   "lon": -0.6505381
+  },
+  {
    "id": "meteo-Litoral norte de Tarragona-viento-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
@@ -1225,6 +1141,18 @@
    "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
+  },
+  {
+   "id": "meteo-Litoral sur de Alicante-viento-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "💨 Viento en Litoral sur de Alicante",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Litoral sur de Alicante",
+   "desde": "2027-01-02T15:00:00+00:00",
+   "hasta": "2027-01-02T19:59:59+00:00",
+   "lat": 38.1094725,
+   "lon": -0.6505381
   },
   {
    "id": "meteo-Litoral sur de Tarragona-viento-2027-01-02",
