@@ -1,19 +1,7 @@
 {
- "generado": "2027-01-02T07:12:57.876120+00:00",
- "total": 142,
+ "generado": "2027-01-02T07:43:17.729153+00:00",
+ "total": 144,
  "alertas": [
-  {
-   "id": "meteo-Costa - Gipuzkoa litoral-costero-2027-01-01",
-   "tipo": "meteo",
-   "severidad": "alta",
-   "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
-   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel severe).",
-   "zona": "Costa - Gipuzkoa litoral",
-   "desde": "2027-01-01T23:00:00+00:00",
-   "hasta": "2027-01-02T10:59:59+00:00",
-   "lat": 28.4689894,
-   "lon": -16.4551419
-  },
   {
    "id": "meteo-Interior norte de Castellón-viento-2027-01-02",
    "tipo": "meteo",
@@ -130,7 +118,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Bizkaia litoral",
    "desde": "2027-01-02T11:00:00+00:00",
-   "hasta": "2027-01-02T19:59:59+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": 28.4689894,
    "lon": -16.4551419
   },
@@ -157,6 +145,18 @@
    "hasta": "2027-01-03T10:59:59+00:00",
    "lat": 36.7959252,
    "lon": -3.4632159
+  },
+  {
+   "id": "meteo-Costa - Gipuzkoa litoral-costero-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌊 Costero en Costa - Gipuzkoa litoral",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Costa - Gipuzkoa litoral",
+   "desde": "2027-01-02T11:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 28.4689894,
+   "lon": -16.4551419
   },
   {
    "id": "meteo-Costa - Ibiza y Formentera-costero-2027-01-02",
@@ -202,7 +202,7 @@
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Costa - Litoral cántabro",
    "desde": "2027-01-02T11:00:00+00:00",
-   "hasta": "2027-01-02T19:59:59+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
    "lat": null,
    "lon": null
   },
@@ -495,6 +495,18 @@
    "lon": -6.6723942
   },
   {
+   "id": "meteo-Bizkaia interior-lluvia-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Bizkaia interior",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Bizkaia interior",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": null,
+   "lon": null
+  },
+  {
    "id": "meteo-Central y Valles Mineros-lluvia-2027-01-01",
    "tipo": "meteo",
    "severidad": "media",
@@ -543,16 +555,28 @@
    "lon": -4.8479957
   },
   {
-   "id": "meteo-Cordillera y Picos de Europa-lluvia-2027-01-03",
+   "id": "meteo-Cordillera y Picos de Europa-lluvia-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Cordillera y Picos de Europa",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Cordillera y Picos de Europa",
-   "desde": "2027-01-03T11:00:00+00:00",
-   "hasta": "2027-01-03T22:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T16:59:59+00:00",
    "lat": 43.1955559,
    "lon": -4.8527288
+  },
+  {
+   "id": "meteo-Cuenca del Nervión-lluvia-2027-01-02",
+   "tipo": "meteo",
+   "severidad": "media",
+   "titulo": "🌧️ Lluvia en Cuenca del Nervión",
+   "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
+   "zona": "Cuenca del Nervión",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T22:59:59+00:00",
+   "lat": 42.9389175,
+   "lon": -2.9809318
   },
   {
    "id": "meteo-Ibérica de Burgos-lluvia-2027-01-01",
@@ -735,14 +759,14 @@
    "lon": null
   },
   {
-   "id": "meteo-Suroccidental asturiana-lluvia-2027-01-03",
+   "id": "meteo-Suroccidental asturiana-lluvia-2027-01-02",
    "tipo": "meteo",
    "severidad": "media",
    "titulo": "🌧️ Lluvia en Suroccidental asturiana",
    "detalle": "Aviso oficial AEMET / MeteoAlarm (nivel moderate).",
    "zona": "Suroccidental asturiana",
-   "desde": "2027-01-03T11:00:00+00:00",
-   "hasta": "2027-01-03T22:59:59+00:00",
+   "desde": "2027-01-02T07:00:00+00:00",
+   "hasta": "2027-01-02T13:59:59+00:00",
    "lat": 43.5835393,
    "lon": -5.9334882
   },
